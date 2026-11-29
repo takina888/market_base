@@ -2,7 +2,7 @@
   "schema_version": 2,
   "status": "live",
   "language": "ja",
-  "generated_at": "2026-11-29T07:42:19Z",
+  "generated_at": "2026-11-29T20:41:36Z",
   "successful_categories": [
     "regulations",
     "food_machinery",
@@ -17,41 +17,11 @@
       "label": "海外ニュース",
       "articles": [
         {
-          "id": "e52d291fb86bd921",
-          "title": "赤澤経済産業大臣がネットフリックス社のピーターズ共同最高経営責任者と会談を行いました",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5GS3NueGZYWTlpWVdZM0ZGazZWNW13Mlh2RjZ3eERWZGN1cVUwTTZNWXhydWpKTFJHSm93cDgxNGxyY1otcWpueElOWFJhVUphNzVTZWl6TUhRbi04UkxkcUZnZw?oc=5",
-          "source": "経済産業省",
-          "published_at": "2026-11-27T09:36:13Z",
-          "language": "ja",
-          "category": "overseas",
-          "link_provider": "google_news_rss"
-        },
-        {
-          "id": "a684a9858f48bf9e",
-          "title": "積水ハウスＲ",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxORUpPMmdzazZNc3RoNWkwM0FmQ0NEOFhYVG5wb0JlcjdvUk44WmlRTHdxU2k3V3FWY3pZd3p0ME1lS0NJUG5VUVFDdXhkUnFJTnpyQmJ2V2tOS3BKRWNhdGVmM3Y4LWVTeVZwNWh6dWkyV2swVkNteVRMc1FwRl9aMGRXeGJRcmJ5bDJFdGMxeUpacmxSSDNZU19tQnY3RFFEeTh4eFZYYXZaWXZKNlBFbTJ5cklyeG5pY2dPQk1rVTREOWRJX0VDV0tMeWc?oc=5",
-          "source": "日本経済新聞",
-          "published_at": "2026-11-27T06:30:00Z",
-          "language": "ja",
-          "category": "overseas",
-          "link_provider": "google_news_rss"
-        },
-        {
-          "id": "b7f92b4bf37697ee",
-          "title": "重点産業の高度化が促す海外展開 中国の製造業と海外投資（2）",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPa1ZrcEt4QXBUNkNRSGJOZkp3dVVpU2oyR3dyMnZjekl1c2JhUHc2aU1MVjBDZ3B5Mm1jWklWWU1GNHo5YjFMcFdLMWhfWU9VMEotSF9qOHJNR3JkVS10TE1IaXl4Z1ZiU3hESU9hN1Qtc3lSZFRxQU1ZbVltaEZ6cnVGNU9BUQ?oc=5",
+          "id": "839af207d25a1ca1",
+          "title": "第140回広州交易会が開催、海外バイヤー35万人超で過去最多(中国、日本) | ビジネス短信",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAyQVNNMExtMng0VTlUVkpWeGp5NkxQUGFYcFduMnZOX21kT1M4dUNKM3dheHlZWk9lLV9xTXd1cjZWaC1LVE9sT3pUTURua09ENm95X3ctY1RPTV9fR3pOR0J6X2dnLVhKdC1CN0pB?oc=5",
           "source": "ジェトロ（日本貿易振興機構）",
-          "published_at": "2026-11-27T03:37:31Z",
-          "language": "ja",
-          "category": "overseas",
-          "link_provider": "google_news_rss"
-        },
-        {
-          "id": "452bfec92cf6ca4b",
-          "title": "海外市場ビュー（11月27日）",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8xQkZsMlI5Q2JsR3I2UnRobmlRbHk2X1VueS1NekkxX0JXaEI4V3ZWbFpDeV84UnF5QUJtTTF5V0ZkdnFnTXRvUktoRVdLRWp6RzRIclZHSkt4YkdST1VHaTdTVURSRzZ1UkhLZENia3ZobmdZTXlhZXRvMGZzUQ?oc=5",
-          "source": "日本経済新聞",
-          "published_at": "2026-11-27T01:15:19Z",
+          "published_at": "2026-11-24T15:36:36Z",
           "language": "ja",
           "category": "overseas",
           "link_provider": "google_news_rss"
@@ -67,21 +37,51 @@
           "link_provider": "google_news_rss"
         },
         {
-          "id": "ae54b880af106b68",
-          "title": "【詳報】辺野古沖転覆事故 同志社国際高校が３回目の保護者説明会 学校法人の八田理事長が初めて出席し謝罪",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1EWG9nNjFqMVczTFdZd3J0dnpPMjhLLTA3TmtzdUYxdU9GTHdCS25wM2dUSXBaeTRCbUZnUzRJMGZpNENINXNfbFp1NmMzZ1k5bkdMb1JhYk9XQkFEdlR4X1RRWnRqLWFTeTh2Sk5TalhMNmFLdkx1LUdJSVRnOFU?oc=5",
-          "source": "Yahoo!ニュース",
-          "published_at": "2026-11-29T01:23:24Z",
+          "id": "36d9e100cb5ea0c7",
+          "title": "報告：新興国経済、2034年までに世界生産の半分を突破へ",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE41TnNuUjVWSFRRcXY4dDdGTURJZkVINE9lZ3IyVmZsc1RwWktpQ1Y0UVBsN0lNX0NJbUNnWHNGdWtwQWFwcm5rSVRiT2xWQjZzVG1DWDlEdUFJMWlmdktqZTJjN1hjQVVnMUFQdzhpczQ2Qmxh?oc=5",
+          "source": "BigGo ファイナンス",
+          "published_at": "2026-11-29T17:55:00Z",
           "language": "ja",
           "category": "overseas",
           "link_provider": "google_news_rss"
         },
         {
-          "id": "3367ec0bc3e430be",
-          "title": "〔海外地震〕ロシア・カムチャツカ半島でM6.7(11/28)（レスキューナウニュース）",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9rSmZjOEpzZHFlUlMxZlF1T1ZId1puOTd4VjhpN3Jkc3dTeGpsLUlaSzEtdUpjOGJkcGVnbW5qZHEyUmNDdzBTYzltMXNvQUt4WG01dTJMVDBMeU1OeXhPUThOdmJGcmVjNDlqYVgxX2VidEotVzg3QmcydkJQMmc?oc=5",
-          "source": "Yahoo!ニュース",
-          "published_at": "2026-11-28T14:30:00Z",
+          "id": "47ca560e1ad8af49",
+          "title": "インベスコ 世界厳選株式オープン＜為替ヘッジなし＞(毎月決算型)【18312991】：基準価格・投資信託情報",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBDTjlOZzdQUEdTdXdtbG1meUpMcWtGZmZhdmhuYkhadW1qbURDdkpYMTB2TWF6cWYwSzdTQVlpZ0pXbzZuVl9QMnlFRlFHRC1wMTZydw?oc=5",
+          "source": "Yahoo!ファイナンス",
+          "published_at": "2026-11-29T17:52:03Z",
+          "language": "ja",
+          "category": "overseas",
+          "link_provider": "google_news_rss"
+        },
+        {
+          "id": "2fb2ef7c2e5617dd",
+          "title": "WCM 世界成長株厳選ファンド(予想分配金提示型)【6831221A】：基準価格・投資信託情報",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1VWFBOSC1uZ1dCcHpsd1B2VVEtUXFMMDZHbms0ZEQtSzhOend1LWxLZ1VZU0VOQ2FNRFZFdWpTVzFlU1dMcExuWEZFbi1VUXZ5Z3hwTA?oc=5",
+          "source": "Yahoo!ファイナンス",
+          "published_at": "2026-11-29T16:20:15Z",
+          "language": "ja",
+          "category": "overseas",
+          "link_provider": "google_news_rss"
+        },
+        {
+          "id": "37aa9ce55d1b3417",
+          "title": "野村 世界業種別投資シリーズ(世界半導体株投資)【01313098】：基準価格・投資信託情報",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE13U2tSeDgwM2x6NWhvM3FQd3VfcU94dTd0MFRoUFVUZVZGOGNpWDdXQ1FoQk5kSmkxWHpxNkZyWDJoWjVrcVNZNWh4WWlVMUkxMDZHRA?oc=5",
+          "source": "Yahoo!ファイナンス",
+          "published_at": "2026-11-29T15:36:23Z",
+          "language": "ja",
+          "category": "overseas",
+          "link_provider": "google_news_rss"
+        },
+        {
+          "id": "af6718caaca8a720",
+          "title": "次世代通信関連 世界株式戦略ファンド(予想分配金提示型)【64311215】：基準価格・投資信託情報",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE14SVJjbk1Wb0h3VW1pUUMzbFVMOVJRZlRnMm45bzQ2VndhWTNSeFZrelRnLXJRZHlGLUpFZENEb1NpUlNEdXgycXByWXd6Z0RSakhMTg?oc=5",
+          "source": "Yahoo!ファイナンス",
+          "published_at": "2026-11-29T14:39:56Z",
           "language": "ja",
           "category": "overseas",
           "link_provider": "google_news_rss"
@@ -132,31 +132,31 @@
           "link_provider": "google_news_rss"
         },
         {
-          "id": "4667b3bae1f17474",
-          "title": "FOOMA JAPAN 2027、2027年6月8日から東京ビッグサイトで開催 出展申込は10/15まで",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1MaFJLeENfZWd2UDRfM3dGd0c3eS1UTlFZdmVOdzVHSEREV3lDamFXMlZ0SzhWbjFDMkZqZVlqdUtvQnFhV0VUcEhhdDJCNGxMbDBTRUhDVW8wdw?oc=5",
-          "source": "オートメーション新聞WEB",
-          "published_at": "2026-09-10T07:00:00Z",
+          "id": "d6a0dd883ba2bfc7",
+          "title": "［韓国発 食と農のいま］選別機データの標準化 農産物情報を一元管理",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAxR1RUcmlWdVhmeFVUUWFzanRXRHl6X21JOVZwR1Y0YVZIdG1uQ3YySEFSTHlKOHhfYTNhM2VlckVQS1EtY0N0RS1CNjhPQzR5VkFLME1IQQ?oc=5",
+          "source": "日本農業新聞",
+          "published_at": "2026-11-29T20:01:20Z",
           "language": "ja",
           "category": "food_machinery",
           "link_provider": "google_news_rss"
         },
         {
-          "id": "21bfbb312ea3c753",
-          "title": "高速柑橘類選別機の世界市場（2026年～2032年）、市場規模（光学選別機、計量選別機、その他）・分析レポートを発表",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9CZmZRMHRNbGJSdW05UGZIb0lUeTh3WGlhYzdxalE3cGxXWXVMQWJSQUc1NE9yXzN4eXBmVkhyRDBGa0xQTDRfVThOR1lRRDg?oc=5",
+          "id": "8089fc9a4c465917",
+          "title": "アンプル充填機市場2035年予測：注射剤需要が年平均5.2%成長を牽引",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQR0c2bjQ2U0lrdjZBT3J5VG41cVgxb3FRaVp4ejRMbUxNVXlHZU1iTTNybTctSkU4RTl1ajQ0YlBnUGZPVXpWR3hHVkxCc216akhsS2k3Z25PLURKVl8yM0VDekNtV1dPNWJ4X1pDejR1S1h0cTdjbFd2T0syNDVRX1JHX2ZCUjBwVTB3cjc5N3FOeExMRW1mdjJBSlp6cWRkcmtvaEJJOEd1NXZkb3dvQw?oc=5",
+          "source": "IndexBox",
+          "published_at": "2026-11-29T11:36:04Z",
+          "language": "ja",
+          "category": "food_machinery",
+          "link_provider": "google_news_rss"
+        },
+        {
+          "id": "5198373a611606e3",
+          "title": "食肉・家禽選別機の世界市場（2026年～2032年）、市場規模（ビジョン選別機、X線選別機、重量選別機）・分析レポートを発表",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5veWhoNFlIY2tnYVVQOHg2QmlPbjdyS1ViQmoza2VNZUxiVTM2eE9tVGlnZ3EtUUt2YV9rMExWSXpmR1YwVk9j?oc=5",
           "source": "Newscast.jp",
-          "published_at": "2026-11-28T07:00:00Z",
-          "language": "ja",
-          "category": "food_machinery",
-          "link_provider": "google_news_rss"
-        },
-        {
-          "id": "6f6230a3cce75238",
-          "title": "インテリジェント鉱石選別機の世界市場（2026年～2032年）、市場規模（光学式鉱石選別機、X線式鉱石選別機、センサー式鉱石選別機）・分析レポートを発表",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE83bVFHZWRuU0pOZTROTUJqOWUtRDA3Wms4dFN2dlB5eDFBcWVMZlg5azdnRExzNEpRRUxvX1hZREVEaXNPN0JTNHdrM3c0OXM?oc=5",
-          "source": "アットプレス",
-          "published_at": "2026-11-27T03:30:00Z",
+          "published_at": "2026-11-29T09:30:00Z",
           "language": "ja",
           "category": "food_machinery",
           "link_provider": "google_news_rss"
@@ -197,6 +197,16 @@
           "link_provider": "google_news_rss"
         },
         {
+          "id": "c909072b8c5f87b0",
+          "title": "「食品工場Week 大阪 2026」に出展",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE52Q0dBbjg4YmkwVFl3czZjUE1UaWVvcTItMzAzQzY1X0JuV0xTMkkzTWtYenhvdS1NSllaa0NsNzY5bEZyNzRGeDBTTU1jTHQ4bW5IbTdGbXJpa2Jia01qaFIyekZ6QU9DMFE?oc=5",
+          "source": "PR TIMES",
+          "published_at": "2026-09-16T07:00:00Z",
+          "language": "ja",
+          "category": "food_factory",
+          "link_provider": "google_news_rss"
+        },
+        {
           "id": "d8eb749f3473be48",
           "title": "【建築×衛生検査】食品工場の「HACCP・衛生管理」の悩みを解決。SAWAMURAと日本細菌検査が「食品安全・衛生イノベーション展 大阪」に共同出展",
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1KRHpISHJ2NGE4Y2pDRFV4SWk3SnhXYnRCb0VHdk9kSnRQM1lnVlFXd3N4ZnRldXB0SGFwYmFMTXNWaHZJQjktbVRQVWltQ1ZFQ3hHZi1QaTNwUGR3MHZCSnZzS0FoTGhGRnc?oc=5",
@@ -222,16 +232,6 @@
           "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5QX2J0Wk04SjIzdXFySm5vUnVEUWh6T0dPcXUzaG15UTBOVDRNdEo1ZjIwZ09GMzRFQzlObGdhbm1vSl9DRWRsWmF6TENxTFZ6cHo0aGdRUUxvTHdJX3BUVl92b1BGaDdhLWVWcGNIQk5jRVk?oc=5",
           "source": "event-marketing.co.jp",
           "published_at": "2026-11-18T08:00:00Z",
-          "language": "ja",
-          "category": "food_factory",
-          "link_provider": "google_news_rss"
-        },
-        {
-          "id": "7cf99bf211754396",
-          "title": "元トヨタ生技が見た食品工場のなぜ：電子ブックレット（FA）",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE90SkhVYkdtN2JwV1BpRXpmVkx6dTRwNS1SX1VzZTJyQmwzNU9YVUh4LXFnbDFlWGtKWmpZVk94WlFMZENhWFZxRDBQbGQxbHUzLUNHeXRvSS1MNTB5TExCSFlWM3o0STVpSzFianJtbw?oc=5",
-          "source": "MONOist",
-          "published_at": "2026-11-16T08:00:00Z",
           "language": "ja",
           "category": "food_factory",
           "link_provider": "google_news_rss"
@@ -327,6 +327,16 @@
           "link_provider": "google_news_rss"
         },
         {
+          "id": "91c5d4d1e826194e",
+          "title": "商工省は、生米麺およびフォー麺に関する国家技術基準を制定した。",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORU9IWDNIREpRbjlqd2N4U2RqdTI0M3h2elhiRmMtVW1RSE52azdBN29jOVc2NFl2QlV2RjNONUVOUGhqcW4xMV9udkRjWW5LdmdhUU9Ld19mVmFFQnlwYjVicXpoekwzLXBJTkhDRWprTDdkdVVTLXpzQTN1RVl0SWdrMmxEcFdHRDhvYTZ5cFBLa0RVNWExVHFIWEdwRXM?oc=5",
+          "source": "Vietnam.vn",
+          "published_at": "2026-11-28T16:26:43Z",
+          "language": "ja",
+          "category": "regulations",
+          "link_provider": "google_news_rss"
+        },
+        {
           "id": "f586a07d736311d1",
           "title": "産業貿易省は、スナック菓子の食品安全基準を定めている。",
           "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYXlSaHVLLUpEemoyaWh4ZWJfVjdzZWNPR2JyQjZ0Y2hqcVVnX2V5VFJ0cTlTcVZMTnFjOWVqWDhZQ2l4ZDlvVFBabHVVaDA1WVdYanN6Zy1zUWJUSWtvOHNrcDU5YmYyMFVGVzZNWE1QZEg1eVZ4aG4tNUJvUFhEeG1VY05sOGZRWnZjXzlpRXYwWndMalc4M0pxRQ?oc=5",
@@ -342,16 +352,6 @@
           "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPc0JxWHdUNDdEUm1LOVJvR2Q2N3ZUU3NxUjVMR3FaT2U1UzZUUlBtZlhjbUxtN2VkVlhENWRPQ3BONGF1dGo2MVEzV1hxNnRIWHcwLWtaVWhiUzRpUGw0TU1IdW5Tajh2QVM3bkhXTGlnaTF6LTM1d2dZdkhTNndUZ1NjWlA1dDBzNjJKcFUwYU9EaHhsWUtrMl9jbTY?oc=5",
           "source": "Vietnam.vn",
           "published_at": "2026-11-26T15:02:43Z",
-          "language": "ja",
-          "category": "regulations",
-          "link_provider": "google_news_rss"
-        },
-        {
-          "id": "91c5d4d1e826194e",
-          "title": "商工省は、生米麺およびフォー麺に関する国家技術基準を制定した。",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORU9IWDNIREpRbjlqd2N4U2RqdTI0M3h2elhiRmMtVW1RSE52azdBN29jOVc2NFl2QlV2RjNONUVOUGhqcW4xMV9udkRjWW5LdmdhUU9Ld19mVmFFQnlwYjVicXpoekwzLXBJTkhDRWprTDdkdVVTLXpzQTN1RVl0SWdrMmxEcFdHRDhvYTZ5cFBLa0RVNWExVHFIWEdwRXM?oc=5",
-          "source": "Vietnam.vn",
-          "published_at": "2026-11-19T08:00:00Z",
           "language": "ja",
           "category": "regulations",
           "link_provider": "google_news_rss"
@@ -389,7 +389,7 @@
       ]
     }
   },
-  "last_attempt_at": "2026-11-29T07:42:19Z",
-  "last_success_at": "2026-11-29T07:42:19Z",
+  "last_attempt_at": "2026-11-29T20:41:36Z",
+  "last_success_at": "2026-11-29T20:41:36Z",
   "consecutive_failure_count": 0
 }
