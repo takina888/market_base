@@ -2,7 +2,7 @@
   "schema_version": 2,
   "status": "live",
   "language": "ja",
-  "generated_at": "2026-11-29T20:41:36Z",
+  "generated_at": "2026-11-30T08:42:39Z",
   "successful_categories": [
     "regulations",
     "food_machinery",
@@ -17,11 +17,11 @@
       "label": "海外ニュース",
       "articles": [
         {
-          "id": "839af207d25a1ca1",
-          "title": "第140回広州交易会が開催、海外バイヤー35万人超で過去最多(中国、日本) | ビジネス短信",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAyQVNNMExtMng0VTlUVkpWeGp5NkxQUGFYcFduMnZOX21kT1M4dUNKM3dheHlZWk9lLV9xTXd1cjZWaC1LVE9sT3pUTURua09ENm95X3ctY1RPTV9fR3pOR0J6X2dnLVhKdC1CN0pB?oc=5",
-          "source": "ジェトロ（日本貿易振興機構）",
-          "published_at": "2026-11-24T15:36:36Z",
+          "id": "073657b64a935c6e",
+          "title": "三洋貿易[3176]：第80期 定時株主総会招集通知及び株主総会資料 2026年11月30日(適時開示) ：日経会社情報DIGITAL",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOYW42ejZIODg5cFZyTWtfa05ZdXlxeXBnMXRMMUlSUWZMU2J3dG9aV0V4TzNfYzhpd3RGUFN0RjV4QTEtNFVEZzQ2WUI4bW4yTUloS2wtczEtRkRCemg4OTk5YXJ6NVJiNTRQc3hESzg5N2licTlWVlBMdWgxZ0pKcS1ORjI5bDQyRjdTVW9vcXRjcndhWnJ1TGpfQnFudDZxNTlwbmZGV3lPcV9UV2F5VVFyVXExVl82VHg0X3BQemxZUTBEM2dndlVtZ2Y?oc=5",
+          "source": "日本経済新聞",
+          "published_at": "2026-11-29T23:00:00Z",
           "language": "ja",
           "category": "overseas",
           "link_provider": "google_news_rss"
@@ -37,51 +37,51 @@
           "link_provider": "google_news_rss"
         },
         {
-          "id": "36d9e100cb5ea0c7",
-          "title": "報告：新興国経済、2034年までに世界生産の半分を突破へ",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE41TnNuUjVWSFRRcXY4dDdGTURJZkVINE9lZ3IyVmZsc1RwWktpQ1Y0UVBsN0lNX0NJbUNnWHNGdWtwQWFwcm5rSVRiT2xWQjZzVG1DWDlEdUFJMWlmdktqZTJjN1hjQVVnMUFQdzhpczQ2Qmxh?oc=5",
-          "source": "BigGo ファイナンス",
-          "published_at": "2026-11-29T17:55:00Z",
+          "id": "6c3815bed4a2d262",
+          "title": "カサス＝サモラ民主主義・選挙支援国際研究所（IDEA）事務局長による藤井外務大臣政務官表敬",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9JNDZVVzU3VmxlRzVNaEhuZ1Z3QTlCcS1fdFlYQXpkWTFrUDlyNEw2OTBycVpXc1RTRGdWTFYzYVB1eEc0TWpXSWN6ZkFsd2lfTlNEQ1VJTHZMeGlyckZIYVJfY1M1OFQ0bzdmSDlQTU9PSWs4a3VV?oc=5",
+          "source": "Ministry of Foreign Affairs of Japan",
+          "published_at": "2026-11-30T07:50:19Z",
           "language": "ja",
           "category": "overseas",
           "link_provider": "google_news_rss"
         },
         {
-          "id": "47ca560e1ad8af49",
-          "title": "インベスコ 世界厳選株式オープン＜為替ヘッジなし＞(毎月決算型)【18312991】：基準価格・投資信託情報",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBDTjlOZzdQUEdTdXdtbG1meUpMcWtGZmZhdmhuYkhadW1qbURDdkpYMTB2TWF6cWYwSzdTQVlpZ0pXbzZuVl9QMnlFRlFHRC1wMTZydw?oc=5",
-          "source": "Yahoo!ファイナンス",
-          "published_at": "2026-11-29T17:52:03Z",
+          "id": "35c8850b5f208a0d",
+          "title": "レッサーパンダ「風太」がギネス世界記録™に認定されました！ ～飼育下で存命中の最高齢のレッサーパンダ～",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBEdFduNUoxVWlhN1JsNGlDVkNmS3gwYTRLYllCR0dqSjR0cFB5c19zcFV6NEoybUk2ZnR1UGE4RzhhN1picUh2aEZlWlBteFgyUXloWWJzWTZtN0x2YTRGbWpnYXYwdFE?oc=5",
+          "source": "千葉市",
+          "published_at": "2026-11-30T06:56:46Z",
           "language": "ja",
           "category": "overseas",
           "link_provider": "google_news_rss"
         },
         {
-          "id": "2fb2ef7c2e5617dd",
-          "title": "WCM 世界成長株厳選ファンド(予想分配金提示型)【6831221A】：基準価格・投資信託情報",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1VWFBOSC1uZ1dCcHpsd1B2VVEtUXFMMDZHbms0ZEQtSzhOend1LWxLZ1VZU0VOQ2FNRFZFdWpTVzFlU1dMcExuWEZFbi1VUXZ5Z3hwTA?oc=5",
-          "source": "Yahoo!ファイナンス",
-          "published_at": "2026-11-29T16:20:15Z",
+          "id": "af366655c6471a15",
+          "title": "『ゴジラ-0.0』世界興行収入が200億円超え 北米興収は外国語実写映画の歴代ランキング2位に",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1wNWR1emYwSlJsWmEySFhwdTA2QjhnRzRtS2J1MURPUGE2SUFnRVBJZDJ2NkhjYmVXTG94V1hYSlN1aGJBMzdoV0NwWVN3U2pp?oc=5",
+          "source": "Yahoo!ニュース",
+          "published_at": "2026-11-30T06:34:34Z",
           "language": "ja",
           "category": "overseas",
           "link_provider": "google_news_rss"
         },
         {
-          "id": "37aa9ce55d1b3417",
-          "title": "野村 世界業種別投資シリーズ(世界半導体株投資)【01313098】：基準価格・投資信託情報",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE13U2tSeDgwM2x6NWhvM3FQd3VfcU94dTd0MFRoUFVUZVZGOGNpWDdXQ1FoQk5kSmkxWHpxNkZyWDJoWjVrcVNZNWh4WWlVMUkxMDZHRA?oc=5",
-          "source": "Yahoo!ファイナンス",
-          "published_at": "2026-11-29T15:36:23Z",
+          "id": "011c9161828bbc2f",
+          "title": "国際物流／香港で海運・航空貨物の国際会議、40以上の国から2400人超が参加",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5JX0FUYXJib0w5Z3p3emZiSVZvaE1SMFZBY1J1eFdXaE5oVHdlckVaRTZhZ0x5S0FsanVrcTI1NE5wTkF3ZVh4em92VkNlY29abVhyNw?oc=5",
+          "source": "物流ニュースのLNEWS",
+          "published_at": "2026-11-30T06:32:28Z",
           "language": "ja",
           "category": "overseas",
           "link_provider": "google_news_rss"
         },
         {
-          "id": "af6718caaca8a720",
-          "title": "次世代通信関連 世界株式戦略ファンド(予想分配金提示型)【64311215】：基準価格・投資信託情報",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE14SVJjbk1Wb0h3VW1pUUMzbFVMOVJRZlRnMm45bzQ2VndhWTNSeFZrelRnLXJRZHlGLUpFZENEb1NpUlNEdXgycXByWXd6Z0RSakhMTg?oc=5",
-          "source": "Yahoo!ファイナンス",
-          "published_at": "2026-11-29T14:39:56Z",
+          "id": "f28b103918b38d63",
+          "title": "中国駐日大使館「四大グローバルイニシアチブの世界的意義」シンポジウムを開く",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBBU0NTUURCSHg2Q0E2Q19ZMEJoang0UjlZZm5VeXFXbTBoLUNwN2JHYXpwOUVHUXlySXp6aVotdmJQU0RDMG9BVl9Nb2NVVGRySWVyUW5zV1FXd01pd1RpV0RDT0RYY1llb2FCLUtQdDYwbmUtT2lia0JR?oc=5",
+          "source": "中华人民共和国驻日本大使馆",
+          "published_at": "2026-11-30T06:05:11Z",
           "language": "ja",
           "category": "overseas",
           "link_provider": "google_news_rss"
@@ -132,21 +132,21 @@
           "link_provider": "google_news_rss"
         },
         {
-          "id": "d6a0dd883ba2bfc7",
-          "title": "［韓国発 食と農のいま］選別機データの標準化 農産物情報を一元管理",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAxR1RUcmlWdVhmeFVUUWFzanRXRHl6X21JOVZwR1Y0YVZIdG1uQ3YySEFSTHlKOHhfYTNhM2VlckVQS1EtY0N0RS1CNjhPQzR5VkFLME1IQQ?oc=5",
-          "source": "日本農業新聞",
-          "published_at": "2026-11-29T20:01:20Z",
+          "id": "b635ee8e1f92eff8",
+          "title": "スマート選別機の世界市場（2026年～2032年）、市場規模（リニア選別システム、ループ選別システム）・分析レポートを発表",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4zdnF1QW1RWWxuYm5fVE9LbXA4UDNaS09VM1VqaTRiREpOYi1XWjI5VHhrMGJQbXlzejZWTW9QYXFfR0kyMFBTMEVNbm1sTTQ?oc=5",
+          "source": "アットプレス",
+          "published_at": "2026-11-30T06:30:00Z",
           "language": "ja",
           "category": "food_machinery",
           "link_provider": "google_news_rss"
         },
         {
-          "id": "8089fc9a4c465917",
-          "title": "アンプル充填機市場2035年予測：注射剤需要が年平均5.2%成長を牽引",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQR0c2bjQ2U0lrdjZBT3J5VG41cVgxb3FRaVp4ejRMbUxNVXlHZU1iTTNybTctSkU4RTl1ajQ0YlBnUGZPVXpWR3hHVkxCc216akhsS2k3Z25PLURKVl8yM0VDekNtV1dPNWJ4X1pDejR1S1h0cTdjbFd2T0syNDVRX1JHX2ZCUjBwVTB3cjc5N3FOeExMRW1mdjJBSlp6cWRkcmtvaEJJOEd1NXZkb3dvQw?oc=5",
-          "source": "IndexBox",
-          "published_at": "2026-11-29T11:36:04Z",
+          "id": "d6a0dd883ba2bfc7",
+          "title": "［韓国発 食と農のいま］選別機データの標準化 農産物情報を一元管理",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAxR1RUcmlWdVhmeFVUUWFzanRXRHl6X21JOVZwR1Y0YVZIdG1uQ3YySEFSTHlKOHhfYTNhM2VlckVQS1EtY0N0RS1CNjhPQzR5VkFLME1IQQ?oc=5",
+          "source": "日本農業新聞",
+          "published_at": "2026-11-29T20:01:20Z",
           "language": "ja",
           "category": "food_machinery",
           "link_provider": "google_news_rss"
@@ -166,6 +166,16 @@
     "food_factory": {
       "label": "食品工場",
       "articles": [
+        {
+          "id": "4a6517fbbf03e8ec",
+          "title": "ネッスー、国分グループ本社と「食品工場Week【東京】」に出展・講演｜食品メーカー17社が参画する、未利用食品を、児童扶養手当を受給する子育て家庭へ届ける仕組みを紹介",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5WZWlWMUFOdzBLYXBsRUZ6bThxamNaRFlNVFNWdll5OXFjWW9UMlBRZXdjSkxvZC0yNEdOWUdlYV9yQTJFSENZY01GRjB3dElIR1J3T0tEVHpwZ0J0a2FGRllHdHRNeDVYMGc?oc=5",
+          "source": "PR TIMES",
+          "published_at": "2026-11-12T08:00:00Z",
+          "language": "ja",
+          "category": "food_factory",
+          "link_provider": "google_news_rss"
+        },
         {
           "id": "ea8cc79be8189080",
           "title": "帳票管理のカミナシ、物流・食品工場のAI活用支援 22億円調達",
@@ -225,16 +235,6 @@
           "language": "ja",
           "category": "food_factory",
           "link_provider": "google_news_rss"
-        },
-        {
-          "id": "da08e62b375963e9",
-          "title": "第7回 食品工場Week【11/18〜11/20・東京ビッグサイト】｜RX Japan合同会社",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5QX2J0Wk04SjIzdXFySm5vUnVEUWh6T0dPcXUzaG15UTBOVDRNdEo1ZjIwZ09GMzRFQzlObGdhbm1vSl9DRWRsWmF6TENxTFZ6cHo0aGdRUUxvTHdJX3BUVl92b1BGaDdhLWVWcGNIQk5jRVk?oc=5",
-          "source": "event-marketing.co.jp",
-          "published_at": "2026-11-18T08:00:00Z",
-          "language": "ja",
-          "category": "food_factory",
-          "link_provider": "google_news_rss"
         }
       ]
     },
@@ -252,6 +252,16 @@
           "link_provider": "google_news_rss"
         },
         {
+          "id": "0d0144a825e7d602",
+          "title": "ニシムタ／鹿児島市に「（仮称）スーパーセンターニシムタ明和店（店舗面積7249m2）」27年10月1日新設",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ObDhteThzeUI4QTFqSlF4N2tXXzVEX2MzZGJwNXVvNUVYTHhTb0ppWktkb0FoamJLNHVtNkZYVkNQajdIU1NISElpVWVKbVBzZTU3WjVB?oc=5",
+          "source": "流通ニュース",
+          "published_at": "2026-11-26T01:30:00Z",
+          "language": "ja",
+          "category": "retail",
+          "link_provider": "google_news_rss"
+        },
+        {
           "id": "75f47ed2a7abfd6d",
           "title": "トライアル／茨城県常陸太田市に「スーパーセンタートライアル常陸太田店（店舗面積3844m2）」27年6月8日新設",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5iRXgyZ3VXYmkyTGg4bDU0SG5Yem5QZUdFLUY1Ukowa00zVkQzakpJLTZUU3poX3c5R05XaVM0NlYxZ29FcXFSM2wwemNzYzB5SjhNYkxB?oc=5",
@@ -262,11 +272,11 @@
           "link_provider": "google_news_rss"
         },
         {
-          "id": "826db8891e8120fe",
-          "title": "食品スーパーマーケット「大阪屋ショップGO！粟島店」オープンのお知らせ",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBtSjZESmtCT2VTaGFDUDgxRTVibVp1QVRWQzlPc25ZMWRQN3JkLU5zSmMxSlhyT2diSlJtWjJmS2FoMVFsNGFaN3llWEZTeHF0aExiTWVia0JNX0FxNkdNYzJ2ZTg2OXFwSWc?oc=5",
-          "source": "PR TIMES",
-          "published_at": "2026-11-19T08:00:00Z",
+          "id": "c1837eeb67326bb8",
+          "title": "イオン東北／福島県相馬市に「（仮称）イオン相馬店（店舗面積5802m2）」27年6月14日新設",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBUaXdaOUJ2b3FrQkowZ2cxMmhrREFIZS1Wb2RzRTNuU1MxRTRKQ2F2Vkd3d0hONl9UeTJLNS1oTUxPUzd5WnRwUmhpSk5Qb1RFOXJtR0pR?oc=5",
+          "source": "流通ニュース",
+          "published_at": "2026-11-20T08:00:00Z",
           "language": "ja",
           "category": "retail",
           "link_provider": "google_news_rss"
@@ -292,21 +302,11 @@
           "link_provider": "google_news_rss"
         },
         {
-          "id": "b6e09f88636c8eed",
-          "title": "クスリのアオキ／宮城県・香川県に計3店舗、27年6月新設",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5jQXRTaWRMcE1rVGZTbzBkTC1lVWFkUGtJUmE0bG9INjFXM01XYXdSMjZZTjQ1ZV9Qc2ZSdzlRRXNKejF6Rmo1OEJhS0JmamlqTWdISTdR?oc=5",
+          "id": "605d9e80d1ab47b0",
+          "title": "バロー、コーナン商事／奈良県生駒市に「生駒壱分商業施設（店舗面積4752m2）」27年5月18日新設",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1OOVltZ1R2ZF8tQVUwaXVEc3IxUFlQWnBzdXMya1NpQnhtOGQwaDMtdTNELTZUMlhCa1ZoT3RVcHZlUkZZOWZ2a29BY1o0RWZDWFotcVln?oc=5",
           "source": "流通ニュース",
-          "published_at": "2026-11-11T08:00:00Z",
-          "language": "ja",
-          "category": "retail",
-          "link_provider": "google_news_rss"
-        },
-        {
-          "id": "04f3743167ba0b3b",
-          "title": "ヤオコーほか／神奈川県横浜市に「（仮称）戸塚駅西口商業施設計画（店舗面積3618m2）」27年6月20日新設",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE11VEY5LWdnbm1Fb1VwSHhJLWktNVNVclZoRHNRT2hjX1lWVXdhcGVEWnMxWnlEOEE4eFRUYm9rRTJlRU5QZnExdkRjRXdtcG1NdGU5eUlB?oc=5",
-          "source": "流通ニュース",
-          "published_at": "2026-11-11T08:00:00Z",
+          "published_at": "2026-11-12T08:00:00Z",
           "language": "ja",
           "category": "retail",
           "link_provider": "google_news_rss"
@@ -389,7 +389,7 @@
       ]
     }
   },
-  "last_attempt_at": "2026-11-29T20:41:36Z",
-  "last_success_at": "2026-11-29T20:41:36Z",
+  "last_attempt_at": "2026-11-30T08:42:39Z",
+  "last_success_at": "2026-11-30T08:42:39Z",
   "consecutive_failure_count": 0
 }
