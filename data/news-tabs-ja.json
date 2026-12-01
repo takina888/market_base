@@ -1,17 +1,20 @@
 {
   "schema_version": 2,
-  "status": "live",
+  "status": "partial",
   "language": "ja",
-  "generated_at": "2026-11-30T08:42:39Z",
+  "generated_at": "2026-12-01T02:36:29Z",
   "successful_categories": [
     "regulations",
     "food_machinery",
     "food_factory",
-    "retail",
     "overseas"
   ],
-  "retained_categories": [],
-  "failed_categories": {},
+  "retained_categories": [
+    "regulations"
+  ],
+  "failed_categories": {
+    "retail": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
   "categories": {
     "overseas": {
       "label": "海外ニュース",
@@ -27,61 +30,61 @@
           "link_provider": "google_news_rss"
         },
         {
-          "id": "bbf559c67875c822",
-          "title": "国際電気標準会議（IEC）2029年大会の横浜開催が決定しました",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9JRnVidXd1aGZLd2FyZjBDUG9XV05kTnVoTjEyWE1NNXNNdURzZFNqbzVfNXVraWNCWEhBTk84ZjZQWGJwSGR5TXFTZXdSaUQ1V1pxb0FlemJqcy1fN0pCUHdUZw?oc=5",
+          "id": "e40437aa82a14846",
+          "title": "若山経済産業大臣政務官はモロッコ王国のムッズール産業・貿易・投資・経済包摂大臣とオンライン会談を実施しました",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5RNmgzVXR3cWxzVk1QbW4yMVVRWXNTRDNCMWU2NUNwUHBKamZIVXJvRkx2ZUpNcDM2MWo0V0xmNnhBUTlIbVN2Z3hDcHlaQmxYLS1fOXp5ZnpEbm8ybW4za0dfYw?oc=5",
           "source": "経済産業省",
-          "published_at": "2026-11-24T01:18:08Z",
+          "published_at": "2026-11-26T10:33:14Z",
           "language": "ja",
           "category": "overseas",
           "link_provider": "google_news_rss"
         },
         {
-          "id": "6c3815bed4a2d262",
-          "title": "カサス＝サモラ民主主義・選挙支援国際研究所（IDEA）事務局長による藤井外務大臣政務官表敬",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9JNDZVVzU3VmxlRzVNaEhuZ1Z3QTlCcS1fdFlYQXpkWTFrUDlyNEw2OTBycVpXc1RTRGdWTFYzYVB1eEc0TWpXSWN6ZkFsd2lfTlNEQ1VJTHZMeGlyckZIYVJfY1M1OFQ0bzdmSDlQTU9PSWs4a3VV?oc=5",
-          "source": "Ministry of Foreign Affairs of Japan",
-          "published_at": "2026-11-30T07:50:19Z",
+          "id": "8949f1533f5f511c",
+          "title": "【日本赤十字社 海外たすけあい募金2026】 それでも赤十字は、支援を届け続ける。",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9oaXppT09OWWhaOUtBQm5kTWkxLWI4ZnN1c0gxUkVrMFU0eFozTE1jajBpT0FJMHpyTk9sc0dSaFFYb1BJeFlFVmh6akM3aDV1S2lTWXZB?oc=5",
+          "source": "Yahoo!ネット募金",
+          "published_at": "2026-12-01T01:43:49Z",
           "language": "ja",
           "category": "overseas",
           "link_provider": "google_news_rss"
         },
         {
-          "id": "35c8850b5f208a0d",
-          "title": "レッサーパンダ「風太」がギネス世界記録™に認定されました！ ～飼育下で存命中の最高齢のレッサーパンダ～",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBEdFduNUoxVWlhN1JsNGlDVkNmS3gwYTRLYllCR0dqSjR0cFB5c19zcFV6NEoybUk2ZnR1UGE4RzhhN1picUh2aEZlWlBteFgyUXloWWJzWTZtN0x2YTRGbWpnYXYwdFE?oc=5",
-          "source": "千葉市",
-          "published_at": "2026-11-30T06:56:46Z",
+          "id": "3722cec03717b708",
+          "title": "令和８年度 「NHK海外たすけあい」キャンペーンが始まりました！",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0zOEhSTEZMUXo3X0l2ajRPQlJqZk1pc1NqMjk0bU5kRFkxWHFGT0VtV2paY3JjVThOOEEwMGF0WmlYUkg2aVNwbFpFQ09WVENURzRDQXVZOEp4bGxKR0pKQVlsRzNoVnQ4YU1zYTdoRllvY0JDVTY0TXBEUzVuQQ?oc=5",
+          "source": "日本赤十字社",
+          "published_at": "2026-12-01T01:42:20Z",
           "language": "ja",
           "category": "overseas",
           "link_provider": "google_news_rss"
         },
         {
-          "id": "af366655c6471a15",
-          "title": "『ゴジラ-0.0』世界興行収入が200億円超え 北米興収は外国語実写映画の歴代ランキング2位に",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1wNWR1emYwSlJsWmEySFhwdTA2QjhnRzRtS2J1MURPUGE2SUFnRVBJZDJ2NkhjYmVXTG94V1hYSlN1aGJBMzdoV0NwWVN3U2pp?oc=5",
-          "source": "Yahoo!ニュース",
-          "published_at": "2026-11-30T06:34:34Z",
+          "id": "f544e4be57932555",
+          "title": "今日1日 国際宇宙ステーション(ISS)きぼうの観察チャンス 見られる所は?(気象予報士 久保 智子 2026年12月01日)",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9mNHpHVnFtMWFSeFpiN3llUkViVzF4SlFWUXFKMDRMczRRbkFnTjNhQ0FPeEdabFlJUFdWMDZTQU9jN1dnV1lnZmQ4aThCdWtSdzF6aUljYnVMZmkxV2xDanN0N3laRGlERHRWcEZ3?oc=5",
+          "source": "tenki.jp",
+          "published_at": "2026-12-01T01:04:49Z",
           "language": "ja",
           "category": "overseas",
           "link_provider": "google_news_rss"
         },
         {
-          "id": "011c9161828bbc2f",
-          "title": "国際物流／香港で海運・航空貨物の国際会議、40以上の国から2400人超が参加",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5JX0FUYXJib0w5Z3p3emZiSVZvaE1SMFZBY1J1eFdXaE5oVHdlckVaRTZhZ0x5S0FsanVrcTI1NE5wTkF3ZVh4em92VkNlY29abVhyNw?oc=5",
-          "source": "物流ニュースのLNEWS",
-          "published_at": "2026-11-30T06:32:28Z",
+          "id": "b8de8e4c737cb344",
+          "title": "今年も「NHK海外たすけあい」キャンペーンがはじまります｜トピックス｜国際活動について",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5oaG84dzdmbUJJM2RHSjh0MjNSOF8zUTExNGs4Rkkyc1JMMEh1R0NEcDNDWjA5VjZhOUVwUDFaLWVIT2xNeU1Ya2J0dktkbERiTDl3SFgzVmNlMVVyd2JUOFp1aWQ4cUo3VGJjbEdpdw?oc=5",
+          "source": "日本赤十字社",
+          "published_at": "2026-12-01T01:02:52Z",
           "language": "ja",
           "category": "overseas",
           "link_provider": "google_news_rss"
         },
         {
-          "id": "f28b103918b38d63",
-          "title": "中国駐日大使館「四大グローバルイニシアチブの世界的意義」シンポジウムを開く",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBBU0NTUURCSHg2Q0E2Q19ZMEJoang0UjlZZm5VeXFXbTBoLUNwN2JHYXpwOUVHUXlySXp6aVotdmJQU0RDMG9BVl9Nb2NVVGRySWVyUW5zV1FXd01pd1RpV0RDT0RYY1llb2FCLUtQdDYwbmUtT2lia0JR?oc=5",
-          "source": "中华人民共和国驻日本大使馆",
-          "published_at": "2026-11-30T06:05:11Z",
+          "id": "c5aaa035bd4d455f",
+          "title": "バングラデシュ・ダッカ国際空港の国際線ターミナル運営事業に参画",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1neTY4VXFGSG95R21tbjRwRE5MUGJxT0doNVp2bGpHRU1mMDFXUWpWTmw1WmMyZW5RUmoyMUpfaXBuY19BbldBMU1mRjNxNmJjNFpIakJLQ25URXFIRkdJVWV3cFhlZ3JVZUtxWUJOSWZpZk9q?oc=5",
+          "source": "Sumitomo Corporation",
+          "published_at": "2026-12-01T00:30:00Z",
           "language": "ja",
           "category": "overseas",
           "link_provider": "google_news_rss"
@@ -132,10 +135,20 @@
           "link_provider": "google_news_rss"
         },
         {
-          "id": "b635ee8e1f92eff8",
+          "id": "4667b3bae1f17474",
+          "title": "FOOMA JAPAN 2027、2027年6月8日から東京ビッグサイトで開催 出展申込は10/15まで",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1MaFJLeENfZWd2UDRfM3dGd0c3eS1UTlFZdmVOdzVHSEREV3lDamFXMlZ0SzhWbjFDMkZqZVlqdUtvQnFhV0VUcEhhdDJCNGxMbDBTRUhDVW8wdw?oc=5",
+          "source": "オートメーション新聞WEB",
+          "published_at": "2026-09-10T07:00:00Z",
+          "language": "ja",
+          "category": "food_machinery",
+          "link_provider": "google_news_rss"
+        },
+        {
+          "id": "6ba862797889f2bb",
           "title": "スマート選別機の世界市場（2026年～2032年）、市場規模（リニア選別システム、ループ選別システム）・分析レポートを発表",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4zdnF1QW1RWWxuYm5fVE9LbXA4UDNaS09VM1VqaTRiREpOYi1XWjI5VHhrMGJQbXlzejZWTW9QYXFfR0kyMFBTMEVNbm1sTTQ?oc=5",
-          "source": "アットプレス",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1ZU1NndGF6RUl0VHNSLUZGUklPc1hfVDQ4RTNfWU5lOEdORmdmV2R6TmU1T2N1TGdlcElOVTZVWF9ENEVnYWpZ?oc=5",
+          "source": "Newscast.jp",
           "published_at": "2026-11-30T06:30:00Z",
           "language": "ja",
           "category": "food_machinery",
@@ -150,32 +163,12 @@
           "language": "ja",
           "category": "food_machinery",
           "link_provider": "google_news_rss"
-        },
-        {
-          "id": "5198373a611606e3",
-          "title": "食肉・家禽選別機の世界市場（2026年～2032年）、市場規模（ビジョン選別機、X線選別機、重量選別機）・分析レポートを発表",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5veWhoNFlIY2tnYVVQOHg2QmlPbjdyS1ViQmoza2VNZUxiVTM2eE9tVGlnZ3EtUUt2YV9rMExWSXpmR1YwVk9j?oc=5",
-          "source": "Newscast.jp",
-          "published_at": "2026-11-29T09:30:00Z",
-          "language": "ja",
-          "category": "food_machinery",
-          "link_provider": "google_news_rss"
         }
       ]
     },
     "food_factory": {
       "label": "食品工場",
       "articles": [
-        {
-          "id": "4a6517fbbf03e8ec",
-          "title": "ネッスー、国分グループ本社と「食品工場Week【東京】」に出展・講演｜食品メーカー17社が参画する、未利用食品を、児童扶養手当を受給する子育て家庭へ届ける仕組みを紹介",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5WZWlWMUFOdzBLYXBsRUZ6bThxamNaRFlNVFNWdll5OXFjWW9UMlBRZXdjSkxvZC0yNEdOWUdlYV9yQTJFSENZY01GRjB3dElIR1J3T0tEVHpwZ0J0a2FGRllHdHRNeDVYMGc?oc=5",
-          "source": "PR TIMES",
-          "published_at": "2026-11-12T08:00:00Z",
-          "language": "ja",
-          "category": "food_factory",
-          "link_provider": "google_news_rss"
-        },
         {
           "id": "ea8cc79be8189080",
           "title": "帳票管理のカミナシ、物流・食品工場のAI活用支援 22億円調達",
@@ -232,6 +225,16 @@
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9fRnBoUERHOFY5NnNvaGtJNFFTSEtQaS00T1ltamVCeVFSbXcwS1dUMTl0NmgzWkFTNVBkNHpROW9iYmhEdVp2b29ibHdrZ0dxM2oxcQ?oc=5",
           "source": "note",
           "published_at": "2026-11-28T07:28:54Z",
+          "language": "ja",
+          "category": "food_factory",
+          "link_provider": "google_news_rss"
+        },
+        {
+          "id": "da08e62b375963e9",
+          "title": "第7回 食品工場Week【11/18〜11/20・東京ビッグサイト】｜RX Japan合同会社",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5QX2J0Wk04SjIzdXFySm5vUnVEUWh6T0dPcXUzaG15UTBOVDRNdEo1ZjIwZ09GMzRFQzlObGdhbm1vSl9DRWRsWmF6TENxTFZ6cHo0aGdRUUxvTHdJX3BUVl92b1BGaDdhLWVWcGNIQk5jRVk?oc=5",
+          "source": "event-marketing.co.jp",
+          "published_at": "2026-11-18T08:00:00Z",
           "language": "ja",
           "category": "food_factory",
           "link_provider": "google_news_rss"
@@ -389,7 +392,7 @@
       ]
     }
   },
-  "last_attempt_at": "2026-11-30T08:42:39Z",
-  "last_success_at": "2026-11-30T08:42:39Z",
+  "last_attempt_at": "2026-12-01T02:36:29Z",
+  "last_success_at": "2026-12-01T02:36:29Z",
   "consecutive_failure_count": 0
 }
