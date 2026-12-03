@@ -2,7 +2,7 @@
   "schema_version": 2,
   "status": "partial",
   "language": "ja",
-  "generated_at": "2026-12-02T03:04:05Z",
+  "generated_at": "2026-12-03T07:49:50Z",
   "successful_categories": [
     "regulations",
     "food_machinery",
@@ -19,71 +19,71 @@
       "label": "海外ニュース",
       "articles": [
         {
-          "id": "fe1f2acc7d0ba572",
-          "title": "セレブラス・システムズ、ブルーム・エナジー 海外市場ビュー&米国株ピックアップ（12月2日）",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1mdnE1TkRvazFzakVVUk1IZzZXcEtZZVUwdjhBT2dBNmk3ZTlyUFVWYXpQbjF3RVhlLXIzMmJEMUhJN1ViQW1WWHoxVVBNUW11MWY1azR2N1k4bllGelhWbF9WUTVudGtROC1uSmE5dU5ZN3FTRE9SYnlzWC13UQ?oc=5",
+          "id": "617bff75ff3eab7c",
+          "title": "医薬品規制調和国際会議（ICH）が開催されました ～３ガイドラインが整備されました",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5yMFRNMWVObUVieWZyY2UweVBZSHkwOHJFd0xiS0lKNEZyT0h0SGlRTDA5Q2pSUkE2cFVPZlM0a2JXc2N6aFNEckF4OXN0RTFhNVVUOWdpdzI?oc=5",
+          "source": "厚生労働省",
+          "published_at": "2026-12-02T05:05:50Z",
+          "language": "ja",
+          "category": "overseas",
+          "link_provider": "google_news_rss"
+        },
+        {
+          "id": "8d28ff5d5e53a6e0",
+          "title": "三洋貿易[3176]：自己株式の取得状況に関するお知らせ 2026年12月2日(適時開示) ：日経会社情報DIGITAL",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNnUzbG5hQlJsV0VNYWtFZnJkV0xFSkxieGRIZnAxcTFGbkFkbno5b1R3VzRhTm5YaHVfV3FYUXBKbk1OcnpaVl9GWWR1ZHRIamtpcW91TmhhampNV2NuWVJSM3dlTGFBNzBjQWlSVGNONDhDNVZ0ZDZDZ0QzVjVNUEx3cTdZTWRaVk4yUml1TXZRc2ppWVpiQWFNTEhzMEZtNDFqWGhzNDlCeGNxanpWOHlWVkJ2T1l2SkJkdUpHbndGLWwxbU5ORHY3ZGQ?oc=5",
           "source": "日本経済新聞",
-          "published_at": "2026-12-02T01:15:25Z",
+          "published_at": "2026-12-02T05:00:00Z",
           "language": "ja",
           "category": "overseas",
           "link_provider": "google_news_rss"
         },
         {
-          "id": "a7ed751d55d387ce",
-          "title": "中国製造業の現在地 中国の製造業と海外投資（1）",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOR2tDNnp0X0o5cWM1Vm9DbGVROUEweUNZN3V2dDIwREE1YkktQUJwbm90MDBhUW1LTEhYZWdsY3VQdXF0Rk5wOHNXNTJzTVVpeHJUSTU2V05IcTItMFFkcE9OVzhUZ3lzMjhQWW0zUUZhQ3dkMDdCSi1uOEtuajNfLTZlV2dvUQ?oc=5",
+          "id": "2b633760fb795966",
+          "title": "米シカゴで世界最大級のプライベートブランド（PB）見本市開催、ジャパンブースで日本産食品をPR(日本、米国) | ビジネス短信",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAwb0VjSGd6eFRtYURtSlV0WXFyeExzTzNrTjhKTjhSTFZoYzItQm9KWVA1ZVZ2MTdfQ0RCY3pPblMzUnB5cmtPdWFBVHpUTlQwZTlkejdoZFV2a1FJejFjMDZoNm5vY0tGdFR6RUR3?oc=5",
           "source": "ジェトロ（日本貿易振興機構）",
-          "published_at": "2026-11-27T03:37:31Z",
+          "published_at": "2026-12-02T03:34:01Z",
           "language": "ja",
           "category": "overseas",
           "link_provider": "google_news_rss"
         },
         {
-          "id": "37aa9ce55d1b3417",
-          "title": "野村 世界業種別投資シリーズ(世界半導体株投資)【01313098】：基準価格・投資信託情報",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE13U2tSeDgwM2x6NWhvM3FQd3VfcU94dTd0MFRoUFVUZVZGOGNpWDdXQ1FoQk5kSmkxWHpxNkZyWDJoWjVrcVNZNWh4WWlVMUkxMDZHRA?oc=5",
-          "source": "Yahoo!ファイナンス",
-          "published_at": "2026-12-02T01:15:34Z",
+          "id": "6b210a57005b11c1",
+          "title": "極東貿易[8093]：自己株式の取得状況に関するお知らせ 2026年12月1日(適時開示) ：日経会社情報DIGITAL",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNeGNQZTdMT2VJNG5oTUl0dENfbU9SdFBEUTBkN0hUbWJUNHBlYTNkOVRTMVBwelQxQm1XUHFSaFZWUTVPeGd2VUFHYnlNNmNWaE44VEE4TXh4NDA2QWZacFo5NlBIdzJ1QVdBZlR2Z2Z0WU5YNnNOMkR5UDRHY2tOVlFoQzV3VHVuVlUySGV3SFJCNkFDTnZrODlFYmE0OE9DT1QxSW9QczQ5Z2ZPVldsTnNOSHNEVXpueGZzS2lsbHRYLWVJWDBCNWRBREM?oc=5",
+          "source": "日本経済新聞",
+          "published_at": "2026-12-01T08:30:00Z",
           "language": "ja",
           "category": "overseas",
           "link_provider": "google_news_rss"
         },
         {
-          "id": "da5a76ac27c0e1db",
-          "title": "【NHK海外たすけあい】災害に備え、地域の暮らしを支える－東ティモールの給水・衛生活動｜トピックス｜国際活動について",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBFUktENW05YWtOLUF5d1NrdXUzNE51SDF6ajRqakpQSVZ6NmY2cVpycnQ5WVozWGVIVmRCMGlMQ18xdFMtTGR2YjV5M2lPUlpRSDF2d0RFYXljdU1JcE1ucWJ5bXZZSGkzMzR4dmlLcw?oc=5",
-          "source": "日本赤十字社",
-          "published_at": "2026-12-02T01:02:25Z",
+          "id": "678e5d33ba22a72c",
+          "title": "世界食糧計画（WFP）国会議員連盟一行による生稲外務大臣政務官表敬｜外務省",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4xamRxSHFWcl84YXNsSW9xa3BHb0JoTDJfUDR6TVFBVGpoanR4WFNGVzBkWWRraHY3S044M0RrRHJLa01jay1laFRwRmxGNXNwVl9iYlVaNm0zTHd2RG1maV9peGRZcjZPLUU0WWlR?oc=5",
+          "source": "Ministry of Foreign Affairs of Japan",
+          "published_at": "2026-12-03T06:44:49Z",
           "language": "ja",
           "category": "overseas",
           "link_provider": "google_news_rss"
         },
         {
-          "id": "8c617609539c8357",
-          "title": "フィリピン・北ルソン農業協同組合ご一行が国際農研を訪問",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1sS202cTdacEVfQnJrdTY5S28yaHFwMW53cHg4NUZYRG5rRkVRNmw0R2xhZ0R5aHRuUzRERjZXcUstZ3FJelF3dE5nLXM0VUNzVmZNUTBxR1VDNUw1ZHY0?oc=5",
-          "source": "国際農林水産業研究センター | JIRCAS",
-          "published_at": "2026-12-02T00:55:35Z",
+          "id": "99007b08924874b0",
+          "title": "国際女性デーイベント「BE YOU in KOBE 2027」開催決定！ トークも体験も！\"私らしい選択\"に出会う1日",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9lWUdMMS00cUFkV0RScWlzNzhKN1p1Z1hpbFJ6S2haX3dhNDgteVR6UFFoTUhXcVN4aGNCdjhvenJiaWVoenB2M1ozTFBpZjhCd2FjeXJJYUxaengweTAycHZn?oc=5",
+          "source": "神戸市",
+          "published_at": "2026-12-03T06:20:38Z",
           "language": "ja",
           "category": "overseas",
           "link_provider": "google_news_rss"
         },
         {
-          "id": "5401063974a9daa8",
-          "title": "英語赤点・不登校から海外大学へ進学（上） メルボルン大学のゆうたさんが語る、海外進学という選択肢",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5UMjQ1SnVCTGpaRm5GM25MdDZkT3hBT0pYZG83bUdHQTdCTURfQjVDVHE0MVVMZFEyV2FGbm1pTDV4WnZGNmhiNHU1MGNlWnlOLWlFWmlB?oc=5",
-          "source": "朝日新聞",
-          "published_at": "2026-12-01T22:35:07Z",
-          "language": "ja",
-          "category": "overseas",
-          "link_provider": "google_news_rss"
-        },
-        {
-          "id": "8ddec935aa18b2af",
-          "title": "核なき世界へ共に貢献",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1hSE85V0FUYW42SGx1S3JvcVQ5emdMTjVKVC1zMTRsOG9kaW5weGMxRXZOeDYzM3p2ZHMxVk1rUUNBcmlOMWhVOGpTTk5rWEpvNkZiV2xFQk5KUnJsOVNj?oc=5",
-          "source": "選挙ドットコム",
-          "published_at": "2026-12-01T22:18:45Z",
+          "id": "e623a43860a792e5",
+          "title": "国際シンポジウム「2030年とその先を見据えた海洋行動の強化に向けて」への生稲外務大臣政務官の出席",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9pcDhZOGt6TVFhajVudGRUdFZ5aTJ2LXZhbDQ5aVpBX2x5Q3RQY3F6enBMME44WjBVb1c2N2w5WTMtNWdCUk9OQ3d0by0xTVRrN1ZUOGV0emxpOHFacnNNX1VDUUhBVmFxRnc?oc=5",
+          "source": "Ministry of Foreign Affairs of Japan",
+          "published_at": "2026-12-03T05:14:49Z",
           "language": "ja",
           "category": "overseas",
           "link_provider": "google_news_rss"
@@ -144,21 +144,21 @@
           "link_provider": "google_news_rss"
         },
         {
-          "id": "6ba862797889f2bb",
-          "title": "スマート選別機の世界市場（2026年～2032年）、市場規模（リニア選別システム、ループ選別システム）・分析レポートを発表",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1ZU1NndGF6RUl0VHNSLUZGUklPc1hfVDQ4RTNfWU5lOEdORmdmV2R6TmU1T2N1TGdlcElOVTZVWF9ENEVnYWpZ?oc=5",
-          "source": "Newscast.jp",
-          "published_at": "2026-11-30T06:30:00Z",
+          "id": "a85919588fd73038",
+          "title": "紙幣選別機の世界市場（2026年～2032年）、市場規模（小型、中型、大型）・分析レポートを発表",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE84NmVGS3ZfX0UxRVVzVTlxbHVSQ0JxODB3Y3lsOHJKSC1GSnJDalF1NldiY1F6US1WQ0h5VFhPeFpBbS1wTmFqTUJIdkRPV0E?oc=5",
+          "source": "アットプレス",
+          "published_at": "2026-12-02T08:00:00Z",
           "language": "ja",
           "category": "food_machinery",
           "link_provider": "google_news_rss"
         },
         {
-          "id": "d6a0dd883ba2bfc7",
-          "title": "［韓国発 食と農のいま］選別機データの標準化 農産物情報を一元管理",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAxR1RUcmlWdVhmeFVUUWFzanRXRHl6X21JOVZwR1Y0YVZIdG1uQ3YySEFSTHlKOHhfYTNhM2VlckVQS1EtY0N0RS1CNjhPQzR5VkFLME1IQQ?oc=5",
-          "source": "日本農業新聞",
-          "published_at": "2026-11-29T20:02:26Z",
+          "id": "6ba862797889f2bb",
+          "title": "スマート選別機の世界市場（2026年～2032年）、市場規模（リニア選別システム、ループ選別システム）・分析レポートを発表",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1ZU1NndGF6RUl0VHNSLUZGUklPc1hfVDQ4RTNfWU5lOEdORmdmV2R6TmU1T2N1TGdlcElOVTZVWF9ENEVnYWpZ?oc=5",
+          "source": "Newscast.jp",
+          "published_at": "2026-11-30T06:30:00Z",
           "language": "ja",
           "category": "food_machinery",
           "link_provider": "google_news_rss"
@@ -168,6 +168,26 @@
     "food_factory": {
       "label": "食品工場",
       "articles": [
+        {
+          "id": "4a6517fbbf03e8ec",
+          "title": "ネッスー、国分グループ本社と「食品工場Week【東京】」に出展・講演｜食品メーカー17社が参画する、未利用食品を、児童扶養手当を受給する子育て家庭へ届ける仕組みを紹介",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5WZWlWMUFOdzBLYXBsRUZ6bThxamNaRFlNVFNWdll5OXFjWW9UMlBRZXdjSkxvZC0yNEdOWUdlYV9yQTJFSENZY01GRjB3dElIR1J3T0tEVHpwZ0J0a2FGRllHdHRNeDVYMGc?oc=5",
+          "source": "PR TIMES",
+          "published_at": "2026-11-12T08:00:00Z",
+          "language": "ja",
+          "category": "food_factory",
+          "link_provider": "google_news_rss"
+        },
+        {
+          "id": "493fd235ced80624",
+          "title": "【設備保全DX】食品工場Week 2026に次世代設備保全クラウド「M2X」ブースを出展",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBBNzg2N2dvbS1paTRxb0pBaUpjMENlRS1NbGNFaWJyM1RKYWxCZkViVGpuOWtGc3BveDczZ1J5UVczdDdCOE1iTXRHVjFoUHBucVh3VFBhTmh1dlBMTk1VSlREbWxrUHVTTUE?oc=5",
+          "source": "PR TIMES",
+          "published_at": "2026-11-05T08:00:00Z",
+          "language": "ja",
+          "category": "food_factory",
+          "link_provider": "google_news_rss"
+        },
         {
           "id": "ea8cc79be8189080",
           "title": "帳票管理のカミナシ、物流・食品工場のAI活用支援 22億円調達",
@@ -217,26 +237,6 @@
           "language": "ja",
           "category": "food_factory",
           "link_provider": "google_news_rss"
-        },
-        {
-          "id": "e69871f61d40deca",
-          "title": "ハンバーグディッシュを自動調理・提供 「びっくりドンキー」のアレフが「食品工場Week2026」で実演販売",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9fRnBoUERHOFY5NnNvaGtJNFFTSEtQaS00T1ltamVCeVFSbXcwS1dUMTl0NmgzWkFTNVBkNHpROW9iYmhEdVp2b29ibHdrZ0dxM2oxcQ?oc=5",
-          "source": "note",
-          "published_at": "2026-11-28T07:28:54Z",
-          "language": "ja",
-          "category": "food_factory",
-          "link_provider": "google_news_rss"
-        },
-        {
-          "id": "da08e62b375963e9",
-          "title": "第7回 食品工場Week【11/18〜11/20・東京ビッグサイト】｜RX Japan合同会社",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5QX2J0Wk04SjIzdXFySm5vUnVEUWh6T0dPcXUzaG15UTBOVDRNdEo1ZjIwZ09GMzRFQzlObGdhbm1vSl9DRWRsWmF6TENxTFZ6cHo0aGdRUUxvTHdJX3BUVl92b1BGaDdhLWVWcGNIQk5jRVk?oc=5",
-          "source": "event-marketing.co.jp",
-          "published_at": "2026-11-18T08:00:00Z",
-          "language": "ja",
-          "category": "food_factory",
-          "link_provider": "google_news_rss"
         }
       ]
     },
@@ -254,21 +254,11 @@
           "link_provider": "google_news_rss"
         },
         {
-          "id": "0d0144a825e7d602",
-          "title": "ニシムタ／鹿児島市に「（仮称）スーパーセンターニシムタ明和店（店舗面積7249m2）」27年10月1日新設",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ObDhteThzeUI4QTFqSlF4N2tXXzVEX2MzZGJwNXVvNUVYTHhTb0ppWktkb0FoamJLNHVtNkZYVkNQajdIU1NISElpVWVKbVBzZTU3WjVB?oc=5",
-          "source": "流通ニュース",
-          "published_at": "2026-11-26T01:30:00Z",
-          "language": "ja",
-          "category": "retail",
-          "link_provider": "google_news_rss"
-        },
-        {
           "id": "75f47ed2a7abfd6d",
           "title": "トライアル／茨城県常陸太田市に「スーパーセンタートライアル常陸太田店（店舗面積3844m2）」27年6月8日新設",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5iRXgyZ3VXYmkyTGg4bDU0SG5Yem5QZUdFLUY1Ukowa00zVkQzakpJLTZUU3poX3c5R05XaVM0NlYxZ29FcXFSM2wwemNzYzB5SjhNYkxB?oc=5",
           "source": "流通ニュース",
-          "published_at": "2026-11-24T01:30:00Z",
+          "published_at": "2026-11-24T08:00:00Z",
           "language": "ja",
           "category": "retail",
           "link_provider": "google_news_rss"
@@ -294,21 +284,31 @@
           "link_provider": "google_news_rss"
         },
         {
-          "id": "ced6a6fb43f3552f",
-          "title": "成城石井が九州・福岡に“初”出店！ 2027年春、博多駅ビルの商業施設「アミュプラザ博多」に新店舗をオープン",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBlUDNGQ3V5WHhGLTg0c09rNWt1ZE5fTXBrQkgzWnI1RHpyUm9pOWl3c0dhZmc5dzdPOVBvZGFhS3M5azZMVy1wOGhobkRaTXh4YUJXSDl6TUJjMW9UUzF6UGgwNDFLaTdidkE?oc=5",
-          "source": "PR TIMES",
-          "published_at": "2026-11-17T08:00:00Z",
+          "id": "b6e09f88636c8eed",
+          "title": "クスリのアオキ／宮城県・香川県に計3店舗、27年6月新設",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5jQXRTaWRMcE1rVGZTbzBkTC1lVWFkUGtJUmE0bG9INjFXM01XYXdSMjZZTjQ1ZV9Qc2ZSdzlRRXNKejF6Rmo1OEJhS0JmamlqTWdISTdR?oc=5",
+          "source": "流通ニュース",
+          "published_at": "2026-11-11T08:00:00Z",
           "language": "ja",
           "category": "retail",
           "link_provider": "google_news_rss"
         },
         {
-          "id": "605d9e80d1ab47b0",
-          "title": "バロー、コーナン商事／奈良県生駒市に「生駒壱分商業施設（店舗面積4752m2）」27年5月18日新設",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1OOVltZ1R2ZF8tQVUwaXVEc3IxUFlQWnBzdXMya1NpQnhtOGQwaDMtdTNELTZUMlhCa1ZoT3RVcHZlUkZZOWZ2a29BY1o0RWZDWFotcVln?oc=5",
+          "id": "04f3743167ba0b3b",
+          "title": "ヤオコーほか／神奈川県横浜市に「（仮称）戸塚駅西口商業施設計画（店舗面積3618m2）」27年6月20日新設",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE11VEY5LWdnbm1Fb1VwSHhJLWktNVNVclZoRHNRT2hjX1lWVXdhcGVEWnMxWnlEOEE4eFRUYm9rRTJlRU5QZnExdkRjRXdtcG1NdGU5eUlB?oc=5",
           "source": "流通ニュース",
-          "published_at": "2026-11-12T08:00:00Z",
+          "published_at": "2026-11-11T08:00:00Z",
+          "language": "ja",
+          "category": "retail",
+          "link_provider": "google_news_rss"
+        },
+        {
+          "id": "dd45196d586bfe70",
+          "title": "食品特化ドンキ関東初進出 コンビニ感覚で素早く購入（共同通信）",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1qNUlZOFF3SHhJSFVfUjlrMWxidjBfUDR6dEhXSG82cnhjU1VlMUplX0hjRTlteER0ZFRhUnB5WGVVc3ZmUThMRGJkOGZsVmFTVGhTSnh0X3F4Q2Q3OFpSZFdkdU9OdEJoWmc2elJFMWpRLVMyTG1YcnNQSVdLT1E?oc=5",
+          "source": "Yahoo!ニュース",
+          "published_at": "2026-11-30T07:01:32Z",
           "language": "ja",
           "category": "retail",
           "link_provider": "google_news_rss"
@@ -318,6 +318,16 @@
     "regulations": {
       "label": "規制関連",
       "articles": [
+        {
+          "id": "cb6560f7cd930771",
+          "title": "技術基準と規制を通じて食品の品質を強化する。",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPX1ljNFEtSTNJS2ctNjgwSkljOEVOb0pibzBvUDMxV2tZTzlIUW5PLUFFR3hNaHI1cTAxbjctQmU0VG5vdW8yY1pEOFVlRmdLdFlyNGlxVnlEaDlkWVh6QmhmZHRwR2NpdUJ2aTNWUTdOVlY4QXlpNU5tSXBtNmV2dm9Md3UzcXJER0E?oc=5",
+          "source": "Vietnam.vn",
+          "published_at": "2026-12-03T04:49:42Z",
+          "language": "ja",
+          "category": "regulations",
+          "link_provider": "google_news_rss"
+        },
         {
           "id": "fd64c35513771cb4",
           "title": "EUのバッテリー・包装材規制が輸出企業に負担、政府がWTOで貿易障壁を提起",
@@ -377,21 +387,11 @@
           "language": "ja",
           "category": "regulations",
           "link_provider": "google_news_rss"
-        },
-        {
-          "id": "f9aad91c93250214",
-          "title": "寄稿／中国が化学品管理法規体系を再構築",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE42VVMycmQwUTNQdlF3bFd4LVJNS0dzeVlSRHdkQUxNU1g0WkVRWDFYdmNLUExBQ2VWWWRxWF9xb2d2OWlaRTE5ZDJjVlV2VU9oTE9B?oc=5",
-          "source": "化学工業日報 電子版",
-          "published_at": "2026-10-08T07:00:00Z",
-          "language": "ja",
-          "category": "regulations",
-          "link_provider": "google_news_rss"
         }
       ]
     }
   },
-  "last_attempt_at": "2026-12-02T03:04:05Z",
-  "last_success_at": "2026-12-02T03:04:05Z",
+  "last_attempt_at": "2026-12-03T07:49:50Z",
+  "last_success_at": "2026-12-03T07:49:50Z",
   "consecutive_failure_count": 0
 }
