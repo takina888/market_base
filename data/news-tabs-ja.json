@@ -2,7 +2,7 @@
   "schema_version": 2,
   "status": "partial",
   "language": "ja",
-  "generated_at": "2026-12-04T08:02:48Z",
+  "generated_at": "2026-12-04T20:59:25Z",
   "successful_categories": [
     "regulations",
     "food_machinery",
@@ -29,11 +29,51 @@
           "link_provider": "google_news_rss"
         },
         {
-          "id": "0e3abe33082bbb54",
-          "title": "eMAXIS Slim全世界株式(オール･カントリー)【0331418A】：基準価格・投資信託情報",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1BN1c3YjE1dGRjUzFOcHZ5cHM3U2Q2dkE2Mm1kZ3lVdUJCNi16ZDZ5LUlaaHB3V2NyVlpCTVdaRzBPVnBkT1ZxNDRhdWZrcnhvak9nQw?oc=5",
-          "source": "Yahoo!ファイナンス",
-          "published_at": "2026-12-04T05:28:27Z",
+          "id": "7315646a506d7cb2",
+          "title": "海外事業推進｜Regional PMO＜東京勤務／タイへの出張あり＞＜東京＞ | 採用情報",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9jWVAzd3BXRlVoa09ubEd3X2FTcTZIYWhMeV9RZGlGd3lzMVNWT2p4Z0JNVGZDVzNPRGx4NHdOT09nVzNsNEoyTG82b3VVUWdmTE9reWZQeUlQWjBZ?oc=5",
+          "source": "さくらインターネット",
+          "published_at": "2026-12-04T16:39:31Z",
+          "language": "ja",
+          "category": "overseas",
+          "link_provider": "google_news_rss"
+        },
+        {
+          "id": "749a9c99ca97dbae",
+          "title": "中央アジア＋日本法務大臣会合におけるサイドイベントとして、国際仲裁・調停セミナーを開催します",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBwQ0Q5dFhVUVFUTnRjbVotRFRVb0N4SDlkMHNhMnRTeVp5ZHdMX1hhaVhFWUlxYXh0dnh4TUNoZWx3S2REQ2I4Ql96NnlzQkdscDJKZURKR0xRYnJn?oc=5",
+          "source": "法務省",
+          "published_at": "2026-12-04T16:21:46Z",
+          "language": "ja",
+          "category": "overseas",
+          "link_provider": "google_news_rss"
+        },
+        {
+          "id": "2d06ac898c8b87a7",
+          "title": "福岡県議会事務局 “高すぎる海外視察”で組織的に公文書偽造 蔵内前議長の高額宿泊費隠すため手法も伝授【福岡発】",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1QNms1OXJPWkV5S3ZOMUp1bFVhT3o1LU5oSzNxd3Mxams0VjRsSWt1MWJMSGJUZXJET3hhRENud2ZaX29nUlhZUnNxamxmNThjLUEyYTh0Z0hCeUttUE1YRjBSd2FkTW1CSjZ5aDFsdmFONXlVRE55ekNEODQwQkE?oc=5",
+          "source": "Yahoo!ニュース",
+          "published_at": "2026-12-04T10:00:42Z",
+          "language": "ja",
+          "category": "overseas",
+          "link_provider": "google_news_rss"
+        },
+        {
+          "id": "07faed32a3869597",
+          "title": "福岡県議会の海外視察で公文書を偽造か 服部知事「ゆゆしき問題」（KBC九州朝日放送）",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ieVVmRXJfSFlzcGFVZW5JRWcySlpERURVY2pOUE1vWG5Vc2E1Y0tFaHhtSUYyMmViWDBzMXVIcldjZVpvLU1YMGk0bHpFSXV0M0Y3eEhlMFNUNmtQWlF1dzJxRndMeEJJNXRLYmU1U2dIdm5PVHh0YUE3VWhyQVE?oc=5",
+          "source": "Yahoo!ニュース",
+          "published_at": "2026-12-04T06:53:01Z",
+          "language": "ja",
+          "category": "overseas",
+          "link_provider": "google_news_rss"
+        },
+        {
+          "id": "0f165800543002a1",
+          "title": "蔵内氏、海外視察でスイートルーム宿泊か 職員が公文書偽造疑い（毎日新聞）",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5jR2hLNlp2N1Fyd1FZYWl0WDl0T2VEWmZsMGd4eFVYanhhenJIMkNwWFBxTnVsZ2RsUW1JaFltWG0wdENUSmdxVFZ6UURmcXlOU1BQbXZlS19yOXJCbkcxN25TTkx1Yk9rcnlrRl84eXdXSEhVN3dtOXpqNGVQWlk?oc=5",
+          "source": "Yahoo!ニュース",
+          "published_at": "2026-12-04T05:58:32Z",
           "language": "ja",
           "category": "overseas",
           "link_provider": "google_news_rss"
@@ -44,46 +84,6 @@
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5CMlhHbVlQUHlhcHZWYWcxb3BoX3ZNbVJVeHRJd2tESTJPd1RraFBrVTFLaTN4LXRiTjhJRVRDYVBVTDViZlJicmpxN1FDR21EQVUxMjcyUVEzMVAtQmJz?oc=5",
           "source": "慶應義塾",
           "published_at": "2026-12-04T04:28:21Z",
-          "language": "ja",
-          "category": "overseas",
-          "link_provider": "google_news_rss"
-        },
-        {
-          "id": "8acf5227fca41e1d",
-          "title": "ベトナム・ホーチミンに日本留学促進のための海外ネットワーク機能強化事業ホーチミン事務所を開設",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBlTjYyd3ppLXFUUlUteHN6bzFxMHBSMVhLb19QakRZd3ZCSFF6NGRNakwzamZ4TDQ4ZldWbTJScTM0RzVnS3pLa2prQV9KZ2VPTUhnTW1jRVVfcjJFdVM2N1dvaw?oc=5",
-          "source": "国立大学法人 岡山大学",
-          "published_at": "2026-12-04T02:31:08Z",
-          "language": "ja",
-          "category": "overseas",
-          "link_provider": "google_news_rss"
-        },
-        {
-          "id": "fd12d8606eb80cc7",
-          "title": "海外視察の請求書 議会事務局が書き換えさせていた 高額な宿泊費を隠すため 福岡県議会（FBS福岡放送）",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5XWVIwcjVCMnBUOWhvRjdhMmtMdjdIMUh4ajJsSzRZT3BBV3QxS1lMUlFsX1RWV2RmOE83UDlKUjlzRDE2S1RzVlN0YWxfX3NvZmV4VjFzR0dwbzNEb0xzVGJWM29KU2JQRFA0ellwaG5NRnFURHhsdE1fSHBob00?oc=5",
-          "source": "Yahoo!ニュース",
-          "published_at": "2026-12-04T02:24:00Z",
-          "language": "ja",
-          "category": "overseas",
-          "link_provider": "google_news_rss"
-        },
-        {
-          "id": "61fafcafc39e7d50",
-          "title": "SDGs企画展示 【FACT×国際機関資料室 フェアトレード展 ～その一口から、ちょっと世界を考えてみる～】",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1WZUlaLVhYNEx3NkZJdS1LcEQ1cjhhYW1pRWpxaTFZMVFsVklKWl83UDVKeDVpZmp2bW1Sb0x5c043T1daRkZCRWIwX1lUdVFZcGktM0N1WnRtUGNmelJwc2ZPVQ?oc=5",
-          "source": "中央大学",
-          "published_at": "2026-12-04T02:16:53Z",
-          "language": "ja",
-          "category": "overseas",
-          "link_provider": "google_news_rss"
-        },
-        {
-          "id": "36d594eb055a5033",
-          "title": "【#佐藤優のシン世界地図探索189】連載初の書籍化『大国のリアリズムと日本の決断』が12/4に発売!!（週プレNEWS）",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBSVXhCUkRRTEVrU0d4eHVrOGJ5TE9Kam5DY3lKVzJQbWVydlNoV3cwRnFnVll2aHJabnNYSFpxYUY4Q3dEdmE0ME93TmN2YVA3aldGY0hxX3ZhQjZuZmQ5c0FNeGZVa3l4TVBFamhPTmNmby04bzU2eDZrVGRUcm8?oc=5",
-          "source": "Yahoo!ニュース",
-          "published_at": "2026-12-04T00:43:55Z",
           "language": "ja",
           "category": "overseas",
           "link_provider": "google_news_rss"
@@ -254,26 +254,6 @@
           "link_provider": "google_news_rss"
         },
         {
-          "id": "0d0144a825e7d602",
-          "title": "ニシムタ／鹿児島市に「（仮称）スーパーセンターニシムタ明和店（店舗面積7249m2）」27年10月1日新設",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ObDhteThzeUI4QTFqSlF4N2tXXzVEX2MzZGJwNXVvNUVYTHhTb0ppWktkb0FoamJLNHVtNkZYVkNQajdIU1NISElpVWVKbVBzZTU3WjVB?oc=5",
-          "source": "流通ニュース",
-          "published_at": "2026-11-26T01:30:00Z",
-          "language": "ja",
-          "category": "retail",
-          "link_provider": "google_news_rss"
-        },
-        {
-          "id": "75f47ed2a7abfd6d",
-          "title": "トライアル／茨城県常陸太田市に「スーパーセンタートライアル常陸太田店（店舗面積3844m2）」27年6月8日新設",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5iRXgyZ3VXYmkyTGg4bDU0SG5Yem5QZUdFLUY1Ukowa00zVkQzakpJLTZUU3poX3c5R05XaVM0NlYxZ29FcXFSM2wwemNzYzB5SjhNYkxB?oc=5",
-          "source": "流通ニュース",
-          "published_at": "2026-11-24T08:00:00Z",
-          "language": "ja",
-          "category": "retail",
-          "link_provider": "google_news_rss"
-        },
-        {
           "id": "c3e76fed59a3fa4b",
           "title": "ヤオコー／大宮市場内に新店舗オープン、鮮度訴求に注力・時間帯別ニーズに対応",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFByQkdDQWRUNWowLWZHSVFyQWFnSkpURjNvcHlKbEpQYWZfMS0wM0QtYWd1VmcyMG5ZREVzTmVESzlEQmRvaHRmTGRta29EeDVoRzBscUl3?oc=5",
@@ -294,21 +274,41 @@
           "link_provider": "google_news_rss"
         },
         {
-          "id": "605d9e80d1ab47b0",
-          "title": "バロー、コーナン商事／奈良県生駒市に「生駒壱分商業施設（店舗面積4752m2）」27年5月18日新設",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1OOVltZ1R2ZF8tQVUwaXVEc3IxUFlQWnBzdXMya1NpQnhtOGQwaDMtdTNELTZUMlhCa1ZoT3RVcHZlUkZZOWZ2a29BY1o0RWZDWFotcVln?oc=5",
-          "source": "流通ニュース",
-          "published_at": "2026-11-12T08:00:00Z",
-          "language": "ja",
-          "category": "retail",
-          "link_provider": "google_news_rss"
-        },
-        {
           "id": "b6e09f88636c8eed",
           "title": "クスリのアオキ／宮城県・香川県に計3店舗、27年6月新設",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5jQXRTaWRMcE1rVGZTbzBkTC1lVWFkUGtJUmE0bG9INjFXM01XYXdSMjZZTjQ1ZV9Qc2ZSdzlRRXNKejF6Rmo1OEJhS0JmamlqTWdISTdR?oc=5",
           "source": "流通ニュース",
           "published_at": "2026-11-11T08:00:00Z",
+          "language": "ja",
+          "category": "retail",
+          "link_provider": "google_news_rss"
+        },
+        {
+          "id": "04f3743167ba0b3b",
+          "title": "ヤオコーほか／神奈川県横浜市に「（仮称）戸塚駅西口商業施設計画（店舗面積3618m2）」27年6月20日新設",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE11VEY5LWdnbm1Fb1VwSHhJLWktNVNVclZoRHNRT2hjX1lWVXdhcGVEWnMxWnlEOEE4eFRUYm9rRTJlRU5QZnExdkRjRXdtcG1NdGU5eUlB?oc=5",
+          "source": "流通ニュース",
+          "published_at": "2026-11-11T08:00:00Z",
+          "language": "ja",
+          "category": "retail",
+          "link_provider": "google_news_rss"
+        },
+        {
+          "id": "1d739540697546e3",
+          "title": "＜北海道＞帯広大空小学校跡地に新店舗を出店 12/4（金）「ローソン帯広大空町店」オープン",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9zN19NdXE1VUlIWTZ0UEgzQTVRejlCNnVfMG8tclZSaGVDeDVmX0lBSE5PLXZ3OWwxNkhjS3JNOW9SY0p3eDQtWEZZVElFS1NveGRJS2d0Q21ON0NfNnRlMGxsT0pWQ09TeDNoYzB2dw?oc=5",
+          "source": "LAWSON",
+          "published_at": "2026-12-03T02:17:15Z",
+          "language": "ja",
+          "category": "retail",
+          "link_provider": "google_news_rss"
+        },
+        {
+          "id": "dd45196d586bfe70",
+          "title": "食品特化ドンキ関東初進出 コンビニ感覚で素早く購入（共同通信）",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1qNUlZOFF3SHhJSFVfUjlrMWxidjBfUDR6dEhXSG82cnhjU1VlMUplX0hjRTlteER0ZFRhUnB5WGVVc3ZmUThMRGJkOGZsVmFTVGhTSnh0X3F4Q2Q3OFpSZFdkdU9OdEJoWmc2elJFMWpRLVMyTG1YcnNQSVdLT1E?oc=5",
+          "source": "Yahoo!ニュース",
+          "published_at": "2026-11-30T07:01:32Z",
           "language": "ja",
           "category": "retail",
           "link_provider": "google_news_rss"
@@ -318,6 +318,16 @@
     "regulations": {
       "label": "規制関連",
       "articles": [
+        {
+          "id": "1e036fb13b4e9ef5",
+          "title": "元・農林水産省 輸出・国際局長の杉中淳氏がSTANDAGEの顧問に就任",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5PNFJrcy1leEJnNlYySU5LUXloQVM2b1liMDJkZzRCSUtuRHNJcUl6QXdUOEY1Q3BFYlBiYVU4LXRob3NjbFJzM3NqWTc4YmNjQ0hjaVdKdlN4N1NBSjF1a2FWXzFtVnNDZ2c?oc=5",
+          "source": "PR TIMES",
+          "published_at": "2026-11-25T02:00:02Z",
+          "language": "ja",
+          "category": "regulations",
+          "link_provider": "google_news_rss"
+        },
         {
           "id": "cb6560f7cd930771",
           "title": "技術基準と規制を通じて食品の品質を強化する。",
@@ -329,11 +339,11 @@
           "link_provider": "google_news_rss"
         },
         {
-          "id": "fd64c35513771cb4",
-          "title": "EUのバッテリー・包装材規制が輸出企業に負担、政府がWTOで貿易障壁を提起",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9NWVBHTXdwdUt2amR5VkJoQWp2a3RJVXA3NXZLcEdTNkF1SC05X2pndy1TXy0yU1pXZENhMy1pOEt6TGtBRmJDU3EyVk9fdjNtcGI5Vkx4NGNKalU?oc=5",
-          "source": "亜州日報",
-          "published_at": "2026-11-13T08:00:00Z",
+          "id": "91c5d4d1e826194e",
+          "title": "商工省は、生米麺およびフォー麺に関する国家技術基準を制定した。",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORU9IWDNIREpRbjlqd2N4U2RqdTI0M3h2elhiRmMtVW1RSE52azdBN29jOVc2NFl2QlV2RjNONUVOUGhqcW4xMV9udkRjWW5LdmdhUU9Ld19mVmFFQnlwYjVicXpoekwzLXBJTkhDRWprTDdkdVVTLXpzQTN1RVl0SWdrMmxEcFdHRDhvYTZ5cFBLa0RVNWExVHFIWEdwRXM?oc=5",
+          "source": "Vietnam.vn",
+          "published_at": "2026-11-28T16:26:43Z",
           "language": "ja",
           "category": "regulations",
           "link_provider": "google_news_rss"
@@ -349,21 +359,11 @@
           "link_provider": "google_news_rss"
         },
         {
-          "id": "1e036fb13b4e9ef5",
-          "title": "元・農林水産省 輸出・国際局長の杉中淳氏がSTANDAGEの顧問に就任",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5PNFJrcy1leEJnNlYySU5LUXloQVM2b1liMDJkZzRCSUtuRHNJcUl6QXdUOEY1Q3BFYlBiYVU4LXRob3NjbFJzM3NqWTc4YmNjQ0hjaVdKdlN4N1NBSjF1a2FWXzFtVnNDZ2c?oc=5",
-          "source": "PR TIMES",
-          "published_at": "2026-11-25T02:00:02Z",
-          "language": "ja",
-          "category": "regulations",
-          "link_provider": "google_news_rss"
-        },
-        {
-          "id": "91c5d4d1e826194e",
-          "title": "商工省は、生米麺およびフォー麺に関する国家技術基準を制定した。",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORU9IWDNIREpRbjlqd2N4U2RqdTI0M3h2elhiRmMtVW1RSE52azdBN29jOVc2NFl2QlV2RjNONUVOUGhqcW4xMV9udkRjWW5LdmdhUU9Ld19mVmFFQnlwYjVicXpoekwzLXBJTkhDRWprTDdkdVVTLXpzQTN1RVl0SWdrMmxEcFdHRDhvYTZ5cFBLa0RVNWExVHFIWEdwRXM?oc=5",
-          "source": "Vietnam.vn",
-          "published_at": "2026-11-28T16:26:43Z",
+          "id": "fd64c35513771cb4",
+          "title": "EUのバッテリー・包装材規制が輸出企業に負担、政府がWTOで貿易障壁を提起",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9NWVBHTXdwdUt2amR5VkJoQWp2a3RJVXA3NXZLcEdTNkF1SC05X2pndy1TXy0yU1pXZENhMy1pOEt6TGtBRmJDU3EyVk9fdjNtcGI5Vkx4NGNKalU?oc=5",
+          "source": "亜州日報",
+          "published_at": "2026-11-13T08:00:00Z",
           "language": "ja",
           "category": "regulations",
           "link_provider": "google_news_rss"
@@ -391,7 +391,7 @@
       ]
     }
   },
-  "last_attempt_at": "2026-12-04T08:02:48Z",
-  "last_success_at": "2026-12-04T08:02:48Z",
+  "last_attempt_at": "2026-12-04T20:59:25Z",
+  "last_success_at": "2026-12-04T20:59:25Z",
   "consecutive_failure_count": 0
 }
