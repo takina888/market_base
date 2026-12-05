@@ -2,7 +2,7 @@
   "schema_version": 2,
   "status": "partial",
   "language": "ja",
-  "generated_at": "2026-12-04T20:59:25Z",
+  "generated_at": "2026-12-05T08:03:00Z",
   "successful_categories": [
     "regulations",
     "food_machinery",
@@ -29,6 +29,46 @@
           "link_provider": "google_news_rss"
         },
         {
+          "id": "60cc57b7845744f5",
+          "title": "福岡県議会の海外視察費、高級ホテル宿泊を隠すため不正支出…旅行業者への委託費水増し「慣例だった」",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA2X1d0b3ZFMURHcG5ybnRXZ1EtaF81QUlCSHZwNjlEOThEYXRMOVU0aGUwYk14UkdOVjhvZjM3SXBfWjh5NmZnZ3JodUdZaFpyb0VBN29BajZtRmhtd2dkdVFua2JSVmxXc3RjWEZmWVRWOEIxM0NjUGVnM1ZxREU?oc=5",
+          "source": "Yahoo!ニュース",
+          "published_at": "2026-12-05T01:11:39Z",
+          "language": "ja",
+          "category": "overseas",
+          "link_provider": "google_news_rss"
+        },
+        {
+          "id": "1401d6be421bea0b",
+          "title": "韓国語でつながる世界 ― 日・米・中3か国の大学生による国際オンライン交流プロジェクト",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9iNEFYc0hXbDZJWTRaVkxGbVMtZ2dLTzgycVhZR1NXQi1kRDlac0NETURiZFVmNUEzbjFZRUxaVVIxZlFoTHpla2hiazFnb2ZKcTljNVJNazFfaHdiQXVZ?oc=5",
+          "source": "北海商科大学",
+          "published_at": "2026-12-05T01:01:19Z",
+          "language": "ja",
+          "category": "overseas",
+          "link_provider": "google_news_rss"
+        },
+        {
+          "id": "ae1555a09be16707",
+          "title": "＜2026/12/4＞＼国際標準化を産業競争力に結び付け、国際的ルール形成を主導／大阪大学と日本規格協会が「国際標準化推進に関する連携協定」を締結－国際標準化の戦略的支援、国際標準化支援人材の育成等を推進－ － 大阪大学",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTkRod090MUhkMjNUODhtZmRYdl9jZG1UZDVQUlN2bHZqWGdPTjRoeVVudy1seWltcTI2bVNDcktaYnRob2FscDRJQnAtZ2VCNE5GN0ZsbE9kb0ZTVTFJUlZSME1aZllfR2U0UEFmVktWUl90TUQ5V0k0cTVJbERsRE9hY25fTHN4czNiQQ?oc=5",
+          "source": "大阪大学",
+          "published_at": "2026-12-04T23:15:39Z",
+          "language": "ja",
+          "category": "overseas",
+          "link_provider": "google_news_rss"
+        },
+        {
+          "id": "e954c4e2eed3d893",
+          "title": "【一問一答】職員の「おかしい」の声もむなしく…福岡県議会の海外視察 高額宿泊費“隠ぺい”問題(3)",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0tZ1F1UlJGUnlPVVdVMnhVVDhWb3NpcXgwMWJ5MEZDa1JJdWZlMDE3bzJHaGhaWjdraFZ1VE16cGREcWxnVjJSY1BfUWR5aWEyNWxxTERiVkpPV21qUFp5V0dCMA?oc=5",
+          "source": "福岡TNCニュース",
+          "published_at": "2026-12-04T21:24:57Z",
+          "language": "ja",
+          "category": "overseas",
+          "link_provider": "google_news_rss"
+        },
+        {
           "id": "7315646a506d7cb2",
           "title": "海外事業推進｜Regional PMO＜東京勤務／タイへの出張あり＞＜東京＞ | 採用情報",
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9jWVAzd3BXRlVoa09ubEd3X2FTcTZIYWhMeV9RZGlGd3lzMVNWT2p4Z0JNVGZDVzNPRGx4NHdOT09nVzNsNEoyTG82b3VVUWdmTE9reWZQeUlQWjBZ?oc=5",
@@ -44,46 +84,6 @@
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBwQ0Q5dFhVUVFUTnRjbVotRFRVb0N4SDlkMHNhMnRTeVp5ZHdMX1hhaVhFWUlxYXh0dnh4TUNoZWx3S2REQ2I4Ql96NnlzQkdscDJKZURKR0xRYnJn?oc=5",
           "source": "法務省",
           "published_at": "2026-12-04T16:21:46Z",
-          "language": "ja",
-          "category": "overseas",
-          "link_provider": "google_news_rss"
-        },
-        {
-          "id": "2d06ac898c8b87a7",
-          "title": "福岡県議会事務局 “高すぎる海外視察”で組織的に公文書偽造 蔵内前議長の高額宿泊費隠すため手法も伝授【福岡発】",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1QNms1OXJPWkV5S3ZOMUp1bFVhT3o1LU5oSzNxd3Mxams0VjRsSWt1MWJMSGJUZXJET3hhRENud2ZaX29nUlhZUnNxamxmNThjLUEyYTh0Z0hCeUttUE1YRjBSd2FkTW1CSjZ5aDFsdmFONXlVRE55ekNEODQwQkE?oc=5",
-          "source": "Yahoo!ニュース",
-          "published_at": "2026-12-04T10:00:42Z",
-          "language": "ja",
-          "category": "overseas",
-          "link_provider": "google_news_rss"
-        },
-        {
-          "id": "07faed32a3869597",
-          "title": "福岡県議会の海外視察で公文書を偽造か 服部知事「ゆゆしき問題」（KBC九州朝日放送）",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ieVVmRXJfSFlzcGFVZW5JRWcySlpERURVY2pOUE1vWG5Vc2E1Y0tFaHhtSUYyMmViWDBzMXVIcldjZVpvLU1YMGk0bHpFSXV0M0Y3eEhlMFNUNmtQWlF1dzJxRndMeEJJNXRLYmU1U2dIdm5PVHh0YUE3VWhyQVE?oc=5",
-          "source": "Yahoo!ニュース",
-          "published_at": "2026-12-04T06:53:01Z",
-          "language": "ja",
-          "category": "overseas",
-          "link_provider": "google_news_rss"
-        },
-        {
-          "id": "0f165800543002a1",
-          "title": "蔵内氏、海外視察でスイートルーム宿泊か 職員が公文書偽造疑い（毎日新聞）",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5jR2hLNlp2N1Fyd1FZYWl0WDl0T2VEWmZsMGd4eFVYanhhenJIMkNwWFBxTnVsZ2RsUW1JaFltWG0wdENUSmdxVFZ6UURmcXlOU1BQbXZlS19yOXJCbkcxN25TTkx1Yk9rcnlrRl84eXdXSEhVN3dtOXpqNGVQWlk?oc=5",
-          "source": "Yahoo!ニュース",
-          "published_at": "2026-12-04T05:58:32Z",
-          "language": "ja",
-          "category": "overseas",
-          "link_provider": "google_news_rss"
-        },
-        {
-          "id": "8bb4ea2b4f872556",
-          "title": "国際刑事裁判所（ICC）・慶應義塾大学主催 第2回アジア太平洋学術フォーラム開催",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5CMlhHbVlQUHlhcHZWYWcxb3BoX3ZNbVJVeHRJd2tESTJPd1RraFBrVTFLaTN4LXRiTjhJRVRDYVBVTDViZlJicmpxN1FDR21EQVUxMjcyUVEzMVAtQmJz?oc=5",
-          "source": "慶應義塾",
-          "published_at": "2026-12-04T04:28:21Z",
           "language": "ja",
           "category": "overseas",
           "link_provider": "google_news_rss"
@@ -248,7 +248,7 @@
           "title": "松源／和歌山県新宮市に「新宮店（店舗面積3690m2）」27年7月1日新設",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5pYUY4bHhiZmxjUEU4NDNCZlc2VnBnLXdiT0hOTERXMHVHQW1CZWptaGlxemRYM18yLUpaN1FWNW1xalZ1cXZrRGdWU0FUYzFtV0pSZU13?oc=5",
           "source": "流通ニュース",
-          "published_at": "2026-11-26T01:31:00Z",
+          "published_at": "2026-11-26T08:00:00Z",
           "language": "ja",
           "category": "retail",
           "link_provider": "google_news_rss"
@@ -391,7 +391,7 @@
       ]
     }
   },
-  "last_attempt_at": "2026-12-04T20:59:25Z",
-  "last_success_at": "2026-12-04T20:59:25Z",
+  "last_attempt_at": "2026-12-05T08:03:00Z",
+  "last_success_at": "2026-12-05T08:03:00Z",
   "consecutive_failure_count": 0
 }
