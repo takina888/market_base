@@ -2,7 +2,7 @@
   "schema_version": 2,
   "status": "partial",
   "language": "ja",
-  "generated_at": "2026-12-05T20:41:43Z",
+  "generated_at": "2026-12-06T07:49:29Z",
   "successful_categories": [
     "regulations",
     "food_machinery",
@@ -29,61 +29,61 @@
           "link_provider": "google_news_rss"
         },
         {
-          "id": "e954c4e2eed3d893",
-          "title": "【一問一答】職員の「おかしい」の声もむなしく…福岡県議会の海外視察 高額宿泊費“隠ぺい”問題(3)",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0tZ1F1UlJGUnlPVVdVMnhVVDhWb3NpcXgwMWJ5MEZDa1JJdWZlMDE3bzJHaGhaWjdraFZ1VE16cGREcWxnVjJSY1BfUWR5aWEyNWxxTERiVkpPV21qUFp5V0dCMA?oc=5",
+          "id": "0e3abe33082bbb54",
+          "title": "eMAXIS Slim全世界株式(オール･カントリー)【0331418A】：基準価格・投資信託情報",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1BN1c3YjE1dGRjUzFOcHZ5cHM3U2Q2dkE2Mm1kZ3lVdUJCNi16ZDZ5LUlaaHB3V2NyVlpCTVdaRzBPVnBkT1ZxNDRhdWZrcnhvak9nQw?oc=5",
+          "source": "Yahoo!ファイナンス",
+          "published_at": "2026-12-06T06:23:25Z",
+          "language": "ja",
+          "category": "overseas",
+          "link_provider": "google_news_rss"
+        },
+        {
+          "id": "3fde02d52917d156",
+          "title": "【速報】6日の「福岡国際マラソン」は大雨のため中止 県が発表",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1saHRRbFkyRmdQNXFhdExFNjllYWl0Z1B6NV9mbmZYMW1FWlBRN2M3Z29meWNLeVVEVEpxMGZCOEhMbFlCem80OExlU1I0RVBGWEk5aS0wd2xOUXNGZWdPdzhRVQ?oc=5",
           "source": "福岡TNCニュース",
-          "published_at": "2026-12-05T10:32:56Z",
+          "published_at": "2026-12-06T02:33:33Z",
           "language": "ja",
           "category": "overseas",
           "link_provider": "google_news_rss"
         },
         {
-          "id": "2eb7b6a41bd88ca6",
-          "title": "福岡県議会海外視察、百条委員長もスイート利用 議会事務局が組織的な公文書偽造認める（西日本新聞me）",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5YbmE3eW5PRlNIMGw4QUxJUE9ZcS1BRzd1MGVfZmF4bEI2M1I5WlA4UlRZRUItLWNhN3ZDaXFpTTZtZ2RIanJMNUJJTWhWN1NHX0N0Z3hzRVhxQ3N2NTFPazRiSjVFRk9CUTRhRlduVXQ0cDFkS09KdWRsaXNLTm8?oc=5",
+          "id": "950ec6110138209d",
+          "title": "福岡県議会の海外視察、随意契約後「参加議員数が増えた」増額する手法が常態化…最大１０倍・内訳示さず",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1QY2p3b2gzUmRsTTFfc2lqcUNzWlhoZ2dQT1U3eEM3R20zWHIyZVVLZjRacEZNMWRfM2ZHYTNOSm9WMXlmM1RnOGtURks1RUJ4dzhSWUxqTjRoT3NNUVNXSjJvQ2RHSzRQUDVZaUl6djdHODJ4TG9hRVpXNzJJWkk?oc=5",
           "source": "Yahoo!ニュース",
-          "published_at": "2026-12-05T05:16:51Z",
+          "published_at": "2026-12-06T01:48:31Z",
           "language": "ja",
           "category": "overseas",
           "link_provider": "google_news_rss"
         },
         {
-          "id": "6ca9d6749167239d",
-          "title": "4キャリアの“無料海外ローミング競争”が激化 楽天モバイルが10GBに増量できた理由と狙い（ITmedia Mobile）",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4wWVgyeVhzcEszNVlsZndMUVk5ZXVENWpwYTVHRFZCZGtSUEJXMVRhZ1JjSUkzaXl1ejEtNU1kQjBsMjZwdnFPRE1hUFhEQmhQUmRrRy1xQ1prQlNBcFgwM2JlbWg4aUdXd1pQX1B3TF9IX1QxUVZYQS1rSHdfVTQ?oc=5",
+          "id": "9a7a206d8be9ae0d",
+          "title": "【速報】「福岡国際マラソン2026」競技を中止 気象状況を考慮 福岡県が発表（KBC九州朝日放送）",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5GT24tYmdOWFJ3WXBqMW5zLTRkUHc0UWN3OFJOWVBtYzJQWUM1ckVPSnlPdkYtclRRellKUlRzaHlqMVdGWk1LNWNfY1pMWlI1alpBSXB4R3pPY21EVTEzN2hQZFlZZENGcUg0eFJETzBLMTZuRy1xN0xrczAwTG8?oc=5",
           "source": "Yahoo!ニュース",
-          "published_at": "2026-12-05T02:35:38Z",
+          "published_at": "2026-12-06T01:30:03Z",
           "language": "ja",
           "category": "overseas",
           "link_provider": "google_news_rss"
         },
         {
-          "id": "afbd56af0851be60",
-          "title": "「ユーチューバーより稼げる」SNS通販の世界 一度で1億円も、TikTokが表彰式（産経新聞）",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBIQ0s2NUZLUk8wWkJFcGRFbFdHWnMzbFloNEZ1b00yTGI5N0FLUXh3SzRRUzQ3VnlnRWs1RGk4THdLQUx6aHBrOW55SVN4VkNHNklCLU5ZcC1kbnR2d2Yzb1lsWDRUVmplSjBWVDJjMGFKMEFWVkV4ajBHdkdSaUk?oc=5",
+          "id": "a7c70c19589120e4",
+          "title": "9歳で「世界で最も美しい少女」と呼ばれたモデルが 20歳に…！〝驚きの成長姿〟に騒然「変わらない方がおかしい」「無加工でこれ⁈」（西スポWEB OTTO!）",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAxQUZQRUVQZHcteFFDdnNjTFprbE9LNlh6SDVYbzk3eklPSEJsVk1xZl81N2lwTWVpQV9VeEtZbkZVRE9GWDY0RzZMblpIQkViTDZZVFI4T1FxQkxYNi1SRkJnaF9YSThxMk16b3NQUUhscHItWGpBdjZBYS1rd3M?oc=5",
           "source": "Yahoo!ニュース",
-          "published_at": "2026-12-05T01:50:12Z",
+          "published_at": "2026-12-05T13:40:02Z",
           "language": "ja",
           "category": "overseas",
           "link_provider": "google_news_rss"
         },
         {
-          "id": "60cc57b7845744f5",
-          "title": "福岡県議会の海外視察費、高級ホテル宿泊を隠すため不正支出…旅行業者への委託費水増し「慣例だった」",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA2X1d0b3ZFMURHcG5ybnRXZ1EtaF81QUlCSHZwNjlEOThEYXRMOVU0aGUwYk14UkdOVjhvZjM3SXBfWjh5NmZnZ3JodUdZaFpyb0VBN29BajZtRmhtd2dkdVFua2JSVmxXc3RjWEZmWVRWOEIxM0NjUGVnM1ZxREU?oc=5",
+          "id": "4838dbff06113e0b",
+          "title": "三笠宮家の彬子さま、国際園芸博覧会会場でご自身の名前を冠した「彬姫桜」など植樹（読売新聞オンライン）",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBoVFhhbWh2Z0lubUlmb1k0V0FyLWhSalpTUmFjZFhnUExkNHMydlp2czM5d0tIX2Z2ckFlVEZHZUJpc0REVGR1RVZfdGo0d0N3RHN3WDNEMm9KcVA3SkFmNTNiZFdiQ044WWJvVFBoMmV1Xy1VWXBMa1hUc3FJVGs?oc=5",
           "source": "Yahoo!ニュース",
-          "published_at": "2026-12-05T01:11:39Z",
-          "language": "ja",
-          "category": "overseas",
-          "link_provider": "google_news_rss"
-        },
-        {
-          "id": "1401d6be421bea0b",
-          "title": "韓国語でつながる世界 ― 日・米・中3か国の大学生による国際オンライン交流プロジェクト",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9iNEFYc0hXbDZJWTRaVkxGbVMtZ2dLTzgycVhZR1NXQi1kRDlac0NETURiZFVmNUEzbjFZRUxaVVIxZlFoTHpla2hiazFnb2ZKcTljNVJNazFfaHdiQXVZ?oc=5",
-          "source": "北海商科大学",
-          "published_at": "2026-12-05T01:01:19Z",
+          "published_at": "2026-12-05T12:06:10Z",
           "language": "ja",
           "category": "overseas",
           "link_provider": "google_news_rss"
@@ -229,11 +229,11 @@
           "link_provider": "google_news_rss"
         },
         {
-          "id": "da08e62b375963e9",
-          "title": "第7回 食品工場Week【11/18〜11/20・東京ビッグサイト】｜RX Japan合同会社",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5QX2J0Wk04SjIzdXFySm5vUnVEUWh6T0dPcXUzaG15UTBOVDRNdEo1ZjIwZ09GMzRFQzlObGdhbm1vSl9DRWRsWmF6TENxTFZ6cHo0aGdRUUxvTHdJX3BUVl92b1BGaDdhLWVWcGNIQk5jRVk?oc=5",
-          "source": "event-marketing.co.jp",
-          "published_at": "2026-11-18T08:00:00Z",
+          "id": "2ae19cb2386382bf",
+          "title": "食品工場のヒューマンエラー防止を学ぶオンラインセミナー開催",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9wVEVmbmcyajZsWndyWF9CTHZYMjRKdFUyZVA5b1Z6dWZBVngwYkpLdjdvbEtpcFV6QUxEdlJTZTVXWEVFLVJ5NWc2WFN6OUVuUXRSd05JRlh6d0Q1bDN3WjFiZWpmSExtOEw0VU1EdTlNSE9zcGs1Uk1TMA?oc=5",
+          "source": "産経ニュース",
+          "published_at": "2026-11-24T08:00:00Z",
           "language": "ja",
           "category": "food_factory",
           "link_provider": "google_news_rss"
@@ -259,6 +259,16 @@
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5iRXgyZ3VXYmkyTGg4bDU0SG5Yem5QZUdFLUY1Ukowa00zVkQzakpJLTZUU3poX3c5R05XaVM0NlYxZ29FcXFSM2wwemNzYzB5SjhNYkxB?oc=5",
           "source": "流通ニュース",
           "published_at": "2026-11-24T08:00:00Z",
+          "language": "ja",
+          "category": "retail",
+          "link_provider": "google_news_rss"
+        },
+        {
+          "id": "826db8891e8120fe",
+          "title": "食品スーパーマーケット「大阪屋ショップGO！粟島店」オープンのお知らせ",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBtSjZESmtCT2VTaGFDUDgxRTVibVp1QVRWQzlPc25ZMWRQN3JkLU5zSmMxSlhyT2diSlJtWjJmS2FoMVFsNGFaN3llWEZTeHF0aExiTWVia0JNX0FxNkdNYzJ2ZTg2OXFwSWc?oc=5",
+          "source": "PR TIMES",
+          "published_at": "2026-11-19T08:00:00Z",
           "language": "ja",
           "category": "retail",
           "link_provider": "google_news_rss"
@@ -299,16 +309,6 @@
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE11VEY5LWdnbm1Fb1VwSHhJLWktNVNVclZoRHNRT2hjX1lWVXdhcGVEWnMxWnlEOEE4eFRUYm9rRTJlRU5QZnExdkRjRXdtcG1NdGU5eUlB?oc=5",
           "source": "流通ニュース",
           "published_at": "2026-11-11T08:00:00Z",
-          "language": "ja",
-          "category": "retail",
-          "link_provider": "google_news_rss"
-        },
-        {
-          "id": "0dd1b5f2c6700733",
-          "title": "ららぽーと豊洲、大規模リニューアルで「31店舗」順次オープン 江東区初のスーパーマーケットやゴディパン、ユニクロ拡大など【一覧】",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ONUxiTHB4S0VtNFdhZ212RFpGOUhiQ1FzeFZfTUdfTmdiSXFCQzJkZHdTLVVHWjZ6SWZpVXByWXFYTDVKTDFkVkJGby1SNktnOWc?oc=5",
-          "source": "山陽新聞",
-          "published_at": "2026-12-05T10:09:04Z",
           "language": "ja",
           "category": "retail",
           "link_provider": "google_news_rss"
@@ -391,7 +391,7 @@
       ]
     }
   },
-  "last_attempt_at": "2026-12-05T20:41:43Z",
-  "last_success_at": "2026-12-05T20:41:43Z",
+  "last_attempt_at": "2026-12-06T07:49:29Z",
+  "last_success_at": "2026-12-06T07:49:29Z",
   "consecutive_failure_count": 0
 }
