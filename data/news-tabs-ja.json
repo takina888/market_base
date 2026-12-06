@@ -2,7 +2,7 @@
   "schema_version": 2,
   "status": "partial",
   "language": "ja",
-  "generated_at": "2026-12-06T07:49:29Z",
+  "generated_at": "2026-12-06T20:43:13Z",
   "successful_categories": [
     "regulations",
     "food_machinery",
@@ -29,21 +29,21 @@
           "link_provider": "google_news_rss"
         },
         {
-          "id": "0e3abe33082bbb54",
-          "title": "eMAXIS Slim全世界株式(オール･カントリー)【0331418A】：基準価格・投資信託情報",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1BN1c3YjE1dGRjUzFOcHZ5cHM3U2Q2dkE2Mm1kZ3lVdUJCNi16ZDZ5LUlaaHB3V2NyVlpCTVdaRzBPVnBkT1ZxNDRhdWZrcnhvak9nQw?oc=5",
-          "source": "Yahoo!ファイナンス",
-          "published_at": "2026-12-06T06:23:25Z",
+          "id": "61fafcafc39e7d50",
+          "title": "SDGs企画展示 【FACT×国際機関資料室 フェアトレード展 ～その一口から、ちょっと世界を考えてみる～】",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1WZUlaLVhYNEx3NkZJdS1LcEQ1cjhhYW1pRWpxaTFZMVFsVklKWl83UDVKeDVpZmp2bW1Sb0x5c043T1daRkZCRWIwX1lUdVFZcGktM0N1WnRtUGNmelJwc2ZPVQ?oc=5",
+          "source": "中央大学",
+          "published_at": "2026-12-06T13:25:43Z",
           "language": "ja",
           "category": "overseas",
           "link_provider": "google_news_rss"
         },
         {
-          "id": "3fde02d52917d156",
-          "title": "【速報】6日の「福岡国際マラソン」は大雨のため中止 県が発表",
+          "id": "2600d3ad52b7255d",
+          "title": "6日の「福岡国際マラソン」は大雨のため中止 県が発表",
           "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1saHRRbFkyRmdQNXFhdExFNjllYWl0Z1B6NV9mbmZYMW1FWlBRN2M3Z29meWNLeVVEVEpxMGZCOEhMbFlCem80OExlU1I0RVBGWEk5aS0wd2xOUXNGZWdPdzhRVQ?oc=5",
           "source": "福岡TNCニュース",
-          "published_at": "2026-12-06T02:33:33Z",
+          "published_at": "2026-12-06T02:37:19Z",
           "language": "ja",
           "category": "overseas",
           "link_provider": "google_news_rss"
@@ -169,16 +169,6 @@
       "label": "食品工場",
       "articles": [
         {
-          "id": "4a6517fbbf03e8ec",
-          "title": "ネッスー、国分グループ本社と「食品工場Week【東京】」に出展・講演｜食品メーカー17社が参画する、未利用食品を、児童扶養手当を受給する子育て家庭へ届ける仕組みを紹介",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5WZWlWMUFOdzBLYXBsRUZ6bThxamNaRFlNVFNWdll5OXFjWW9UMlBRZXdjSkxvZC0yNEdOWUdlYV9yQTJFSENZY01GRjB3dElIR1J3T0tEVHpwZ0J0a2FGRllHdHRNeDVYMGc?oc=5",
-          "source": "PR TIMES",
-          "published_at": "2026-11-12T08:00:00Z",
-          "language": "ja",
-          "category": "food_factory",
-          "link_provider": "google_news_rss"
-        },
-        {
           "id": "ea8cc79be8189080",
           "title": "帳票管理のカミナシ、物流・食品工場のAI活用支援 22億円調達",
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE91WE5EVU15VE00eWU0LWl3Z0tsaGtyRUVJQUx6ZHhPOEl2MWFQTmM3MmZ2VXlnZmtwM1BJTW4ySk96LURYb09teU9IR1NUa3pkbjltOU5SNDJuQXp1QTdWUFg2UzRLeWUyWG5YQQ?oc=5",
@@ -234,6 +224,16 @@
           "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9wVEVmbmcyajZsWndyWF9CTHZYMjRKdFUyZVA5b1Z6dWZBVngwYkpLdjdvbEtpcFV6QUxEdlJTZTVXWEVFLVJ5NWc2WFN6OUVuUXRSd05JRlh6d0Q1bDN3WjFiZWpmSExtOEw0VU1EdTlNSE9zcGs1Uk1TMA?oc=5",
           "source": "産経ニュース",
           "published_at": "2026-11-24T08:00:00Z",
+          "language": "ja",
+          "category": "food_factory",
+          "link_provider": "google_news_rss"
+        },
+        {
+          "id": "da08e62b375963e9",
+          "title": "第7回 食品工場Week【11/18〜11/20・東京ビッグサイト】｜RX Japan合同会社",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5QX2J0Wk04SjIzdXFySm5vUnVEUWh6T0dPcXUzaG15UTBOVDRNdEo1ZjIwZ09GMzRFQzlObGdhbm1vSl9DRWRsWmF6TENxTFZ6cHo0aGdRUUxvTHdJX3BUVl92b1BGaDdhLWVWcGNIQk5jRVk?oc=5",
+          "source": "event-marketing.co.jp",
+          "published_at": "2026-11-18T08:00:00Z",
           "language": "ja",
           "category": "food_factory",
           "link_provider": "google_news_rss"
@@ -339,21 +339,21 @@
           "link_provider": "google_news_rss"
         },
         {
-          "id": "91c5d4d1e826194e",
-          "title": "商工省は、生米麺およびフォー麺に関する国家技術基準を制定した。",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORU9IWDNIREpRbjlqd2N4U2RqdTI0M3h2elhiRmMtVW1RSE52azdBN29jOVc2NFl2QlV2RjNONUVOUGhqcW4xMV9udkRjWW5LdmdhUU9Ld19mVmFFQnlwYjVicXpoekwzLXBJTkhDRWprTDdkdVVTLXpzQTN1RVl0SWdrMmxEcFdHRDhvYTZ5cFBLa0RVNWExVHFIWEdwRXM?oc=5",
-          "source": "Vietnam.vn",
-          "published_at": "2026-11-28T16:26:43Z",
-          "language": "ja",
-          "category": "regulations",
-          "link_provider": "google_news_rss"
-        },
-        {
           "id": "ef503c10ab6704c7",
           "title": "ヘルシーDo(北海道食品機能性表示制度) - 経済部食関連産業局食産業振興課",
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1veTRGMGlHNnUzZDJBaDdkX29PR1IwM3pITkMyT2JYVGN2RWMyTXdyeXNFWElEcGQyaVBHRGZ5VV94V3FoZXVEOEZ3dmJzeWM5NnBsNG5rdUFNTndNNm9JMW1DNmlQT1N6MWc?oc=5",
           "source": "北海道のホームページ",
           "published_at": "2026-11-02T08:00:00Z",
+          "language": "ja",
+          "category": "regulations",
+          "link_provider": "google_news_rss"
+        },
+        {
+          "id": "91c5d4d1e826194e",
+          "title": "商工省は、生米麺およびフォー麺に関する国家技術基準を制定した。",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORU9IWDNIREpRbjlqd2N4U2RqdTI0M3h2elhiRmMtVW1RSE52azdBN29jOVc2NFl2QlV2RjNONUVOUGhqcW4xMV9udkRjWW5LdmdhUU9Ld19mVmFFQnlwYjVicXpoekwzLXBJTkhDRWprTDdkdVVTLXpzQTN1RVl0SWdrMmxEcFdHRDhvYTZ5cFBLa0RVNWExVHFIWEdwRXM?oc=5",
+          "source": "Vietnam.vn",
+          "published_at": "2026-11-28T16:26:43Z",
           "language": "ja",
           "category": "regulations",
           "link_provider": "google_news_rss"
@@ -391,7 +391,7 @@
       ]
     }
   },
-  "last_attempt_at": "2026-12-06T07:49:29Z",
-  "last_success_at": "2026-12-06T07:49:29Z",
+  "last_attempt_at": "2026-12-06T20:43:13Z",
+  "last_success_at": "2026-12-06T20:43:13Z",
   "consecutive_failure_count": 0
 }
