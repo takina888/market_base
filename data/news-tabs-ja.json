@@ -2,7 +2,7 @@
   "schema_version": 2,
   "status": "partial",
   "language": "ja",
-  "generated_at": "2026-12-07T08:35:04Z",
+  "generated_at": "2026-12-08T02:18:58Z",
   "successful_categories": [
     "regulations",
     "food_machinery",
@@ -19,6 +19,36 @@
       "label": "海外ニュース",
       "articles": [
         {
+          "id": "6cb7fbd245330a34",
+          "title": "テスホールディングス[5074]：香港で開催された海外IRイベントにて代表取締役社長 山本 一樹が海外機関投資家と面談いたしました 2026年12月8日(適時開示) ：日経会社情報DIGITAL",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOYi1TekVvVW9kTE5FZDhSaWZXeUx6c0dnRUtMaEd1TFJnTjl6NEx6WFlYYkNMRFlmSGNnUUwzcDYzUmNtVUlabFZLYmo1cURWUDBKbHhqZXY5dncxejVXMWpOY2JNbzFsNlhwcEhjTktQTG9MWFl2a011b0hkdlpKVDJXaXdsWkltZmhUOVZyY2ZhamxIX1djb0VlQlB0QWFIZ2poOGY1dkV2R1JIUUpDNnhsaUEzYTE4Q2FfQ3JrZi1PMGd5d0xqMnJTbk0?oc=5",
+          "source": "日本経済新聞",
+          "published_at": "2026-12-08T01:00:00Z",
+          "language": "ja",
+          "category": "overseas",
+          "link_provider": "google_news_rss"
+        },
+        {
+          "id": "aadebe51b6928cd7",
+          "title": "カントー市、メコンデルタの持続可能な開発に関する国際フォーラムを開催(ベトナム) | ビジネス短信",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9vVFhKSjFVMXBHWTNpVHgyQXA3R093dWpnSzNaaDZvNmN5OWtkaFBYeFYzY09jaUNweC1zWE5ha0NxUzRUV0hVNFpkVGxUNWpnWi1qdEk0bVNpWFpObGJpMGM5LW1EZGc1blVCZ1Jn?oc=5",
+          "source": "ジェトロ（日本貿易振興機構）",
+          "published_at": "2026-12-07T15:35:26Z",
+          "language": "ja",
+          "category": "overseas",
+          "link_provider": "google_news_rss"
+        },
+        {
+          "id": "d9521e0772dcf70d",
+          "title": "世界最大級エレクトロニクス産業展示会 「electronica 2026」、ジャパンパビリオンに10社出展(日本、ドイツ) | ビジネス短信",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9TUTlhcmhxcWdxSmJnbExDMzZYVmdqLWpUSURpa0hteGF0U0JqeXpocjlFNEE0S0VndThHcTBPbTJRazJRS1BXZHdkSjhPVGVaWU9nYUVWV3FQWlluU3NGdVB5Nm9NMHI5Y0lHNnNR?oc=5",
+          "source": "ジェトロ（日本貿易振興機構）",
+          "published_at": "2026-12-07T15:35:26Z",
+          "language": "ja",
+          "category": "overseas",
+          "link_provider": "google_news_rss"
+        },
+        {
           "id": "617bff75ff3eab7c",
           "title": "医薬品規制調和国際会議（ICH）が開催されました ～３ガイドラインが整備されました",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5yMFRNMWVObUVieWZyY2UweVBZSHkwOHJFd0xiS0lKNEZyT0h0SGlRTDA5Q2pSUkE2cFVPZlM0a2JXc2N6aFNEckF4OXN0RTFhNVVUOWdpdzI?oc=5",
@@ -33,57 +63,27 @@
           "title": "“高すぎる海外視察”実態を現地取材 高級ランチも「食事代出したことない」県議告白（テレビ朝日系（ANN））",
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5pNTdYaGh5ZFc2MDhwR2ZxX3ppX1FON3RLZU5FaGFzeVUxY3g3SmZ3LXNZTDlhZGxPemZtVTM2anY4dW51MW50RENYa1VBbllZem01UVFheERaMG4tU1NmelRpbUhPWEE2S3dzN0NtX2xpT29YRDJQcEt0ZVozbDA?oc=5",
           "source": "Yahoo!ニュース",
-          "published_at": "2026-12-07T07:36:15Z",
+          "published_at": "2026-12-08T01:51:17Z",
           "language": "ja",
           "category": "overseas",
           "link_provider": "google_news_rss"
         },
         {
-          "id": "f032ae6540a9eb20",
-          "title": "海外視察巡り 蔵内前議長コメント",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0yWXFfM3BWVjRxU3M4REhmWE1YYVJrczZhY2p2NHVta0dNWjBSWGRnamU2RHpGdXlVVUxjYjk4OUZiTnRqalZveWw5emxBVGhQ?oc=5",
-          "source": "Yahoo!ニュース",
-          "published_at": "2026-12-07T06:52:34Z",
+          "id": "0cbacc0b0f4685c9",
+          "title": "マルチハザード時代の農業リスクに挑む－JIRCAS国際シンポジウム2026を開催",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9odDFmRHlLazBpZVk2c3V0QUszVlFJa3M1Yl9OenJIYzVSVzg1Y2otRGNjSnlOblJMdjJCeTJwR21HU3lPd1BxRjJ6dzZyLS1sMEwwemRvZk84MHNhOW9n?oc=5",
+          "source": "国際農林水産業研究センター | JIRCAS",
+          "published_at": "2026-12-08T00:43:02Z",
           "language": "ja",
           "category": "overseas",
           "link_provider": "google_news_rss"
         },
         {
-          "id": "c4487b67cb09cb2d",
-          "title": "【12/14開催】国際交流イベント「イギリスカフェ イベント ～アフタヌーンティー パーティー～」/[Dec 14] International Exchange Event: \"UK Café Event – Afternoon Tea Party\"",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5ZNjhPNDVTdW4wMnJGUl9MVkt3YV9ZRzVGWnhsaXFtdjFpanU3LXhiT3hHMGNnbWNSYm8xWDBNcWtBMVQwdDkxdFZFNTFvQ3gyeG8tbGRYalhZLTJVdmtDb1UxQ3F4eWlZQ3VKNUtoV3YwV1MzUWxYSA?oc=5",
-          "source": "埼玉大学",
-          "published_at": "2026-12-07T06:12:12Z",
-          "language": "ja",
-          "category": "overseas",
-          "link_provider": "google_news_rss"
-        },
-        {
-          "id": "47ca560e1ad8af49",
-          "title": "インベスコ 世界厳選株式オープン＜為替ヘッジなし＞(毎月決算型)【18312991】：基準価格・投資信託情報",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBDTjlOZzdQUEdTdXdtbG1meUpMcWtGZmZhdmhuYkhadW1qbURDdkpYMTB2TWF6cWYwSzdTQVlpZ0pXbzZuVl9QMnlFRlFHRC1wMTZydw?oc=5",
-          "source": "Yahoo!ファイナンス",
-          "published_at": "2026-12-07T04:37:34Z",
-          "language": "ja",
-          "category": "overseas",
-          "link_provider": "google_news_rss"
-        },
-        {
-          "id": "e718636871294932",
-          "title": "EU・メルコスル貿易18％増、協定適用5か月",
-          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFA3YkRSSDdmVVJtUThwZkxPWnFEbXdaMEhKdFdhZk1SWFVkUDZ5XzhxU296dmxnZ3Vwd1NuLUFMUmZQYmFoeWJoaWVn?oc=5",
-          "source": "LOGISTICS TODAY",
-          "published_at": "2026-12-07T03:58:04Z",
-          "language": "ja",
-          "category": "overseas",
-          "link_provider": "google_news_rss"
-        },
-        {
-          "id": "186c9c282d82cf06",
-          "title": "海外視察の不正問題で蔵内勇夫前議長がコメント 「心からおわび」（朝日新聞）",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8tYmo0TTJBOUUxcUxWclpNVTVjU0U4MklZM05ySW9uMU5mOEVGeXJtdlZXaWhUM082ekxqUWZXbEpZcDg4eGt1cGVEbDhHZ2Y3b3VSS1F3eEdaemdobFJYQ0QzZ1hZZGZ3eWFhZXBLQkFuVVlNZEltaDNaTk95cFU?oc=5",
-          "source": "Yahoo!ニュース",
-          "published_at": "2026-12-07T03:22:48Z",
+          "id": "dc0d996736730dd3",
+          "title": "【社会開発工学専攻】国際会議 ACRS 2026においてStudent and Young Scientist Paper Awardを受賞！",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9adTN1bXJPZHpqd2pBc0tRVm9OSGgxZUM0ZVlUbGFUU3c2Y2lTMzhLT0dkMUtJMzZpNUdtZG1OSmRTTWw5bERXS3MzZ3hUNkVnMFphTmF3?oc=5",
+          "source": "摂南大学",
+          "published_at": "2026-12-08T00:37:11Z",
           "language": "ja",
           "category": "overseas",
           "link_provider": "google_news_rss"
@@ -264,6 +264,16 @@
           "link_provider": "google_news_rss"
         },
         {
+          "id": "826db8891e8120fe",
+          "title": "食品スーパーマーケット「大阪屋ショップGO！粟島店」オープンのお知らせ",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBtSjZESmtCT2VTaGFDUDgxRTVibVp1QVRWQzlPc25ZMWRQN3JkLU5zSmMxSlhyT2diSlJtWjJmS2FoMVFsNGFaN3llWEZTeHF0aExiTWVia0JNX0FxNkdNYzJ2ZTg2OXFwSWc?oc=5",
+          "source": "PR TIMES",
+          "published_at": "2026-11-19T08:00:00Z",
+          "language": "ja",
+          "category": "retail",
+          "link_provider": "google_news_rss"
+        },
+        {
           "id": "c3e76fed59a3fa4b",
           "title": "ヤオコー／大宮市場内に新店舗オープン、鮮度訴求に注力・時間帯別ニーズに対応",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFByQkdDQWRUNWowLWZHSVFyQWFnSkpURjNvcHlKbEpQYWZfMS0wM0QtYWd1VmcyMG5ZREVzTmVESzlEQmRvaHRmTGRta29EeDVoRzBscUl3?oc=5",
@@ -302,16 +312,6 @@
           "language": "ja",
           "category": "retail",
           "link_provider": "google_news_rss"
-        },
-        {
-          "id": "de0065b6fdb9a946",
-          "title": "埼玉初オープン！関東エリア最大級“ロビン・フッド”15日開店へ ドン・キホーテ、ユニーの魅力融合した新業態 衣料品や日用品のラインナップは食品スーパーの3倍超（埼玉新聞）",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB2bElSVHRyaTViMzNyYm5lbTA3WXZUMjFxVnZZTTFqN3pJV0FJTkd2eG1NNlZtM0dyWnRSN1NGdWhtbXByMS00SmdHNWlJREVpbWtMYUppYmdBVmxEOVptVllhMy13T1o5d1FQdGRHTnJkYzFSd3FIUHFxSDJfZ1k?oc=5",
-          "source": "Yahoo!ニュース",
-          "published_at": "2026-12-07T01:53:41Z",
-          "language": "ja",
-          "category": "retail",
-          "link_provider": "google_news_rss"
         }
       ]
     },
@@ -323,7 +323,7 @@
           "title": "元・農林水産省 輸出・国際局長の杉中淳氏がSTANDAGEの顧問に就任",
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5PNFJrcy1leEJnNlYySU5LUXloQVM2b1liMDJkZzRCSUtuRHNJcUl6QXdUOEY1Q3BFYlBiYVU4LXRob3NjbFJzM3NqWTc4YmNjQ0hjaVdKdlN4N1NBSjF1a2FWXzFtVnNDZ2c?oc=5",
           "source": "PR TIMES",
-          "published_at": "2026-11-25T02:00:02Z",
+          "published_at": "2026-11-25T08:00:00Z",
           "language": "ja",
           "category": "regulations",
           "link_provider": "google_news_rss"
@@ -391,7 +391,7 @@
       ]
     }
   },
-  "last_attempt_at": "2026-12-07T08:35:04Z",
-  "last_success_at": "2026-12-07T08:35:04Z",
+  "last_attempt_at": "2026-12-08T02:18:58Z",
+  "last_success_at": "2026-12-08T02:18:58Z",
   "consecutive_failure_count": 0
 }
