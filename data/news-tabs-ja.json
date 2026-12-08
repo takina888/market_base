@@ -2,7 +2,7 @@
   "schema_version": 2,
   "status": "partial",
   "language": "ja",
-  "generated_at": "2026-12-08T02:18:58Z",
+  "generated_at": "2026-12-08T18:47:52Z",
   "successful_categories": [
     "regulations",
     "food_machinery",
@@ -19,11 +19,21 @@
       "label": "海外ニュース",
       "articles": [
         {
-          "id": "6cb7fbd245330a34",
-          "title": "テスホールディングス[5074]：香港で開催された海外IRイベントにて代表取締役社長 山本 一樹が海外機関投資家と面談いたしました 2026年12月8日(適時開示) ：日経会社情報DIGITAL",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOYi1TekVvVW9kTE5FZDhSaWZXeUx6c0dnRUtMaEd1TFJnTjl6NEx6WFlYYkNMRFlmSGNnUUwzcDYzUmNtVUlabFZLYmo1cURWUDBKbHhqZXY5dncxejVXMWpOY2JNbzFsNlhwcEhjTktQTG9MWFl2a011b0hkdlpKVDJXaXdsWkltZmhUOVZyY2ZhamxIX1djb0VlQlB0QWFIZ2poOGY1dkV2R1JIUUpDNnhsaUEzYTE4Q2FfQ3JrZi1PMGd5d0xqMnJTbk0?oc=5",
-          "source": "日本経済新聞",
-          "published_at": "2026-12-08T01:00:00Z",
+          "id": "c8f99dc4295d45b1",
+          "title": "倉本聰「あなただけ今晩は 星の世界の夕子」前編 （朗読 髙橋美鈴アナ）",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1uRDkwREkzeDR0a3QwY0F0OTNIVDJCaFJvM3kwdXp5S3V4dl9SVVVZclNCWHM0ZTQxNjNqcE00TlpQamt3cTkyRW1pMDhES1FHVjBhbTRDb0Y0WVVBUVhpS1ptaHI5aVhUQjdQS0dZdGJwREtDaWRURVl6QU9lUQ?oc=5",
+          "source": "NHK",
+          "published_at": "2026-12-08T09:29:00Z",
+          "language": "ja",
+          "category": "overseas",
+          "link_provider": "google_news_rss"
+        },
+        {
+          "id": "a70f2b593e92a160",
+          "title": "海外バイヤーが北陸の繊維産地を訪問、素材開発や取引拡大に期待(カンボジア、日本、イタリア、英国) | ビジネス短信",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9oV2UtR3Nkb09zSTFSZXc5TFdmY2sySXhDaGhhN1lLOGVOTTNwV1VnUEV3Sm5wWWREbVFVamNoSnpnSlE5bkRmOWtvUFZkMm54UVJqdjV1dUpnOFA1WlMxNFVCSkJpaW5OZkZoTXlB?oc=5",
+          "source": "ジェトロ（日本貿易振興機構）",
+          "published_at": "2026-12-08T02:40:07Z",
           "language": "ja",
           "category": "overseas",
           "link_provider": "google_news_rss"
@@ -59,31 +69,21 @@
           "link_provider": "google_news_rss"
         },
         {
-          "id": "2ea8f6758988a777",
-          "title": "“高すぎる海外視察”実態を現地取材 高級ランチも「食事代出したことない」県議告白（テレビ朝日系（ANN））",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5pNTdYaGh5ZFc2MDhwR2ZxX3ppX1FON3RLZU5FaGFzeVUxY3g3SmZ3LXNZTDlhZGxPemZtVTM2anY4dW51MW50RENYa1VBbllZem01UVFheERaMG4tU1NmelRpbUhPWEE2S3dzN0NtX2xpT29YRDJQcEt0ZVozbDA?oc=5",
-          "source": "Yahoo!ニュース",
-          "published_at": "2026-12-08T01:51:17Z",
-          "language": "ja",
-          "category": "overseas",
-          "link_provider": "google_news_rss"
-        },
-        {
           "id": "0cbacc0b0f4685c9",
           "title": "マルチハザード時代の農業リスクに挑む－JIRCAS国際シンポジウム2026を開催",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9odDFmRHlLazBpZVk2c3V0QUszVlFJa3M1Yl9OenJIYzVSVzg1Y2otRGNjSnlOblJMdjJCeTJwR21HU3lPd1BxRjJ6dzZyLS1sMEwwemRvZk84MHNhOW9n?oc=5",
           "source": "国際農林水産業研究センター | JIRCAS",
-          "published_at": "2026-12-08T00:43:02Z",
+          "published_at": "2026-12-08T12:00:00Z",
           "language": "ja",
           "category": "overseas",
           "link_provider": "google_news_rss"
         },
         {
-          "id": "dc0d996736730dd3",
-          "title": "【社会開発工学専攻】国際会議 ACRS 2026においてStudent and Young Scientist Paper Awardを受賞！",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9adTN1bXJPZHpqd2pBc0tRVm9OSGgxZUM0ZVlUbGFUU3c2Y2lTMzhLT0dkMUtJMzZpNUdtZG1OSmRTTWw5bERXS3MzZ3hUNkVnMFphTmF3?oc=5",
-          "source": "摂南大学",
-          "published_at": "2026-12-08T00:37:11Z",
+          "id": "32bc92d5f863942d",
+          "title": "那覇市の国際通り付近で火事 土産品店などが密集するアーケード街、空き家から出火し延焼か（RBC琉球放送）",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1tZWl6ZHVqQWh6SUdrWVlrdWVDcXI4QXJfQjBGTlZZR2NpRzhkYU9FRGNwY1BKbThZN1dpVlNpZFN4TUVJZjZfdGZzVmlEcVZYSHVHTVdERGxrTjcyUm1JdFVpT1BwdDF6NE40a1ZHWnR3M2FzWktTbFZFcVNKcVE?oc=5",
+          "source": "Yahoo!ニュース",
+          "published_at": "2026-12-08T09:14:12Z",
           "language": "ja",
           "category": "overseas",
           "link_provider": "google_news_rss"
@@ -199,16 +199,6 @@
           "link_provider": "google_news_rss"
         },
         {
-          "id": "c909072b8c5f87b0",
-          "title": "「食品工場Week 大阪 2026」に出展",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE52Q0dBbjg4YmkwVFl3czZjUE1UaWVvcTItMzAzQzY1X0JuV0xTMkkzTWtYenhvdS1NSllaa0NsNzY5bEZyNzRGeDBTTU1jTHQ4bW5IbTdGbXJpa2Jia01qaFIyekZ6QU9DMFE?oc=5",
-          "source": "PR TIMES",
-          "published_at": "2026-09-16T07:00:00Z",
-          "language": "ja",
-          "category": "food_factory",
-          "link_provider": "google_news_rss"
-        },
-        {
           "id": "d8eb749f3473be48",
           "title": "【建築×衛生検査】食品工場の「HACCP・衛生管理」の悩みを解決。SAWAMURAと日本細菌検査が「食品安全・衛生イノベーション展 大阪」に共同出展",
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1KRHpISHJ2NGE4Y2pDRFV4SWk3SnhXYnRCb0VHdk9kSnRQM1lnVlFXd3N4ZnRldXB0SGFwYmFMTXNWaHZJQjktbVRQVWltQ1ZFQ3hHZi1QaTNwUGR3MHZCSnZzS0FoTGhGRnc?oc=5",
@@ -237,12 +227,32 @@
           "language": "ja",
           "category": "food_factory",
           "link_provider": "google_news_rss"
+        },
+        {
+          "id": "7cf99bf211754396",
+          "title": "元トヨタ生技が見た食品工場のなぜ：電子ブックレット（FA）",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE90SkhVYkdtN2JwV1BpRXpmVkx6dTRwNS1SX1VzZTJyQmwzNU9YVUh4LXFnbDFlWGtKWmpZVk94WlFMZENhWFZxRDBQbGQxbHUzLUNHeXRvSS1MNTB5TExCSFlWM3o0STVpSzFianJtbw?oc=5",
+          "source": "MONOist",
+          "published_at": "2026-11-16T08:00:00Z",
+          "language": "ja",
+          "category": "food_factory",
+          "link_provider": "google_news_rss"
         }
       ]
     },
     "retail": {
       "label": "小売店",
       "articles": [
+        {
+          "id": "c3bbeed92617d337",
+          "title": "アトレ中野／12月9日オープン、成城石井・有隣堂など日常使いの73店舗そろう",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9oRF9iZ0JRZEx4TDJfZGdYTnRLZmt1b2hRVWZTOGxxNVMyQ0ptMkRjNFdxQWc3YzVuWVJoZFlOcUhLeVZPWl9GUXZWYnRTYTBkUmpHQkRB?oc=5",
+          "source": "流通ニュース",
+          "published_at": "2026-12-07T06:00:00Z",
+          "language": "ja",
+          "category": "retail",
+          "link_provider": "google_news_rss"
+        },
         {
           "id": "b388853f84e0e78e",
           "title": "松源／和歌山県新宮市に「新宮店（店舗面積3690m2）」27年7月1日新設",
@@ -264,11 +274,21 @@
           "link_provider": "google_news_rss"
         },
         {
-          "id": "826db8891e8120fe",
-          "title": "食品スーパーマーケット「大阪屋ショップGO！粟島店」オープンのお知らせ",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBtSjZESmtCT2VTaGFDUDgxRTVibVp1QVRWQzlPc25ZMWRQN3JkLU5zSmMxSlhyT2diSlJtWjJmS2FoMVFsNGFaN3llWEZTeHF0aExiTWVia0JNX0FxNkdNYzJ2ZTg2OXFwSWc?oc=5",
-          "source": "PR TIMES",
-          "published_at": "2026-11-19T08:00:00Z",
+          "id": "1bc1799886c296c8",
+          "title": "北海道・新ひだか町／「静内木場町1丁目複合店舗」27年6月9日新設",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1qTVZ2UzdHSVUzcU1lVDU1UWhNS2NacmZrNC03UjVqVjVPRVFmZ3E3WUY0YXJkQ2EtMWhRbHdhMktVRms0UHR6ZEhIbGMxanVyWDFyQ09n?oc=5",
+          "source": "流通ニュース",
+          "published_at": "2026-11-20T08:00:00Z",
+          "language": "ja",
+          "category": "retail",
+          "link_provider": "google_news_rss"
+        },
+        {
+          "id": "6f520874b96fef34",
+          "title": "コスモス薬品／広島県・福岡県に「ドラッグコスモス」計2店舗、27年5～6月新設",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ES0tnNWJOd2w1SGZMQjNrckx4SzRLTHhhUnZ2RlZTbmFlTGpqa0V5VlNndlQxTjJYSzduSHBpWVEySGx1MEp4aEtZdXU3bUw5d2hPd0tn?oc=5",
+          "source": "流通ニュース",
+          "published_at": "2026-11-18T08:00:00Z",
           "language": "ja",
           "category": "retail",
           "link_provider": "google_news_rss"
@@ -289,26 +309,6 @@
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5lQXBoajYxOW80OHhRYmNHVm5tRnEwbmxDdV9seDBheWNFZ3lhRUozbUdSUVQyNUtKT2N5bGJEdzRlMVB0UXZzSDVpd2hUSHJVSmhWQlJ3?oc=5",
           "source": "流通ニュース",
           "published_at": "2026-11-17T08:00:00Z",
-          "language": "ja",
-          "category": "retail",
-          "link_provider": "google_news_rss"
-        },
-        {
-          "id": "b6e09f88636c8eed",
-          "title": "クスリのアオキ／宮城県・香川県に計3店舗、27年6月新設",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5jQXRTaWRMcE1rVGZTbzBkTC1lVWFkUGtJUmE0bG9INjFXM01XYXdSMjZZTjQ1ZV9Qc2ZSdzlRRXNKejF6Rmo1OEJhS0JmamlqTWdISTdR?oc=5",
-          "source": "流通ニュース",
-          "published_at": "2026-11-11T08:00:00Z",
-          "language": "ja",
-          "category": "retail",
-          "link_provider": "google_news_rss"
-        },
-        {
-          "id": "04f3743167ba0b3b",
-          "title": "ヤオコーほか／神奈川県横浜市に「（仮称）戸塚駅西口商業施設計画（店舗面積3618m2）」27年6月20日新設",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE11VEY5LWdnbm1Fb1VwSHhJLWktNVNVclZoRHNRT2hjX1lWVXdhcGVEWnMxWnlEOEE4eFRUYm9rRTJlRU5QZnExdkRjRXdtcG1NdGU5eUlB?oc=5",
-          "source": "流通ニュース",
-          "published_at": "2026-11-11T08:00:00Z",
           "language": "ja",
           "category": "retail",
           "link_provider": "google_news_rss"
@@ -391,7 +391,7 @@
       ]
     }
   },
-  "last_attempt_at": "2026-12-08T02:18:58Z",
-  "last_success_at": "2026-12-08T02:18:58Z",
+  "last_attempt_at": "2026-12-08T18:47:52Z",
+  "last_success_at": "2026-12-08T18:47:52Z",
   "consecutive_failure_count": 0
 }
