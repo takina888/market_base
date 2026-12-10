@@ -2,7 +2,7 @@
   "schema_version": 2,
   "status": "partial",
   "language": "ja",
-  "generated_at": "2026-12-10T03:20:08Z",
+  "generated_at": "2026-12-10T23:07:52Z",
   "successful_categories": [
     "regulations",
     "food_machinery",
@@ -19,71 +19,71 @@
       "label": "海外ニュース",
       "articles": [
         {
-          "id": "c8f99dc4295d45b1",
-          "title": "倉本聰「あなただけ今晩は 星の世界の夕子」前編 （朗読 髙橋美鈴アナ）",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1uRDkwREkzeDR0a3QwY0F0OTNIVDJCaFJvM3kwdXp5S3V4dl9SVVVZclNCWHM0ZTQxNjNqcE00TlpQamt3cTkyRW1pMDhES1FHVjBhbTRDb0Y0WVVBUVhpS1ptaHI5aVhUQjdQS0dZdGJwREtDaWRURVl6QU9lUQ?oc=5",
-          "source": "NHK",
-          "published_at": "2026-12-08T09:29:00Z",
-          "language": "ja",
-          "category": "overseas",
-          "link_provider": "google_news_rss"
-        },
-        {
           "id": "0e3abe33082bbb54",
           "title": "eMAXIS Slim全世界株式(オール･カントリー)【0331418A】：基準価格・投資信託情報",
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1BN1c3YjE1dGRjUzFOcHZ5cHM3U2Q2dkE2Mm1kZ3lVdUJCNi16ZDZ5LUlaaHB3V2NyVlpCTVdaRzBPVnBkT1ZxNDRhdWZrcnhvak9nQw?oc=5",
           "source": "Yahoo!ファイナンス",
-          "published_at": "2026-12-10T01:37:41Z",
+          "published_at": "2026-12-10T21:16:20Z",
           "language": "ja",
           "category": "overseas",
           "link_provider": "google_news_rss"
         },
         {
-          "id": "9413688ebb669ac0",
-          "title": "みんなでわいわい、新感覚ナゾトキ「レイトン」シリーズ最新作『レイトン教授と蒸気の新世界』が、Nintendo Switch 2 / Nintendo Switchで本日発売。",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPS1NMQ1JUSEYwckFIdnFiZnZEVzVRa0UyOFlKM2RXM0tqWGxkcWY4U3c2MmNlTmhvMXE3Y3BlY2Fib1cxazVWaWF5aW81dzA3ZWEwOGRKZ2hyWWZQczJaWWpvNE80bC1GSWZLQ3FMeHpVMjVpM24ta3dfSEhRRE1DMHBla3hSQQ?oc=5",
-          "source": "Nintendo",
-          "published_at": "2026-12-10T01:04:43Z",
-          "language": "ja",
-          "category": "overseas",
-          "link_provider": "google_news_rss"
-        },
-        {
-          "id": "62269d37773d12d2",
-          "title": "「海外視察はヤバい話がたくさんある」 元職員が明かす福岡県議会“公費旅行”の実態（AERA DIGITAL）",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE11eFhxZ0xzZTV4bzhaWnprUFhCaFlOdVI3QlFmak1mcWxfaGVXaGNEVEk3QlhFb0w3eVkwUzFvOFRfR2I4dzVoLVVWLTYtbkQzZnBrNE9aTUN2OUZtMmV4Sm1fMjMtZEg2eDQwQVNuTllIakdqUTY0SVlkSDVtRjg?oc=5",
+          "id": "45dd70b075a46d0a",
+          "title": "米中貿易休戦 トランプ氏「延長」",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE80VFZ4MTJXcllidkxOYUh6azl2QV9WdXMxcER0NHhkQXdrbTBJZEZVdndfcU5mOGU4Z3hFY0RnaUh4VFhDZDZMNkJWRGJpOVRt?oc=5",
           "source": "Yahoo!ニュース",
-          "published_at": "2026-12-10T00:50:27Z",
+          "published_at": "2026-12-10T14:57:55Z",
           "language": "ja",
           "category": "overseas",
           "link_provider": "google_news_rss"
         },
         {
-          "id": "2f922d78eb773f81",
-          "title": "福岡県議会海外視察、航空券代水増しし高額宿泊費隠し…職員「定額ではないのでごまかしやすかった」（読売新聞オンライン）",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9DNlA4MVM4OWJFRkNXNC1QbkZtdWh0OS1ZYzRQTVZHR19IalBybEJHQnczWWdDVkgxamQyZWszWndRb3ZiVEVtVDAwZk9hcHRNc0RQRFNUVC1MemtCbTdKbVRPUDU1WkVFdURRdDNFY1ZBc2xJdXgyQnU0RmFyYzg?oc=5",
-          "source": "Yahoo!ニュース",
-          "published_at": "2026-12-09T21:40:09Z",
+          "id": "acda2be5361b59cf",
+          "title": "国際図書館連盟（IFLA）、図書館と表現の自由に関する書籍を出版",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5QZHRWWElvY05MSlE5bHdQdXpzVUpUblJsbHUtWmFuUTFmTHo3VlluWTF6OGJJNVExVDNfLWtTUXkyeVIzbVJwdnFsZVM?oc=5",
+          "source": "カレントアウェアネス・ポータル",
+          "published_at": "2026-12-10T08:57:37Z",
           "language": "ja",
           "category": "overseas",
           "link_provider": "google_news_rss"
         },
         {
-          "id": "3eb71cbb57ca2eba",
-          "title": "【世界金融危機を予言した“破滅博士”が警告】2027年の世界経済を揺るがす「3つの発火点」の動向を注視せよ",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBKdXFBZVRrMld6ZjU5ZDJDak1yUkJ0TjN6MUlDODRad3RCMmI1OVctODRRR3F4SF9XR3M1ckpmNTlGcmhMVW9NTVYzbXQ?oc=5",
-          "source": "ダイヤモンド・オンライン",
-          "published_at": "2026-12-09T19:45:00Z",
+          "id": "163e62555f13c0d4",
+          "title": "ISSN国際センター、ISSN東ティモールセンターの開設を発表",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9aQWNrMVdGZWNVYzhrZDNJUDAwTWdDSDdLV00tVmVsN1ZhT2t1NGZlWVRXS2RaaV9NTFpsSTUzenFRdXRnd2dDY1hmV3k?oc=5",
+          "source": "カレントアウェアネス・ポータル",
+          "published_at": "2026-12-10T08:22:34Z",
           "language": "ja",
           "category": "overseas",
           "link_provider": "google_news_rss"
         },
         {
-          "id": "9565e1914a21dd6c",
-          "title": "【ヰ世界情緒】巡心（通常盤）｜DISCOGRAPHY",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9wTlo3YUtHRU01U0Z6dFZBeGtlOVlMRmFCMU1teVVhQWtia29OdFdISEw3OXlpbll4VzYxajVtb3NqQ3pVNV90dUxQcUJpb2ZGOXhGNDhUa0dsX05PekNOM1p6d2s?oc=5",
-          "source": "KAMITSUBAKI STUDIO",
-          "published_at": "2026-12-09T12:04:07Z",
+          "id": "ce94dfc85d46e27c",
+          "title": "国際課税に関する会議 (2026年12月10日 No.3755)",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB1dlNyRzB0cEF5QUxnd040MHZkY2dNU1RQTXVCNFJ2M29LRXk1VnlPVUFpa2l1NXhtYno4Z3dld050S29kRW5uY2ViRkpHa0s1emQyckEyRHV1SVdBSWlnU2NkVV96elU4T3lV?oc=5",
+          "source": "日本経済団体連合会",
+          "published_at": "2026-12-10T08:01:32Z",
+          "language": "ja",
+          "category": "overseas",
+          "link_provider": "google_news_rss"
+        },
+        {
+          "id": "76aeb7d241620af7",
+          "title": "国際租税プロジェクト 活動報告＜2＞渡辺徹也研究主幹 | 経済・財政・金融 | 研究分野",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5TQTZ3R3Fqb0NEd1QxaHpnUkR3d1h1dTRmTUlHQzIzbzJKbXpXOW1VSnYxNG81SG9DeHBZSUtfWVJQRUZuMFRDeUtuRWMySGVLRkJIWWlDLVdVT3FpSWxKOXFrVFJOYjZYazBN?oc=5",
+          "source": "www.keidanren.or.jp",
+          "published_at": "2026-12-10T06:30:56Z",
+          "language": "ja",
+          "category": "overseas",
+          "link_provider": "google_news_rss"
+        },
+        {
+          "id": "2679028b858bafc9",
+          "title": "『レイトン教授と蒸気の新世界』クイズノックがナゾを手掛けるシリーズ最新作が本日(12/10)発売。舞台は『最後の時間旅行』から1年後の世界",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE45X0dLaHlVamlqZ19KcGF3ODhsTFdaMmRCWmNxNTBhemllRjFTVUtkR0liWTl5LVBJUy1iNXBrRE82a1pTSEF3a1NoUklNRWJNdU0zQndrbw?oc=5",
+          "source": "ファミ通",
+          "published_at": "2026-12-10T04:01:00Z",
           "language": "ja",
           "category": "overseas",
           "link_provider": "google_news_rss"
@@ -154,11 +154,11 @@
           "link_provider": "google_news_rss"
         },
         {
-          "id": "f6c4b21abd0a791a",
-          "title": "通貨選別機の世界市場（2026年～2032年）、市場規模（小、中、大）・分析レポートを発表",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9GbGlyUFVncG4yUXpTVmx2RmtORGQ1Y2x3SjdScmJXUkFQY00zdHl0T0doZF9aOTlJYkhJSGRmQ19ndU5lOW9aZ2NxSHBBODQ?oc=5",
+          "id": "c226ec2eb951e709",
+          "title": "光学選別機：市場シェア分析、業界動向と統計、成長予測（2026年～2031年）",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9ady0wV0pxQWtyelRfd0wtQ0VxRndXSkI0UXl4UHVVN0FiQmlDSm0xbVRseEVIZWkxWXJZZEI5akpHWFktMW1xTmRLS3VNbE0?oc=5",
           "source": "アットプレス",
-          "published_at": "2026-12-05T08:30:00Z",
+          "published_at": "2026-12-04T07:14:00Z",
           "language": "ja",
           "category": "food_machinery",
           "link_provider": "google_news_rss"
@@ -168,16 +168,6 @@
     "food_factory": {
       "label": "食品工場",
       "articles": [
-        {
-          "id": "4a6517fbbf03e8ec",
-          "title": "ネッスー、国分グループ本社と「食品工場Week【東京】」に出展・講演｜食品メーカー17社が参画する、未利用食品を、児童扶養手当を受給する子育て家庭へ届ける仕組みを紹介",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5WZWlWMUFOdzBLYXBsRUZ6bThxamNaRFlNVFNWdll5OXFjWW9UMlBRZXdjSkxvZC0yNEdOWUdlYV9yQTJFSENZY01GRjB3dElIR1J3T0tEVHpwZ0J0a2FGRllHdHRNeDVYMGc?oc=5",
-          "source": "PR TIMES",
-          "published_at": "2026-11-12T08:00:00Z",
-          "language": "ja",
-          "category": "food_factory",
-          "link_provider": "google_news_rss"
-        },
         {
           "id": "ea8cc79be8189080",
           "title": "帳票管理のカミナシ、物流・食品工場のAI活用支援 22億円調達",
@@ -199,21 +189,21 @@
           "link_provider": "google_news_rss"
         },
         {
-          "id": "5d9ee8e480fa31ab",
-          "title": "人手不足、食品ロス、異物混入、衛生管理、安全対策など、食品工場の課題解決につながる「第5回 食品工場Week大阪」9月30日（水）から開催",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE90dm9YN0NadWhSd05lcFdHWFpXS3EwdXdJVGJxallud3FvUzFOa1RNakhtWHNZNlM3eDJJNGhRUXNhTDhiU2l0VURSeEhUZnhjMk00OTRVUlBlZmFxVkZyYlR4VHJBRktubGc?oc=5",
-          "source": "PR TIMES",
-          "published_at": "2026-09-17T07:00:00Z",
-          "language": "ja",
-          "category": "food_factory",
-          "link_provider": "google_news_rss"
-        },
-        {
           "id": "d8eb749f3473be48",
           "title": "【建築×衛生検査】食品工場の「HACCP・衛生管理」の悩みを解決。SAWAMURAと日本細菌検査が「食品安全・衛生イノベーション展 大阪」に共同出展",
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1KRHpISHJ2NGE4Y2pDRFV4SWk3SnhXYnRCb0VHdk9kSnRQM1lnVlFXd3N4ZnRldXB0SGFwYmFMTXNWaHZJQjktbVRQVWltQ1ZFQ3hHZi1QaTNwUGR3MHZCSnZzS0FoTGhGRnc?oc=5",
           "source": "PR TIMES",
           "published_at": "2026-09-15T07:00:00Z",
+          "language": "ja",
+          "category": "food_factory",
+          "link_provider": "google_news_rss"
+        },
+        {
+          "id": "e69871f61d40deca",
+          "title": "ハンバーグディッシュを自動調理・提供 「びっくりドンキー」のアレフが「食品工場Week2026」で実演販売",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9fRnBoUERHOFY5NnNvaGtJNFFTSEtQaS00T1ltamVCeVFSbXcwS1dUMTl0NmgzWkFTNVBkNHpROW9iYmhEdVp2b29ibHdrZ0dxM2oxcQ?oc=5",
+          "source": "note",
+          "published_at": "2026-11-28T08:00:00Z",
           "language": "ja",
           "category": "food_factory",
           "link_provider": "google_news_rss"
@@ -237,6 +227,16 @@
           "language": "ja",
           "category": "food_factory",
           "link_provider": "google_news_rss"
+        },
+        {
+          "id": "bd46116e75b895cf",
+          "title": "膨らむ食品工場投資、問われる採算",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1BZ0tUMEZyNzRRd29vUzJyVnRmSklITW5mWl9NRnhBeHpwYWJaTTRyZ1BJVnN0MC0yZ1pXY3pMSEduRGw2bXhmMFNycUt4WVBxS0sxYQ?oc=5",
+          "source": "日経CNBC online",
+          "published_at": "2026-11-09T07:01:55Z",
+          "language": "ja",
+          "category": "food_factory",
+          "link_provider": "google_news_rss"
         }
       ]
     },
@@ -244,11 +244,31 @@
       "label": "小売店",
       "articles": [
         {
+          "id": "bd9fae31d55d34cc",
+          "title": "イオンリテール／京都市に「（仮称）山科商業施設計画（店舗面積2785m2）」27年11月1日新設",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8yUGswS2tsZVJyMGVOU3FvbzdEV1hTdnZHaW5QclloTUw5T1pvdjUwM1hvbzNGOU51OFN4OGh0NFBPMDdOS1o3aE0tM0JWTkhVUHRIWURB?oc=5",
+          "source": "流通ニュース",
+          "published_at": "2026-12-10T01:35:11Z",
+          "language": "ja",
+          "category": "retail",
+          "link_provider": "google_news_rss"
+        },
+        {
           "id": "dd85c931c1790532",
           "title": "PPIH／首都圏2店舗目「ロビン・フッド亀戸店」オープン、売上は転換前比1.5倍目標",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBvaGk3cjcxNEJfenVlQlVJSzc4cjN2OVdpTmVHZDBHQ1lub252dGVJUXd5Sk9TY2hoajdhanNlUlNVSFcwM3EtTmxvQUgtYURVYjR3bS13?oc=5",
           "source": "流通ニュース",
           "published_at": "2026-12-08T06:53:00Z",
+          "language": "ja",
+          "category": "retail",
+          "link_provider": "google_news_rss"
+        },
+        {
+          "id": "6fb1b60c12c8d440",
+          "title": "ヤオコー／都市型最小店舗「八百幸成城店」改装オープン、店内加工商品の充実図る",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5qWERiVWI3WDRoMFA2Z1BZTUcxM3BjY0NQbzEzcTBPZUFRUnZJVE1OUHJ3OXg2Vl9CSTBhOTNsVElISXloNXhrcl9rYWJFVG93MUtHV013?oc=5",
+          "source": "流通ニュース",
+          "published_at": "2026-12-04T04:31:00Z",
           "language": "ja",
           "category": "retail",
           "link_provider": "google_news_rss"
@@ -292,26 +312,6 @@
           "language": "ja",
           "category": "retail",
           "link_provider": "google_news_rss"
-        },
-        {
-          "id": "826db8891e8120fe",
-          "title": "食品スーパーマーケット「大阪屋ショップGO！粟島店」オープンのお知らせ",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBtSjZESmtCT2VTaGFDUDgxRTVibVp1QVRWQzlPc25ZMWRQN3JkLU5zSmMxSlhyT2diSlJtWjJmS2FoMVFsNGFaN3llWEZTeHF0aExiTWVia0JNX0FxNkdNYzJ2ZTg2OXFwSWc?oc=5",
-          "source": "PR TIMES",
-          "published_at": "2026-11-19T08:00:00Z",
-          "language": "ja",
-          "category": "retail",
-          "link_provider": "google_news_rss"
-        },
-        {
-          "id": "c3e76fed59a3fa4b",
-          "title": "ヤオコー／大宮市場内に新店舗オープン、鮮度訴求に注力・時間帯別ニーズに対応",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFByQkdDQWRUNWowLWZHSVFyQWFnSkpURjNvcHlKbEpQYWZfMS0wM0QtYWd1VmcyMG5ZREVzTmVESzlEQmRvaHRmTGRta29EeDVoRzBscUl3?oc=5",
-          "source": "流通ニュース",
-          "published_at": "2026-11-17T08:00:00Z",
-          "language": "ja",
-          "category": "retail",
-          "link_provider": "google_news_rss"
         }
       ]
     },
@@ -324,6 +324,16 @@
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5PNFJrcy1leEJnNlYySU5LUXloQVM2b1liMDJkZzRCSUtuRHNJcUl6QXdUOEY1Q3BFYlBiYVU4LXRob3NjbFJzM3NqWTc4YmNjQ0hjaVdKdlN4N1NBSjF1a2FWXzFtVnNDZ2c?oc=5",
           "source": "PR TIMES",
           "published_at": "2026-11-25T08:00:00Z",
+          "language": "ja",
+          "category": "regulations",
+          "link_provider": "google_news_rss"
+        },
+        {
+          "id": "335dcbbf99287a67",
+          "title": "ドイツの法案、民間検査機関の食品安全問題の報告義務を廃止へ",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPb0RFdlZHTC1RZ2Q1eWtndHFnMTBNVW0xdWhNRGlEWXhNcnJuQ0NXMG5rNjN1NlI5dnFjN190dmJuVC1qNWRSb1ZDT3paSU9QbzZGdDFGbWNHVEFHXzJIbHR5eDJOdDRsVkxQdVFJbEpLbTBNOUN6Rzl6bVBfMXFrTlN5eFVINjRYay1JcVVUa3NFbjh4SFdOaFJuTzQyNWlxbkVlem02RzNpd2V2NG9iTE00SzJFVnRsTG5uM3hiY2Q2MHNyaUd5b2diX3VBUdIB0wFBVV95cUxNX1RwQks0V05lY08tbnJyV0NQQmhLV3lnVUFZOGFkX2pzR1pwR05kTXZTU09qWW5Ib00weVlHcmxYTWc3clVBR3FUejB2OXVDWGJCekFMMWRwam9IaDFKMnZkNk54bnZDMTNMU3huSWtKamdfLUJHVy1YSUUtNG9UTTk2UnIxcEUyQTFoRTM0dVhxRWtrRzFPMmtPZVFMR055a19SN0NEbHdTRjVMM0dLaUZGMlU3OWptZ290WUlZczctSVFvcHY4azd1ck9zYjQ3TVMw?oc=5",
+          "source": "Vinetur",
+          "published_at": "2026-12-10T21:06:12Z",
           "language": "ja",
           "category": "regulations",
           "link_provider": "google_news_rss"
@@ -377,21 +387,11 @@
           "language": "ja",
           "category": "regulations",
           "link_provider": "google_news_rss"
-        },
-        {
-          "id": "f586a07d736311d1",
-          "title": "産業貿易省は、スナック菓子の食品安全基準を定めている。",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYXlSaHVLLUpEemoyaWh4ZWJfVjdzZWNPR2JyQjZ0Y2hqcVVnX2V5VFJ0cTlTcVZMTnFjOWVqWDhZQ2l4ZDlvVFBabHVVaDA1WVdYanN6Zy1zUWJUSWtvOHNrcDU5YmYyMFVGVzZNWE1QZEg1eVZ4aG4tNUJvUFhEeG1VY05sOGZRWnZjXzlpRXYwWndMalc4M0pxRQ?oc=5",
-          "source": "Vietnam.vn",
-          "published_at": "2026-11-26T15:58:57Z",
-          "language": "ja",
-          "category": "regulations",
-          "link_provider": "google_news_rss"
         }
       ]
     }
   },
-  "last_attempt_at": "2026-12-10T03:20:08Z",
-  "last_success_at": "2026-12-10T03:20:08Z",
+  "last_attempt_at": "2026-12-10T23:07:52Z",
+  "last_success_at": "2026-12-10T23:07:52Z",
   "consecutive_failure_count": 0
 }
