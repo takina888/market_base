@@ -2,18 +2,19 @@
   "schema_version": 2,
   "status": "partial",
   "language": "ja",
-  "generated_at": "2026-12-13T21:56:46Z",
+  "generated_at": "2026-12-14T14:31:27Z",
   "successful_categories": [
     "regulations",
     "food_machinery",
-    "food_factory",
-    "retail",
-    "overseas"
+    "food_factory"
   ],
   "retained_categories": [
     "regulations"
   ],
-  "failed_categories": {},
+  "failed_categories": {
+    "retail": "HTTPError: HTTP Error 429: Too Many Requests",
+    "overseas": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
   "categories": {
     "overseas": {
       "label": "海外ニュース",
@@ -169,6 +170,16 @@
       "label": "食品工場",
       "articles": [
         {
+          "id": "2850bac632ea7355",
+          "title": "【速報】フクシマガリレイ、滋賀県で新工場稼働 2工場連携で生産性向上",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBTbDRnall1b1Vid1BNWk9uaFFqaDh4Tm1GTjFubkNXTFFjLVlhanlBeERtQ2ZWWGZnM0RsQ0tzM0s3Xy1Mb2RzWVZpM2ZYVTY2bDlB?oc=5",
+          "source": "日本食糧新聞・電子版",
+          "published_at": "2026-12-14T06:18:58Z",
+          "language": "ja",
+          "category": "food_factory",
+          "link_provider": "google_news_rss"
+        },
+        {
           "id": "4a6517fbbf03e8ec",
           "title": "ネッスー、国分グループ本社と「食品工場Week【東京】」に出展・講演｜食品メーカー17社が参画する、未利用食品を、児童扶養手当を受給する子育て家庭へ届ける仕組みを紹介",
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5WZWlWMUFOdzBLYXBsRUZ6bThxamNaRFlNVFNWdll5OXFjWW9UMlBRZXdjSkxvZC0yNEdOWUdlYV9yQTJFSENZY01GRjB3dElIR1J3T0tEVHpwZ0J0a2FGRllHdHRNeDVYMGc?oc=5",
@@ -224,16 +235,6 @@
           "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE90SkhVYkdtN2JwV1BpRXpmVkx6dTRwNS1SX1VzZTJyQmwzNU9YVUh4LXFnbDFlWGtKWmpZVk94WlFMZENhWFZxRDBQbGQxbHUzLUNHeXRvSS1MNTB5TExCSFlWM3o0STVpSzFianJtbw?oc=5",
           "source": "MONOist",
           "published_at": "2026-11-16T08:00:00Z",
-          "language": "ja",
-          "category": "food_factory",
-          "link_provider": "google_news_rss"
-        },
-        {
-          "id": "3b77f26d62fddc9c",
-          "title": "食品工場Week東京、物流効率化技術も展示",
-          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5UeEpVS0otc2YxckJ1R2NyLXljQUEzWVAyUDNwc3NwX3RPLURhdW1rQ3hIY3p5WnBrZDROTEx1bWxHNmk0VkI1M2V3?oc=5",
-          "source": "LOGISTICS TODAY",
-          "published_at": "2026-10-26T07:00:00Z",
           "language": "ja",
           "category": "food_factory",
           "link_provider": "google_news_rss"
@@ -319,11 +320,11 @@
       "label": "規制関連",
       "articles": [
         {
-          "id": "76c6ed5349b62f69",
-          "title": "クルクミン食品着色料市場2035年予測：クリーンラベル需要と規制が成長を牽引 - ニュースと統計",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPYVhCbHdGREhlUUd1WDRzNm9ldHdtTEVWN2ZrTUFyU2dyS2wxRHFKNXdvYkw1YzBkdVFYeU12eDEwUkUyR1pzYXotVmx0LUZUem1jSlpjOVlNcElKTXRUN1V5SmFaY05VZXkxek1PSHlhOWxFOUoybFN3WU1qQ0xRaVQ5LWwwRWtxQzMzSnNteXJ4Z2pXbHlwSWRjSFBBaE5vSTY0QnlzdVRJZ1M5U2FtYWVPTF90SmIxdm1zdVNaX3RhejVwSWQ3T2hieGVfSTBxd3laMlhtcXNaWGI5emN3?oc=5",
-          "source": "IndexBox",
-          "published_at": "2026-12-12T16:31:05Z",
+          "id": "1e036fb13b4e9ef5",
+          "title": "元・農林水産省 輸出・国際局長の杉中淳氏がSTANDAGEの顧問に就任",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5PNFJrcy1leEJnNlYySU5LUXloQVM2b1liMDJkZzRCSUtuRHNJcUl6QXdUOEY1Q3BFYlBiYVU4LXRob3NjbFJzM3NqWTc4YmNjQ0hjaVdKdlN4N1NBSjF1a2FWXzFtVnNDZ2c?oc=5",
+          "source": "PR TIMES",
+          "published_at": "2026-11-25T08:00:00Z",
           "language": "ja",
           "category": "regulations",
           "link_provider": "google_news_rss"
@@ -359,11 +360,21 @@
           "link_provider": "google_news_rss"
         },
         {
-          "id": "1e036fb13b4e9ef5",
-          "title": "元・農林水産省 輸出・国際局長の杉中淳氏がSTANDAGEの顧問に就任",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5PNFJrcy1leEJnNlYySU5LUXloQVM2b1liMDJkZzRCSUtuRHNJcUl6QXdUOEY1Q3BFYlBiYVU4LXRob3NjbFJzM3NqWTc4YmNjQ0hjaVdKdlN4N1NBSjF1a2FWXzFtVnNDZ2c?oc=5",
-          "source": "PR TIMES",
-          "published_at": "2026-11-25T08:00:00Z",
+          "id": "f9aad91c93250214",
+          "title": "寄稿／中国が化学品管理法規体系を再構築",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE42VVMycmQwUTNQdlF3bFd4LVJNS0dzeVlSRHdkQUxNU1g0WkVRWDFYdmNLUExBQ2VWWWRxWF9xb2d2OWlaRTE5ZDJjVlV2VU9oTE9B?oc=5",
+          "source": "化学工業日報 電子版",
+          "published_at": "2026-10-08T07:00:00Z",
+          "language": "ja",
+          "category": "regulations",
+          "link_provider": "google_news_rss"
+        },
+        {
+          "id": "76c6ed5349b62f69",
+          "title": "クルクミン食品着色料市場2035年予測：クリーンラベル需要と規制が成長を牽引 - ニュースと統計",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPYVhCbHdGREhlUUd1WDRzNm9ldHdtTEVWN2ZrTUFyU2dyS2wxRHFKNXdvYkw1YzBkdVFYeU12eDEwUkUyR1pzYXotVmx0LUZUem1jSlpjOVlNcElKTXRUN1V5SmFaY05VZXkxek1PSHlhOWxFOUoybFN3WU1qQ0xRaVQ5LWwwRWtxQzMzSnNteXJ4Z2pXbHlwSWRjSFBBaE5vSTY0QnlzdVRJZ1M5U2FtYWVPTF90SmIxdm1zdVNaX3RhejVwSWQ3T2hieGVfSTBxd3laMlhtcXNaWGI5emN3?oc=5",
+          "source": "IndexBox",
+          "published_at": "2026-12-12T16:31:05Z",
           "language": "ja",
           "category": "regulations",
           "link_provider": "google_news_rss"
@@ -377,21 +388,11 @@
           "language": "ja",
           "category": "regulations",
           "link_provider": "google_news_rss"
-        },
-        {
-          "id": "91c5d4d1e826194e",
-          "title": "商工省は、生米麺およびフォー麺に関する国家技術基準を制定した。",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORU9IWDNIREpRbjlqd2N4U2RqdTI0M3h2elhiRmMtVW1RSE52azdBN29jOVc2NFl2QlV2RjNONUVOUGhqcW4xMV9udkRjWW5LdmdhUU9Ld19mVmFFQnlwYjVicXpoekwzLXBJTkhDRWprTDdkdVVTLXpzQTN1RVl0SWdrMmxEcFdHRDhvYTZ5cFBLa0RVNWExVHFIWEdwRXM?oc=5",
-          "source": "Vietnam.vn",
-          "published_at": "2026-11-28T16:26:43Z",
-          "language": "ja",
-          "category": "regulations",
-          "link_provider": "google_news_rss"
         }
       ]
     }
   },
-  "last_attempt_at": "2026-12-13T21:56:46Z",
-  "last_success_at": "2026-12-13T21:56:46Z",
+  "last_attempt_at": "2026-12-14T14:31:27Z",
+  "last_success_at": "2026-12-14T14:31:27Z",
   "consecutive_failure_count": 0
 }
