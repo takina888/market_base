@@ -2,7 +2,7 @@
   "schema_version": 2,
   "status": "partial",
   "language": "ja",
-  "generated_at": "2026-12-15T14:10:15Z",
+  "generated_at": "2026-12-16T08:42:24Z",
   "successful_categories": [
     "regulations",
     "food_machinery",
@@ -39,16 +39,6 @@
           "link_provider": "google_news_rss"
         },
         {
-          "id": "b0fff7fcdbe1daca",
-          "title": "国際金融特区をインド国内に（2）日本企業におけるビジネス商機 | 地域・分析レポート - 海外ビジネス情報",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE92eTUydjFRSDVnOHo0ckVIS0JUX0w1bXJhaGxOd1JIWmZxYXYxS3Z2bHdiT0VEWXRYelRSMlkwcFdueUdFZXdoT0ZNcExKbk9PYS1acFVsVWZ1ckFkZkpFZWpFZ25LQ1hfSzZ1dmVLdDdfQjBC?oc=5",
-          "source": "ジェトロ（日本貿易振興機構）",
-          "published_at": "2026-12-14T09:40:18Z",
-          "language": "ja",
-          "category": "overseas",
-          "link_provider": "google_news_rss"
-        },
-        {
           "id": "3ac25a387010281d",
           "title": "赤澤経済産業大臣がシェフチョビチ欧州委員会貿易・経済安全保障等担当委員とオンライン会談を行いました",
           "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5GQ3podEJkeVJUT0F5Znc4WmZhdnU4Q1NqNGZBSi0yRU1uS2RVSUp3OGYtcDk2ZThkRFhmSVRramZEV09PZ01Vd081eEN4OU9USnhxNS1lZ3hpTGlEc3NvQmRwMA?oc=5",
@@ -59,31 +49,41 @@
           "link_provider": "google_news_rss"
         },
         {
-          "id": "8be41f41917746e3",
-          "title": "合同会社シーベジタブル：海藻の新たな価値を世界へ 海外チームの構築と販路開拓で事業基盤を強化活用事例",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5VT2lHSUFCSzhCZXNyMHZrRkU3MnNQWkpjVGU1ZTFOeWVpMVJEd0dOQTJZRHpZM1BRRklCSHItSzhqR2ktNlFZem85MGpqOGktUl80NVZKR2V1TEpkekNsRkJTUQ?oc=5",
-          "source": "ジェトロ（日本貿易振興機構）",
-          "published_at": "2026-12-09T08:00:00Z",
+          "id": "d74803f644f235dd",
+          "title": "【経済学部】「欧州議会がやってくる!!」世界とつながる特別講演会を開催",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBDbEZYZkJ6ZHAtS2hyRU1ENnhSSjNBYTk2b3p2bndiWmdNXzJheHBxdTVsNHdvYnZRb2hTemRIdGZhTW1Ob1h4bG9md0Ric0RBQ1VtTTZR?oc=5",
+          "source": "摂南大学",
+          "published_at": "2026-12-16T06:13:09Z",
           "language": "ja",
           "category": "overseas",
           "link_provider": "google_news_rss"
         },
         {
-          "id": "faa27401efb5394d",
-          "title": "中国国際航空、2027年1月〜3月の日本路線で機材大型化へ 東京・関西路線にA330を投入し提供座席数を増加",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaEJjcFM1eVgzbnpXZ25MSUFWeHFvbzZZcWU5ZkhxaVV2NG11WVJpeVVqSlhoNVBCeHZDRllUU3BqV0xtbml4aW13UEZ5OThsMFB3V1pjOFJpdVRCLU9aeGxEQzhBaGc0blRFbWhXem44dVU2b3dqa2QwbGIzUHJsemQ0MEtnR2hrTVRvYWktNFBzN1ZsRHN0Y0FnTHJqNjVWX2lvRS13MC1XM0w5TTM0?oc=5",
-          "source": "sky-budget スカイバジェット",
-          "published_at": "2026-12-15T08:38:20Z",
-          "language": "ja",
-          "category": "overseas",
-          "link_provider": "google_news_rss"
-        },
-        {
-          "id": "5e11761698425462",
-          "title": "国際ハッカー集団「ＡＫＩＲＡ」のサーバー数百台を無効化、警察庁含む国際共同捜査…５億円相当の暗号資産も押収",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9hMFBtY3B6dVpHTkFIeWlnVWJsNDlHcmVCRU9tem5OU1psV0RxcWtmeGF5SmM2ZHgwV2hkZTYza1pjQWd1WXVjeURHWU1JY1hiaGt3WEEtaEhjbTNxLXVVbi00bUVnYm9HZHJ1R19ncWxKS2ZCamdZLUNvcmdhN3c?oc=5",
+          "id": "0d7036fb80eaa624",
+          "title": "米中会談「貿易戦争」巡り議論か",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9HMjJfb25ONi1ObnFXQkVvejNuMzBtZVNQM3FLMUowbXN4WC1IVjhIWE02eFBGVzBoRzZ4c3hWd1RzUTZFNlZzUF8zNjVJVEZz?oc=5",
           "source": "Yahoo!ニュース",
-          "published_at": "2026-12-15T07:36:32Z",
+          "published_at": "2026-12-16T04:40:28Z",
+          "language": "ja",
+          "category": "overseas",
+          "link_provider": "google_news_rss"
+        },
+        {
+          "id": "bcdc309afb7bbec1",
+          "title": "日本で唯一！ 米有力誌「訪れるべき場所」に新潟を選出 世界で注目のワケ 火付け役は184ページの写真集？【なるほどッ！】",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1RTmlIVlI0Ni1UTXJnWkJ1bHZJUi12cWsyNE5ZbGFZazBiY2E3aC1xb0lnSTRKamdINkRTZFdvZUtuQUdpeEVaYlBPRU5GMWlRUGRLWlJBTmoteEMwdmRPWlZzWWZhanpGLTRqc1dYdWxVS1FiR2tYblFobTdzTm8?oc=5",
+          "source": "Yahoo!ニュース",
+          "published_at": "2026-12-16T02:10:00Z",
+          "language": "ja",
+          "category": "overseas",
+          "link_provider": "google_news_rss"
+        },
+        {
+          "id": "8c6b3d6ff373737b",
+          "title": "完全新規IP『プラグマタ』が、全世界販売本数300万本を突破！",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBoOHRuRkU1cHZvMUFmWWR0N0ZWU0x0R29JYmluQUstOUtrM1pJNlhPaHVyOEQybHhNcVlUcUlZa2NEVDh4WmF6YjRJOWp6WnA0ZzNRWDFhMUNHcDFMM1E?oc=5",
+          "source": "CAPCOM",
+          "published_at": "2026-12-16T01:59:27Z",
           "language": "ja",
           "category": "overseas",
           "link_provider": "google_news_rss"
@@ -99,16 +99,6 @@
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBRbkdwRHNZQ0x2WU54S2NzS254dUVPejg5SFQyYXRHbGpJa1VfVGxTakhQaGNkdUIwTTI0Um1TdWhnWV9nZkU3ZlBXSTl0djhPOTVQWGRsUjI4SmdfZ2UxWlVoSjNOeUR6bU5JTg?oc=5",
           "source": "日本経済新聞",
           "published_at": "2026-12-03T08:00:00Z",
-          "language": "ja",
-          "category": "food_machinery",
-          "link_provider": "google_news_rss"
-        },
-        {
-          "id": "89a9a1a238efbcdc",
-          "title": "菓子袋のフィルム1割削減 イシダの包装機、原油高で脚光",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBBR1RNMmZhVWNSelFtelhBNllBX1lDMWxvckJQNlhzNzNWNVRjcTl5WGd4bW9SaUhaRVFCaExrdjVrOUZYcm14Y3NqTzctdFpfSi04Z2w2a1NuSkhxNjA2RVRZUkFIZUIyY3FqMg?oc=5",
-          "source": "日本経済新聞",
-          "published_at": "2026-11-09T08:00:00Z",
           "language": "ja",
           "category": "food_machinery",
           "link_provider": "google_news_rss"
@@ -144,21 +134,31 @@
           "link_provider": "google_news_rss"
         },
         {
-          "id": "de7f48af9a760cbb",
-          "title": "化粧品包装機械：市場シェア分析、業界動向と統計、成長予測（2026年～2031年）",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1WdFd5cUNwTlNJbnRORnhYNG1rME83aUpWZjREMFA5VF96ajM2SnlERXhNWTVKTkU0SFkteUVzNzZhM1UtRldB?oc=5",
-          "source": "Newscast.jp",
-          "published_at": "2026-12-11T08:07:00Z",
+          "id": "ee8cc87e84037f2b",
+          "title": "包装機械市場は、2025年に534億5,000万米ドルと推定され、2036年までに936億4,000万米ドルに達すると予測されており、予測期間（2026年～2036年）",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1EeWpseXdXbmt0VmczY3NCWjQ5ZWQ3enB5Wllhc2hZQl9WUXk4ZFkybTdOWUZuSnpyQVFOV1EydDZCR2tqWEVWZFNJVmZUeG8?oc=5",
+          "source": "アットプレス",
+          "published_at": "2026-12-16T02:29:00Z",
           "language": "ja",
           "category": "food_machinery",
           "link_provider": "google_news_rss"
         },
         {
-          "id": "8531ed4fc3239f3b",
-          "title": "モーターローターリサイクル装置の世界市場（2026年～2032年）、市場規模（金属シュレッダー、強力磁気分離機、銅選別機）・分析レポートを発表",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1lVnFMUDBuc3FWMFh2QW1EUnd1WkpQT1JnUFVQM0RoaDFETHZNR0dWRnBvVkpmR05WT0k1a0FuVk8zLWktcjBvYU5ZWHpjSHM?oc=5",
+          "id": "c8c017b68149689c",
+          "title": "革新的なトップローディング・ロボット技術が包装機械市場を再構築 ― 2030年までに641.8億ドルへ",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1MOHcyei1Fb0hIUHliQjlsbTJUSGloZURpWlE1djZ4TFFhbFpFZTBrRGhpODNnY3c2TFhQTjFkaWF0eHAxNzhnQnlqaHFoTHduRTBV?oc=5",
+          "source": "ドリームニュース",
+          "published_at": "2026-12-16T01:30:00Z",
+          "language": "ja",
+          "category": "food_machinery",
+          "link_provider": "google_news_rss"
+        },
+        {
+          "id": "de7f48af9a760cbb",
+          "title": "化粧品包装機械：市場シェア分析、業界動向と統計、成長予測（2026年～2031年）",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1WdFd5cUNwTlNJbnRORnhYNG1rME83aUpWZjREMFA5VF96ajM2SnlERXhNWTVKTkU0SFkteUVzNzZhM1UtRldB?oc=5",
           "source": "Newscast.jp",
-          "published_at": "2026-12-11T04:00:00Z",
+          "published_at": "2026-12-11T08:07:00Z",
           "language": "ja",
           "category": "food_machinery",
           "link_provider": "google_news_rss"
@@ -244,16 +244,6 @@
       "label": "小売店",
       "articles": [
         {
-          "id": "631945fdf0c289eb",
-          "title": "カネスエ商事／愛知県名古屋市に「（仮称）カネスエ滝子店（店舗面積2510m2）」27年6月30日新設",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4ySTQ5dG55TXFUeC04SGlzWWZNalFlLXd2aVhRLWl3cXhZRkpqd0U3VVpfMDloNkpvLXhEWE0tSm9kYXpYcXRkcG5ONEdCczdPUEJoaGZn?oc=5",
-          "source": "流通ニュース",
-          "published_at": "2026-12-14T01:30:00Z",
-          "language": "ja",
-          "category": "retail",
-          "link_provider": "google_news_rss"
-        },
-        {
           "id": "c77817858ac2f780",
           "title": "松源／大阪府寝屋川市に「寝屋川店（店舗面積2044m2）」27年6月17日新設",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1laWZEZldMWVRabGNCNXJVbm9kcHlIS1RmeU5URHMyTlU0d0t6dkdNSXZpdjk5blFZcF8yZGtCcEtfUG9ZUWYzUVJwbkN3YXVQcGxjc2pn?oc=5",
@@ -294,6 +284,16 @@
           "link_provider": "google_news_rss"
         },
         {
+          "id": "73dacda224b4d4fd",
+          "title": "マミーマート／29年9月期120店舗体制へ、神奈川を重点出店エリアに",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE00MU0wV01fZVpjYW4zUFQtNmkwdXhWemd5UmRiX3NyaVhGSlB6MnQ0RkE1VXNkOVl6T3VWTGtWNUdDdjUzd2NwWmZkY1loOGI1WjJmdw?oc=5",
+          "source": "流通ニュース",
+          "published_at": "2026-11-20T08:00:00Z",
+          "language": "ja",
+          "category": "retail",
+          "link_provider": "google_news_rss"
+        },
+        {
           "id": "1bc1799886c296c8",
           "title": "北海道・新ひだか町／「静内木場町1丁目複合店舗」27年6月9日新設",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1qTVZ2UzdHSVUzcU1lVDU1UWhNS2NacmZrNC03UjVqVjVPRVFmZ3E3WUY0YXJkQ2EtMWhRbHdhMktVRms0UHR6ZEhIbGMxanVyWDFyQ09n?oc=5",
@@ -329,11 +329,11 @@
           "link_provider": "google_news_rss"
         },
         {
-          "id": "113b147b8c4c6a67",
-          "title": "マカオ市政署が「食品中の重金属汚染物質最大許容濃度」新基準周知へ説明会開催…指標は165項目へ拡大（マカオ新聞）",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBvNHZtOGF4SUJCXzhiWGxXdmRMOEQ2M1hzT1BzLXdiNnB1WGIyalJaYlJ4STFieHdBSjlHaDg3RXF3bWpwSWVhRDRjcFBtUGhseUxKVnJGNUEtSkhfcnc5S1U0MnFfLU5EUTNqRWlGMF84LUt2ME8wYW5jdnBhRmc?oc=5",
-          "source": "Yahoo!ニュース",
-          "published_at": "2026-12-09T00:50:00Z",
+          "id": "59c95028078f4135",
+          "title": "マカオ市政署が「食品中の重金属汚染物質最大許容濃度」新基準周知へ説明会開催…指標は165項目へ拡大",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB5aE16a29heHMySUZyU3N5MTZsVU1ILTY4Z1B0WEg5cGI1LUlmbGVrd1AzY251QUF4VlhfR2U4NVcyeHRFYkUzbTVuM0daVHZpaHRyWERR?oc=5",
+          "source": "The Macau Shimbun",
+          "published_at": "2026-12-08T23:50:00Z",
           "language": "ja",
           "category": "regulations",
           "link_provider": "google_news_rss"
@@ -344,6 +344,26 @@
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1veTRGMGlHNnUzZDJBaDdkX29PR1IwM3pITkMyT2JYVGN2RWMyTXdyeXNFWElEcGQyaVBHRGZ5VV94V3FoZXVEOEZ3dmJzeWM5NnBsNG5rdUFNTndNNm9JMW1DNmlQT1N6MWc?oc=5",
           "source": "北海道のホームページ",
           "published_at": "2026-11-02T08:00:00Z",
+          "language": "ja",
+          "category": "regulations",
+          "link_provider": "google_news_rss"
+        },
+        {
+          "id": "829f0988823d7e07",
+          "title": "環境省、不適正スクラップヤード・輸出入対策に7.18億円 許可制度と水際監視を整備",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5jXzA1V3JDQnE5dmtBMUdJc0ZqSzduczFpNGJ0bXBjR09wT3Y4M09ZTWdPcmJxS2ttU3JkQkFqU2VjMVB3V0kwMHEzRlRjUDFX?oc=5",
+          "source": "株式会社電力シェアリング",
+          "published_at": "2026-08-28T07:00:00Z",
+          "language": "ja",
+          "category": "regulations",
+          "link_provider": "google_news_rss"
+        },
+        {
+          "id": "113b147b8c4c6a67",
+          "title": "マカオ市政署が「食品中の重金属汚染物質最大許容濃度」新基準周知へ説明会開催…指標は165項目へ拡大（マカオ新聞）",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBvNHZtOGF4SUJCXzhiWGxXdmRMOEQ2M1hzT1BzLXdiNnB1WGIyalJaYlJ4STFieHdBSjlHaDg3RXF3bWpwSWVhRDRjcFBtUGhseUxKVnJGNUEtSkhfcnc5S1U0MnFfLU5EUTNqRWlGMF84LUt2ME8wYW5jdnBhRmc?oc=5",
+          "source": "Yahoo!ニュース",
+          "published_at": "2026-12-09T00:50:00Z",
           "language": "ja",
           "category": "regulations",
           "link_provider": "google_news_rss"
@@ -367,31 +387,11 @@
           "language": "ja",
           "category": "regulations",
           "link_provider": "google_news_rss"
-        },
-        {
-          "id": "76c6ed5349b62f69",
-          "title": "クルクミン食品着色料市場2035年予測：クリーンラベル需要と規制が成長を牽引 - ニュースと統計",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPYVhCbHdGREhlUUd1WDRzNm9ldHdtTEVWN2ZrTUFyU2dyS2wxRHFKNXdvYkw1YzBkdVFYeU12eDEwUkUyR1pzYXotVmx0LUZUem1jSlpjOVlNcElKTXRUN1V5SmFaY05VZXkxek1PSHlhOWxFOUoybFN3WU1qQ0xRaVQ5LWwwRWtxQzMzSnNteXJ4Z2pXbHlwSWRjSFBBaE5vSTY0QnlzdVRJZ1M5U2FtYWVPTF90SmIxdm1zdVNaX3RhejVwSWQ3T2hieGVfSTBxd3laMlhtcXNaWGI5emN3?oc=5",
-          "source": "IndexBox",
-          "published_at": "2026-12-12T16:31:05Z",
-          "language": "ja",
-          "category": "regulations",
-          "link_provider": "google_news_rss"
-        },
-        {
-          "id": "cb6560f7cd930771",
-          "title": "技術基準と規制を通じて食品の品質を強化する。",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPX1ljNFEtSTNJS2ctNjgwSkljOEVOb0pibzBvUDMxV2tZTzlIUW5PLUFFR3hNaHI1cTAxbjctQmU0VG5vdW8yY1pEOFVlRmdLdFlyNGlxVnlEaDlkWVh6QmhmZHRwR2NpdUJ2aTNWUTdOVlY4QXlpNU5tSXBtNmV2dm9Md3UzcXJER0E?oc=5",
-          "source": "Vietnam.vn",
-          "published_at": "2026-12-03T04:49:42Z",
-          "language": "ja",
-          "category": "regulations",
-          "link_provider": "google_news_rss"
         }
       ]
     }
   },
-  "last_attempt_at": "2026-12-15T14:10:15Z",
-  "last_success_at": "2026-12-15T14:10:15Z",
+  "last_attempt_at": "2026-12-16T08:42:24Z",
+  "last_success_at": "2026-12-16T08:42:24Z",
   "consecutive_failure_count": 0
 }
