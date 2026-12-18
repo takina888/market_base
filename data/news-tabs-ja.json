@@ -2,7 +2,7 @@
   "schema_version": 2,
   "status": "partial",
   "language": "ja",
-  "generated_at": "2026-12-17T22:15:41Z",
+  "generated_at": "2026-12-18T05:37:45Z",
   "successful_categories": [
     "regulations",
     "food_machinery",
@@ -49,41 +49,41 @@
           "link_provider": "google_news_rss"
         },
         {
+          "id": "1fafb29e526e0d82",
+          "title": "供給危機を経て問い直される自由貿易と日本の進むべき道｜ニュース一覧",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBfdVpUaWZYYjJuX3pyZ2ROT0VOMmRuOGcwaVlPQWNHTEljVXFaVTIyWEU2VjJ6THRTOTNLZ1IyZzNsRUNxZXJFNl9WXzhacXNMcFZBOFBGM1JMSWZP?oc=5",
+          "source": "京都産業大学",
+          "published_at": "2026-12-18T04:27:49Z",
+          "language": "ja",
+          "category": "overseas",
+          "link_provider": "google_news_rss"
+        },
+        {
           "id": "0e3abe33082bbb54",
           "title": "eMAXIS Slim全世界株式(オール･カントリー)【0331418A】：基準価格・投資信託情報",
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1BN1c3YjE1dGRjUzFOcHZ5cHM3U2Q2dkE2Mm1kZ3lVdUJCNi16ZDZ5LUlaaHB3V2NyVlpCTVdaRzBPVnBkT1ZxNDRhdWZrcnhvak9nQw?oc=5",
           "source": "Yahoo!ファイナンス",
-          "published_at": "2026-12-17T21:00:17Z",
+          "published_at": "2026-12-18T02:57:03Z",
           "language": "ja",
           "category": "overseas",
           "link_provider": "google_news_rss"
         },
         {
-          "id": "bed19df5dc3660c2",
-          "title": "地域から世界につながる学び ―第18回ユネスコスクール全国大会における学校視察と実践交流分科会から",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9zVmc5bWlaUnVQSmNFdTJJNnhfc1hWVnVDdjUxQkUtYzRxYzNjTjBwc0RBaE5yeXFqakUwUzBwa3V3VnpPZmp6V0dyUG1VMEhXYVpuVjAtVDc4SHZLZHlQbUdMMXZQSFVXVTgwaF9sYnBIQQ?oc=5",
-          "source": "ユネスコ未来共創プラットフォーム",
-          "published_at": "2026-12-17T12:06:37Z",
+          "id": "08ed6232c69bb58b",
+          "title": "スリーボンド貿易株式会社と新規シルバーパートナー契約締結のお知らせ",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1mRWZvSzJ0OHRiRmlvMjk5S2hKZ0xwNWVqcFJhQjJ6LUxXRzNCVC12SURBaFBWUDNpMEhBaGNVZjNtWjNXMk9vQUdtYzRfQ0dCZkJ3RU1MeE5fQ0xqZFRMUkZYRXFER2M?oc=5",
+          "source": "大阪ブルテオン",
+          "published_at": "2026-12-18T01:56:09Z",
           "language": "ja",
           "category": "overseas",
           "link_provider": "google_news_rss"
         },
         {
-          "id": "cfa00daa1c263d7e",
-          "title": "持続可能で強靭な観光国際年2027",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQc0V6MFAzRzRFTHFoN3MyMFl4a0ZaOV9yS2RNS2tvNENvMV9XMHZMSTZtWDAyVER2ZnlaTUlRS29jYzB5Sl9XMDk1RThoZlB2SHdZQTdSOFduMkN6MERwbEZId1pxdXdRZXlnYWJEam02Qmg5UThOWFNMSlJQeGVOTTZsTDVCWXdkdXpkbWNuZ3I1MHdfdVppajExWGM0eVdtTmIyVmdKdXk0M0JXay1UMUlVc1RwTDJL?oc=5",
-          "source": "国土交通省",
-          "published_at": "2026-12-17T11:12:19Z",
-          "language": "ja",
-          "category": "overseas",
-          "link_provider": "google_news_rss"
-        },
-        {
-          "id": "487d43aab84c9dab",
-          "title": "AI利用？海外視察の写真“改ざん”消えた人物…議会事務局が認める 職員「自分の判断で画像を修正した」福岡県議会",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9IT1dvbFRmNkJxc3BVbXZ0MEYwd0w4dHhPaVF3M2dpV3VkbGxRWTYxNnZzUWtmQVQ0ajJIb1dkYW8zeFI1ZFdUZU1xZnZNZVFNNmFqSElRTVZ1bWlaYnVoTmN4UXpCLTZLajM4NXg1YVQ4VE1lNHN0bW5CUlZCeFk?oc=5",
-          "source": "Yahoo!ニュース",
-          "published_at": "2026-12-17T08:20:12Z",
+          "id": "97a59eb3510a90c1",
+          "title": "「脱炭素化・エネルギー転換に資する我が国技術の国際実証事業」2026年度第2回公募の実施体制の決定について",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE16VF9WZnJkLXd6VDU2OERuOUpVZjM0VlRPa0hKVnNuRDJISzNXVGs1Z1pzM0lVYkpLUTJjN3FKM3NNQzBuTXdQb3BLbjVDb0VpdU9teG5ZVWlLYUs1eXRz?oc=5",
+          "source": "NEDO",
+          "published_at": "2026-12-18T01:24:56Z",
           "language": "ja",
           "category": "overseas",
           "link_provider": "google_news_rss"
@@ -391,7 +391,7 @@
       ]
     }
   },
-  "last_attempt_at": "2026-12-17T22:15:41Z",
-  "last_success_at": "2026-12-17T22:15:41Z",
+  "last_attempt_at": "2026-12-18T05:37:45Z",
+  "last_success_at": "2026-12-18T05:37:45Z",
   "consecutive_failure_count": 0
 }
