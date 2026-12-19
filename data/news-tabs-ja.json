@@ -2,7 +2,7 @@
   "schema_version": 2,
   "status": "partial",
   "language": "ja",
-  "generated_at": "2026-12-18T22:11:26Z",
+  "generated_at": "2026-12-19T05:28:01Z",
   "successful_categories": [
     "regulations",
     "food_machinery",
@@ -59,6 +59,16 @@
           "link_provider": "google_news_rss"
         },
         {
+          "id": "0e3abe33082bbb54",
+          "title": "eMAXIS Slim全世界株式(オール･カントリー)【0331418A】：基準価格・投資信託情報",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1BN1c3YjE1dGRjUzFOcHZ5cHM3U2Q2dkE2Mm1kZ3lVdUJCNi16ZDZ5LUlaaHB3V2NyVlpCTVdaRzBPVnBkT1ZxNDRhdWZrcnhvak9nQw?oc=5",
+          "source": "Yahoo!ファイナンス",
+          "published_at": "2026-12-19T02:38:12Z",
+          "language": "ja",
+          "category": "overseas",
+          "link_provider": "google_news_rss"
+        },
+        {
           "id": "de3af671a3070ec8",
           "title": "「仙台国際探究ラボ」の開設",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBvVzVkNkhDc2RHZ3VPblR1ZnU1VjR1eWtqWlI4M0Z5SWVEcWd4QllsODJCeEY4V2thb0s0cDFJVmM3alY1YkwwT0lxTm1TVk1pZzF6VmVKSWlINEFsYUNz?oc=5",
@@ -69,21 +79,11 @@
           "link_provider": "google_news_rss"
         },
         {
-          "id": "93b112849fa3fe25",
-          "title": "国際協力銀行、ニューヨーク州の半導体新工場に出融資 協調融資は約4億1,200万ドル ｜Seizo Trend",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9qZlNzNmFoWTdQODFXMGtCTGVNc2I4QVFkcm9NMjhJRThONmZLaThCTmVTQW5XSzZfWjZyNkg5NXdDcVVFVmhuWGtBaG5EVXc?oc=5",
-          "source": "ビジネス+IT",
-          "published_at": "2026-12-18T12:44:00Z",
-          "language": "ja",
-          "category": "overseas",
-          "link_provider": "google_news_rss"
-        },
-        {
-          "id": "ef82896b2455275f",
-          "title": "「日本は世界のATM」片山さつき財務相 ウクライナ支援に“5600億円追加”を表明…物価高で疲弊する国民から不満噴出",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1wY1FfbFlOSVUySmpVQ2pFN3I3NEg3Q0psVWVlQWNQdlljWlU0SnFPOUVOZnJMWWJ4OWg1dE44T2NrUW9sMTY4b2p1OEZDVWdWd3Bia3BrdWpGdVJDWk9oM3NKU3dRSVI3a1dERE5ReXVHTDM3alVaQnNxSlJjY0k?oc=5",
-          "source": "Yahoo!ニュース",
-          "published_at": "2026-12-18T10:20:29Z",
+          "id": "d47aee0225674634",
+          "title": "2026年を形作った4つの貿易・投資トレンド",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE03ckd2Z0FrUHhsem40R2RpSDZZaWRDSFgxMWNjdTI1ZlFvdmdiS2JyNm5PTGxhNk5iWUszaktaUDJkX1Q1NTdzeF9aZUpGc1BWNkFMMEFFUDN3YlRHZHBlaVRaYURtaVpXcTJzOExoNFdVVlh1ZFY1TWhLWkVfVlk?oc=5",
+          "source": "World Economic Forum",
+          "published_at": "2026-12-18T13:27:50Z",
           "language": "ja",
           "category": "overseas",
           "link_provider": "google_news_rss"
@@ -169,11 +169,11 @@
       "label": "食品工場",
       "articles": [
         {
-          "id": "22eacbab45f01989",
-          "title": "フクシマガリレイ、滋賀で新工場稼働 2拠点連携し生産増へ",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5LVjNrS19HcVFmRlRiaXhSb1lOaW9nSWNfZ2pLU1VSUHQzUmdXVWhsaHVaNVRmTzZOaFdZcGtyaW95X1NPTkRvT1JVUGx6ZEJ6VDd5b2tSSGVrY0t3X2pObUtlWFo1TVdO?oc=5",
+          "id": "2850bac632ea7355",
+          "title": "【速報】フクシマガリレイ、滋賀県で新工場稼働 2工場連携で生産性向上",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBTbDRnall1b1Vid1BNWk9uaFFqaDh4Tm1GTjFubkNXTFFjLVlhanlBeERtQ2ZWWGZnM0RsQ0tzM0s3Xy1Mb2RzWVZpM2ZYVTY2bDlB?oc=5",
           "source": "日本食糧新聞・電子版",
-          "published_at": "2026-12-14T08:00:00Z",
+          "published_at": "2026-12-14T06:18:58Z",
           "language": "ja",
           "category": "food_factory",
           "link_provider": "google_news_rss"
@@ -209,6 +209,16 @@
           "link_provider": "google_news_rss"
         },
         {
+          "id": "a28dd96502b19e23",
+          "title": "みずほFG木原社長が語る「ROE15～16％」への勝算・ゼネコン「技術者数」ランキング【日建連加盟128社】・神奈川県の食品メーカー製造拠点を買収したスーパーの「実名」と狙い",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9jVE1lNzdvQmtQbW8wakRMc3RzZXVpY3FvZVo1YVlXQlJmZkxpRi1WQW1fUHFYYTBWMTdmVjRNTC1zMmJRZFZRV2lWQlE?oc=5",
+          "source": "ダイヤモンド・オンライン",
+          "published_at": "2026-12-18T08:00:00Z",
+          "language": "ja",
+          "category": "food_factory",
+          "link_provider": "google_news_rss"
+        },
+        {
           "id": "41f2711e4c2e470f",
           "title": "【独自】食品スーパーの首都圏攻略に“新潮流”、熱視線は周辺業種へも？神奈川県の食品メーカー製造拠点を買収したスーパーの「実名」と狙い",
           "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE91dkxxUm5MV056NXg2alZVUHRWUXI2NldmSEh3Z215enhZOVBXVF8tY2k1YTJ0MmF4Zy10SXNZVlRUU1RQbFYyZjFiYVg?oc=5",
@@ -224,16 +234,6 @@
           "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5xLXdtWnhuYlViMHVZcmZRS1lYWlJlTFNEZXJaWjNFdGJkalpIWDZsakR0SDVCTlhIdXcxa1dKejNBQXpKd1B4b3hHUDV0dXlueFpF?oc=5",
           "source": "ZDNET Japan",
           "published_at": "2026-12-17T02:00:00Z",
-          "language": "ja",
-          "category": "food_factory",
-          "link_provider": "google_news_rss"
-        },
-        {
-          "id": "d8ebeed8bb52821e",
-          "title": "双日、米食品工場エンジニアリングのDennis Groupの5億ドルでの買収に合意",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdjNNQ2FSOGRUeGFwSERFaGpWNXE0Y3U0R21PYlFBRkViZHp4MEdZSFhtMWNybkdrUWJyenR6N2dOeTMxNHVxQVRpeDJZb0RjeUZraFFNMUZ6d0tLQnlGb2RwYkppYms3UHMxZGVjSXNSenYySzUzLWVFYWUtbTNuZUNjMTdodEpLLWxOV25kN2JrMjdFNWJqT3k1cDFUUXpx?oc=5",
-          "source": "Tokyo Brief",
-          "published_at": "2026-12-11T10:59:04Z",
           "language": "ja",
           "category": "food_factory",
           "link_provider": "google_news_rss"
@@ -391,7 +391,7 @@
       ]
     }
   },
-  "last_attempt_at": "2026-12-18T22:11:26Z",
-  "last_success_at": "2026-12-18T22:11:26Z",
+  "last_attempt_at": "2026-12-19T05:28:01Z",
+  "last_success_at": "2026-12-19T05:28:01Z",
   "consecutive_failure_count": 0
 }
