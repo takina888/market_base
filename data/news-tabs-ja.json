@@ -2,7 +2,7 @@
   "schema_version": 2,
   "status": "partial",
   "language": "ja",
-  "generated_at": "2026-12-19T05:28:01Z",
+  "generated_at": "2026-12-19T12:31:50Z",
   "successful_categories": [
     "regulations",
     "food_machinery",
@@ -59,31 +59,31 @@
           "link_provider": "google_news_rss"
         },
         {
+          "id": "294ed128359ec7e9",
+          "title": "髙木経済産業副大臣がG7貿易大臣会合（オンライン）に出席しました",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ZQnNXbG1nVGkwTWIyWjR5MVhLMGdRZ29aS0Z2RmVXRmo0UmRHMFFHa3VRTHZXY0IyWmFqRHR0ZUFJLWtMM2kzbmNCc0RiNWdZRlpHRmZ1MEFMUHN5TEpTR0F6dw?oc=5",
+          "source": "経済産業省",
+          "published_at": "2026-12-16T15:56:56Z",
+          "language": "ja",
+          "category": "overseas",
+          "link_provider": "google_news_rss"
+        },
+        {
           "id": "0e3abe33082bbb54",
           "title": "eMAXIS Slim全世界株式(オール･カントリー)【0331418A】：基準価格・投資信託情報",
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1BN1c3YjE1dGRjUzFOcHZ5cHM3U2Q2dkE2Mm1kZ3lVdUJCNi16ZDZ5LUlaaHB3V2NyVlpCTVdaRzBPVnBkT1ZxNDRhdWZrcnhvak9nQw?oc=5",
           "source": "Yahoo!ファイナンス",
-          "published_at": "2026-12-19T02:38:12Z",
+          "published_at": "2026-12-19T10:28:02Z",
           "language": "ja",
           "category": "overseas",
           "link_provider": "google_news_rss"
         },
         {
-          "id": "de3af671a3070ec8",
-          "title": "「仙台国際探究ラボ」の開設",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBvVzVkNkhDc2RHZ3VPblR1ZnU1VjR1eWtqWlI4M0Z5SWVEcWd4QllsODJCeEY4V2thb0s0cDFJVmM3alY1YkwwT0lxTm1TVk1pZzF6VmVKSWlINEFsYUNz?oc=5",
-          "source": "仙台市公式ホームページ",
-          "published_at": "2026-12-18T17:00:12Z",
-          "language": "ja",
-          "category": "overseas",
-          "link_provider": "google_news_rss"
-        },
-        {
-          "id": "d47aee0225674634",
-          "title": "2026年を形作った4つの貿易・投資トレンド",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE03ckd2Z0FrUHhsem40R2RpSDZZaWRDSFgxMWNjdTI1ZlFvdmdiS2JyNm5PTGxhNk5iWUszaktaUDJkX1Q1NTdzeF9aZUpGc1BWNkFMMEFFUDN3YlRHZHBlaVRaYURtaVpXcTJzOExoNFdVVlh1ZFY1TWhLWkVfVlk?oc=5",
-          "source": "World Economic Forum",
-          "published_at": "2026-12-18T13:27:50Z",
+          "id": "c239f901472f67f4",
+          "title": "パンチ悼む声、海外からも続々 やまぬ電話、飼育員への気遣いも 千葉県市川市（時事通信）",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1yal9MMmJENmZLZzBlcjdFRnVrRnh6YmFDeFl3NWMtU1lmcnBtRWcxZmdMNi1KRTNRdGhRU0NJZzlPNmpGZ1RaaWFSc1lDbHhxcVM1cGIzME5OdjEydkl4eGVNVDlMSGpkREh4VHBrc1Q2bzE0SUY4M0F6dF9pdjQ?oc=5",
+          "source": "Yahoo!ニュース",
+          "published_at": "2026-12-19T05:34:56Z",
           "language": "ja",
           "category": "overseas",
           "link_provider": "google_news_rss"
@@ -254,6 +254,16 @@
           "link_provider": "google_news_rss"
         },
         {
+          "id": "f5ff69aa7437cba4",
+          "title": "スーパーマーケット 売上ランキング30社／イオン系が9社、トライアルは増収率トップ",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5lVnl0djZvUXRxZENZWEI3dkl0ZG1TdUlxaUllODh3R2pkOXo4bDNOd1VZNnVTYk1SaVZUTnVNeDRPWEpIUkZjYnhzMDlsRDNoOTFFUHVUb0g?oc=5",
+          "source": "流通ニュース",
+          "published_at": "2026-12-11T01:34:00Z",
+          "language": "ja",
+          "category": "retail",
+          "link_provider": "google_news_rss"
+        },
+        {
           "id": "c77817858ac2f780",
           "title": "松源／大阪府寝屋川市に「寝屋川店（店舗面積2044m2）」27年6月17日新設",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1laWZEZldMWVRabGNCNXJVbm9kcHlIS1RmeU5URHMyTlU0d0t6dkdNSXZpdjk5blFZcF8yZGtCcEtfUG9ZUWYzUVJwbkN3YXVQcGxjc2pn?oc=5",
@@ -302,16 +312,6 @@
           "language": "ja",
           "category": "retail",
           "link_provider": "google_news_rss"
-        },
-        {
-          "id": "73dacda224b4d4fd",
-          "title": "マミーマート／29年9月期120店舗体制へ、神奈川を重点出店エリアに",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE00MU0wV01fZVpjYW4zUFQtNmkwdXhWemd5UmRiX3NyaVhGSlB6MnQ0RkE1VXNkOVl6T3VWTGtWNUdDdjUzd2NwWmZkY1loOGI1WjJmdw?oc=5",
-          "source": "流通ニュース",
-          "published_at": "2026-11-20T08:00:00Z",
-          "language": "ja",
-          "category": "retail",
-          "link_provider": "google_news_rss"
         }
       ]
     },
@@ -334,6 +334,16 @@
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB5aE16a29heHMySUZyU3N5MTZsVU1ILTY4Z1B0WEg5cGI1LUlmbGVrd1AzY251QUF4VlhfR2U4NVcyeHRFYkUzbTVuM0daVHZpaHRyWERR?oc=5",
           "source": "The Macau Shimbun",
           "published_at": "2026-12-08T23:50:00Z",
+          "language": "ja",
+          "category": "regulations",
+          "link_provider": "google_news_rss"
+        },
+        {
+          "id": "00bc212ffb5ce9a9",
+          "title": "【消費者庁】令和8年度第3回食品衛生基準審議会 ～サプリメント食品の規格基準案と乳等命令等の試験法改正報告、ほか～",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9KaUtHb2l2ODQ3ZkdlZFJJMEdyaWl3cmYxa0tDLWJjcW5CaEk4NEZ4amZhMmVldmxsWm5KRGNwRmF1bnU4di1KRnFVNnk2T2xVandlMHJrOUVJZw?oc=5",
+          "source": "note",
+          "published_at": "2026-12-03T08:00:00Z",
           "language": "ja",
           "category": "regulations",
           "link_provider": "google_news_rss"
@@ -377,21 +387,11 @@
           "language": "ja",
           "category": "regulations",
           "link_provider": "google_news_rss"
-        },
-        {
-          "id": "113b147b8c4c6a67",
-          "title": "マカオ市政署が「食品中の重金属汚染物質最大許容濃度」新基準周知へ説明会開催…指標は165項目へ拡大（マカオ新聞）",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBvNHZtOGF4SUJCXzhiWGxXdmRMOEQ2M1hzT1BzLXdiNnB1WGIyalJaYlJ4STFieHdBSjlHaDg3RXF3bWpwSWVhRDRjcFBtUGhseUxKVnJGNUEtSkhfcnc5S1U0MnFfLU5EUTNqRWlGMF84LUt2ME8wYW5jdnBhRmc?oc=5",
-          "source": "Yahoo!ニュース",
-          "published_at": "2026-12-09T00:50:00Z",
-          "language": "ja",
-          "category": "regulations",
-          "link_provider": "google_news_rss"
         }
       ]
     }
   },
-  "last_attempt_at": "2026-12-19T05:28:01Z",
-  "last_success_at": "2026-12-19T05:28:01Z",
+  "last_attempt_at": "2026-12-19T12:31:50Z",
+  "last_success_at": "2026-12-19T12:31:50Z",
   "consecutive_failure_count": 0
 }
