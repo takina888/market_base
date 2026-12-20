@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "status": "live",
+  "status": "partial",
   "language": "ja",
-  "generated_at": "2026-12-19T21:29:36Z",
+  "generated_at": "2026-12-20T05:18:47Z",
   "successful_categories": [
     "regulations",
     "food_machinery",
@@ -10,7 +10,9 @@
     "retail",
     "overseas"
   ],
-  "retained_categories": [],
+  "retained_categories": [
+    "regulations"
+  ],
   "failed_categories": {},
   "categories": {
     "overseas": {
@@ -47,6 +49,16 @@
           "link_provider": "google_news_rss"
         },
         {
+          "id": "2eec56b8f757aca4",
+          "title": "ロサンゼルスでモビリティー・都市イノベーション国際会議開催、都市交通の最新動向を議論、日本企業も技術紹介",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1aOVVSTGFsd2steUR3dng0WlY0UWZqMFJHdC12UFQ4cG1qYmlTR0pqUGZlY0JIQ25TWEZ3NjNKRjBEb2Nhdzg4eUZCeDNHNjBRczlvOS1oNGFuaktaUk5HWTB3bnUzMVR4dTFhUEtR?oc=5",
+          "source": "ジェトロ（日本貿易振興機構）",
+          "published_at": "2026-12-18T01:35:35Z",
+          "language": "ja",
+          "category": "overseas",
+          "link_provider": "google_news_rss"
+        },
+        {
           "id": "294ed128359ec7e9",
           "title": "髙木経済産業副大臣がG7貿易大臣会合（オンライン）に出席しました",
           "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ZQnNXbG1nVGkwTWIyWjR5MVhLMGdRZ29aS0Z2RmVXRmo0UmRHMFFHa3VRTHZXY0IyWmFqRHR0ZUFJLWtMM2kzbmNCc0RiNWdZRlpHRmZ1MEFMUHN5TEpTR0F6dw?oc=5",
@@ -57,31 +69,21 @@
           "link_provider": "google_news_rss"
         },
         {
-          "id": "d1fcf7a2721681e2",
-          "title": "ティナがムーンウォーク世界一に！",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE55cFJEUXJaMXRPdE9HTlV3WFMyenA4VFBxZWV6RHZMU2cwTnpNUkhVVG0xNnpydUh3MXJFaUlvR1FBS3BsODF4M0xNdWU0ZFVGTTlj?oc=5",
-          "source": "仙台89ERS",
-          "published_at": "2026-12-19T13:47:54Z",
+          "id": "8659b9442d32170b",
+          "title": "中国主導の「世界AI協力機構」が正式運用開始 王毅外相、AIの安全確保へルール作りを呼びかけ",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1odnAwWURHWGkyY2t5WU1UcXBqWTFUa2FWRlBzYW43M3lwOGJINHZOVWtrRUpDYWE1YmhUUEVwUUZScHVHNDU0NVZ0UXFkczJNeTRzSkRpYjV1Q3FLaUluUmdyNTBBSDZERWs5SVhTZmltWXI0c0hBdjdPcDJsWGM?oc=5",
+          "source": "Yahoo!ニュース",
+          "published_at": "2026-12-20T01:36:25Z",
           "language": "ja",
           "category": "overseas",
           "link_provider": "google_news_rss"
         },
         {
-          "id": "c239f901472f67f4",
-          "title": "パンチ悼む声、海外からも続々 やまぬ電話、飼育員への気遣いも 千葉県市川市（時事通信）",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1yal9MMmJENmZLZzBlcjdFRnVrRnh6YmFDeFl3NWMtU1lmcnBtRWcxZmdMNi1KRTNRdGhRU0NJZzlPNmpGZ1RaaWFSc1lDbHhxcVM1cGIzME5OdjEydkl4eGVNVDlMSGpkREh4VHBrc1Q2bzE0SUY4M0F6dF9pdjQ?oc=5",
+          "id": "79d2485005543d2a",
+          "title": "世界遺産・二条城近くにマクドナルド 京都らしい和の趣（テレビ朝日系（ANN））",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1sLUlFdXhOeTl4N2huaFRSUEV0SjVSYWl3cEdEYUVIa2FNbVVOSm1uOGtYOE1SenFMOERrYXVkZTFwLVcwTWE4QnphUGtQSjBVd09kNUc2eE5YcGVBX215VlAwRC1EMmNpTWQ4bnlvMU9iSkFzdEg4YnBWZEZqaG8?oc=5",
           "source": "Yahoo!ニュース",
-          "published_at": "2026-12-19T05:34:56Z",
-          "language": "ja",
-          "category": "overseas",
-          "link_provider": "google_news_rss"
-        },
-        {
-          "id": "9a51082b157b653d",
-          "title": "「県議会のドン」らの絶大な影響力、海外視察での「ゴルフ」「不正支出」の背景に…元事務局長ら証人尋問 （読売新聞オンライン）",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1TaDZKWDhaYTQ3VVlrcHItQWJyOWZPaXQwMUZ4ZnFHM3g3bmNLVHZseUJyOS0zZVNPbU82SnBXcHhhZUl1b042eFdkUFdybVUwUl9Yc05LSWg3NU1Zak5YeHM5RzNSTmhySDFSU3J5Q1A1aTREY0ZBLXdza2lZaXM?oc=5",
-          "source": "Yahoo!ニュース",
-          "published_at": "2026-12-18T21:47:19Z",
+          "published_at": "2026-12-20T00:36:32Z",
           "language": "ja",
           "category": "overseas",
           "link_provider": "google_news_rss"
@@ -227,11 +229,11 @@
           "link_provider": "google_news_rss"
         },
         {
-          "id": "e69871f61d40deca",
-          "title": "ハンバーグディッシュを自動調理・提供 「びっくりドンキー」のアレフが「食品工場Week2026」で実演販売",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9fRnBoUERHOFY5NnNvaGtJNFFTSEtQaS00T1ltamVCeVFSbXcwS1dUMTl0NmgzWkFTNVBkNHpROW9iYmhEdVp2b29ibHdrZ0dxM2oxcQ?oc=5",
-          "source": "note",
-          "published_at": "2026-11-28T08:00:00Z",
+          "id": "cfa47b2e7ccc5b85",
+          "title": "【矢野経済研究所プレスリリース】食品工場AI・スマートファクトリー市場に関する調査を実施（2026年） 食品製造業におけるAI導入市場規模は2030年度に142億円超を予測",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5xLXdtWnhuYlViMHVZcmZRS1lYWlJlTFNEZXJaWjNFdGJkalpIWDZsakR0SDVCTlhIdXcxa1dKejNBQXpKd1B4b3hHUDV0dXlueFpF?oc=5",
+          "source": "ZDNET Japan",
+          "published_at": "2026-12-17T02:00:00Z",
           "language": "ja",
           "category": "food_factory",
           "link_provider": "google_news_rss"
@@ -252,9 +254,9 @@
           "link_provider": "google_news_rss"
         },
         {
-          "id": "c77817858ac2f780",
-          "title": "松源／大阪府寝屋川市に「寝屋川店（店舗面積2044m2）」27年6月17日新設",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1laWZEZldMWVRabGNCNXJVbm9kcHlIS1RmeU5URHMyTlU0d0t6dkdNSXZpdjk5blFZcF8yZGtCcEtfUG9ZUWYzUVJwbkN3YXVQcGxjc2pn?oc=5",
+          "id": "f5ff69aa7437cba4",
+          "title": "スーパーマーケット 売上ランキング30社／イオン系が9社、トライアルは増収率トップ",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5lVnl0djZvUXRxZENZWEI3dkl0ZG1TdUlxaUllODh3R2pkOXo4bDNOd1VZNnVTYk1SaVZUTnVNeDRPWEpIUkZjYnhzMDlsRDNoOTFFUHVUb0g?oc=5",
           "source": "流通ニュース",
           "published_at": "2026-12-11T08:00:00Z",
           "language": "ja",
@@ -262,9 +264,9 @@
           "link_provider": "google_news_rss"
         },
         {
-          "id": "f5ff69aa7437cba4",
-          "title": "スーパーマーケット 売上ランキング30社／イオン系が9社、トライアルは増収率トップ",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5lVnl0djZvUXRxZENZWEI3dkl0ZG1TdUlxaUllODh3R2pkOXo4bDNOd1VZNnVTYk1SaVZUTnVNeDRPWEpIUkZjYnhzMDlsRDNoOTFFUHVUb0g?oc=5",
+          "id": "c77817858ac2f780",
+          "title": "松源／大阪府寝屋川市に「寝屋川店（店舗面積2044m2）」27年6月17日新設",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1laWZEZldMWVRabGNCNXJVbm9kcHlIS1RmeU5URHMyTlU0d0t6dkdNSXZpdjk5blFZcF8yZGtCcEtfUG9ZUWYzUVJwbkN3YXVQcGxjc2pn?oc=5",
           "source": "流通ニュース",
           "published_at": "2026-12-11T08:00:00Z",
           "language": "ja",
@@ -357,16 +359,6 @@
           "link_provider": "google_news_rss"
         },
         {
-          "id": "0582cf244a941c8e",
-          "title": "商工省は、生米麺とフォー麺に関する規制を発布した。",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYmI0ekpQYXhGaUtVNGFGQ2VXLTN6Tlh0YTlqX1RMNm5raHNpcGgtTmN0Q2ZzN3N4eEhYaVRiNndaMkdwaHVRdmZfQjdXdzFjRzdiT1dLMkZTV1lZVW4yUlNrTlZPaHhyWThNN3NpT3RNd01ENVhHUDlhTnBzWmhYd1FsTE9hdXM?oc=5",
-          "source": "Vietnam.vn",
-          "published_at": "2026-11-19T08:00:00Z",
-          "language": "ja",
-          "category": "regulations",
-          "link_provider": "google_news_rss"
-        },
-        {
           "id": "ef503c10ab6704c7",
           "title": "ヘルシーDo(北海道食品機能性表示制度) - 経済部食関連産業局食産業振興課",
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1veTRGMGlHNnUzZDJBaDdkX29PR1IwM3pITkMyT2JYVGN2RWMyTXdyeXNFWElEcGQyaVBHRGZ5VV94V3FoZXVEOEZ3dmJzeWM5NnBsNG5rdUFNTndNNm9JMW1DNmlQT1N6MWc?oc=5",
@@ -385,11 +377,21 @@
           "language": "ja",
           "category": "regulations",
           "link_provider": "google_news_rss"
+        },
+        {
+          "id": "0582cf244a941c8e",
+          "title": "商工省は、生米麺とフォー麺に関する規制を発布した。",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYmI0ekpQYXhGaUtVNGFGQ2VXLTN6Tlh0YTlqX1RMNm5raHNpcGgtTmN0Q2ZzN3N4eEhYaVRiNndaMkdwaHVRdmZfQjdXdzFjRzdiT1dLMkZTV1lZVW4yUlNrTlZPaHhyWThNN3NpT3RNd01ENVhHUDlhTnBzWmhYd1FsTE9hdXM?oc=5",
+          "source": "Vietnam.vn",
+          "published_at": "2026-11-19T08:00:00Z",
+          "language": "ja",
+          "category": "regulations",
+          "link_provider": "google_news_rss"
         }
       ]
     }
   },
-  "last_attempt_at": "2026-12-19T21:29:36Z",
-  "last_success_at": "2026-12-19T21:29:36Z",
+  "last_attempt_at": "2026-12-20T05:18:47Z",
+  "last_success_at": "2026-12-20T05:18:47Z",
   "consecutive_failure_count": 0
 }
