@@ -2,10 +2,9 @@
   "schema_version": 2,
   "status": "partial",
   "language": "ja",
-  "generated_at": "2026-12-20T12:37:50Z",
+  "generated_at": "2026-12-20T21:45:51Z",
   "successful_categories": [
     "regulations",
-    "food_machinery",
     "food_factory",
     "retail",
     "overseas"
@@ -13,7 +12,9 @@
   "retained_categories": [
     "regulations"
   ],
-  "failed_categories": {},
+  "failed_categories": {
+    "food_machinery": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
   "categories": {
     "overseas": {
       "label": "海外ニュース",
@@ -39,11 +40,11 @@
           "link_provider": "google_news_rss"
         },
         {
-          "id": "294ed128359ec7e9",
-          "title": "髙木経済産業副大臣がG7貿易大臣会合（オンライン）に出席しました",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ZQnNXbG1nVGkwTWIyWjR5MVhLMGdRZ29aS0Z2RmVXRmo0UmRHMFFHa3VRTHZXY0IyWmFqRHR0ZUFJLWtMM2kzbmNCc0RiNWdZRlpHRmZ1MEFMUHN5TEpTR0F6dw?oc=5",
-          "source": "経済産業省",
-          "published_at": "2026-12-16T15:56:56Z",
+          "id": "0e3abe33082bbb54",
+          "title": "eMAXIS Slim全世界株式(オール･カントリー)【0331418A】：基準価格・投資信託情報",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1BN1c3YjE1dGRjUzFOcHZ5cHM3U2Q2dkE2Mm1kZ3lVdUJCNi16ZDZ5LUlaaHB3V2NyVlpCTVdaRzBPVnBkT1ZxNDRhdWZrcnhvak9nQw?oc=5",
+          "source": "Yahoo!ファイナンス",
+          "published_at": "2026-12-20T19:57:07Z",
           "language": "ja",
           "category": "overseas",
           "link_provider": "google_news_rss"
@@ -53,7 +54,7 @@
           "title": "野村 世界業種別投資シリーズ(世界半導体株投資)【01313098】：基準価格・投資信託情報",
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE13U2tSeDgwM2x6NWhvM3FQd3VfcU94dTd0MFRoUFVUZVZGOGNpWDdXQ1FoQk5kSmkxWHpxNkZyWDJoWjVrcVNZNWh4WWlVMUkxMDZHRA?oc=5",
           "source": "Yahoo!ファイナンス",
-          "published_at": "2026-12-20T10:12:18Z",
+          "published_at": "2026-12-20T16:12:13Z",
           "language": "ja",
           "category": "overseas",
           "link_provider": "google_news_rss"
@@ -69,8 +70,8 @@
           "link_provider": "google_news_rss"
         },
         {
-          "id": "314b17b950ed668e",
-          "title": "公費で海外 ５６議会/「視察ありき」のケースも/本紙と地方議員団 全国９８議会を調査 | しんぶん赤旗",
+          "id": "9d024f802edf9dd4",
+          "title": "「視察ありき」のケースも本紙と地方議員団 全国９８議会を調査",
           "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB6TVJGSXVMaXAyczJuZldIOWVJNFFzS2dLaHl4YjBfaU8wM05PSVpDUG52Q2pQcExCbHFVcGZ4UWRjWDRYdTlMOXltNFdQSWlWQzN6WkRjdGZyQVRaYlpDZTNDdkYyOXhmSngyOVdyUjF1bk1N?oc=5",
           "source": "日本共産党",
           "published_at": "2026-12-20T00:03:20Z",
@@ -219,20 +220,20 @@
           "link_provider": "google_news_rss"
         },
         {
-          "id": "41f2711e4c2e470f",
-          "title": "【独自】食品スーパーの首都圏攻略に“新潮流”、熱視線は周辺業種へも？神奈川県の食品メーカー製造拠点を買収したスーパーの「実名」と狙い",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE91dkxxUm5MV056NXg2alZVUHRWUXI2NldmSEh3Z215enhZOVBXVF8tY2k1YTJ0MmF4Zy10SXNZVlRUU1RQbFYyZjFiYVg?oc=5",
-          "source": "ダイヤモンド・オンライン",
-          "published_at": "2026-12-17T19:30:00Z",
+          "id": "cfa47b2e7ccc5b85",
+          "title": "【矢野経済研究所プレスリリース】食品工場AI・スマートファクトリー市場に関する調査を実施（2026年） 食品製造業におけるAI導入市場規模は2030年度に142億円超を予測",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5xLXdtWnhuYlViMHVZcmZRS1lYWlJlTFNEZXJaWjNFdGJkalpIWDZsakR0SDVCTlhIdXcxa1dKejNBQXpKd1B4b3hHUDV0dXlueFpF?oc=5",
+          "source": "ZDNET Japan",
+          "published_at": "2026-12-17T02:00:00Z",
           "language": "ja",
           "category": "food_factory",
           "link_provider": "google_news_rss"
         },
         {
-          "id": "cfa47b2e7ccc5b85",
-          "title": "【矢野経済研究所プレスリリース】食品工場AI・スマートファクトリー市場に関する調査を実施（2026年） 食品製造業におけるAI導入市場規模は2030年度に142億円超を予測",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5xLXdtWnhuYlViMHVZcmZRS1lYWlJlTFNEZXJaWjNFdGJkalpIWDZsakR0SDVCTlhIdXcxa1dKejNBQXpKd1B4b3hHUDV0dXlueFpF?oc=5",
-          "source": "ZDNET Japan",
+          "id": "aa8b3aafd09fd9d6",
+          "title": "【矢野経済研究所プレスリリース】食品工場AI・スマートファクトリー市場に関する調査を実施（2026年） 食品製造業におけるAI導入市場規模は2030年度に142億円超を予測 (2026年12月17日掲載)",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE94Z1l1MUpRUzFaVFVUaHZ6ZFhScDZ4b3h2R1E0QVUtdkpMU0N6b2p4S0xaUDB1dzhTUUhHNGg5YWpVMGE0ZXVWTW14elNnbXhyNjJzV0d6VDlNdjJfUkJTbVlB?oc=5",
+          "source": "ライブドアニュース",
           "published_at": "2026-12-17T02:00:00Z",
           "language": "ja",
           "category": "food_factory",
@@ -391,7 +392,7 @@
       ]
     }
   },
-  "last_attempt_at": "2026-12-20T12:37:50Z",
-  "last_success_at": "2026-12-20T12:37:50Z",
+  "last_attempt_at": "2026-12-20T21:45:51Z",
+  "last_success_at": "2026-12-20T21:45:51Z",
   "consecutive_failure_count": 0
 }
