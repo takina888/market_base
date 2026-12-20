@@ -2,7 +2,7 @@
   "schema_version": 2,
   "status": "partial",
   "language": "ja",
-  "generated_at": "2026-12-20T05:18:47Z",
+  "generated_at": "2026-12-20T12:37:50Z",
   "successful_categories": [
     "regulations",
     "food_machinery",
@@ -19,31 +19,11 @@
       "label": "海外ニュース",
       "articles": [
         {
-          "id": "f55bcb80ffb2b6e8",
-          "title": "ベトナムの貿易構造と中国企業の対越投資 中国の対越投資拡大（前編）",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQ00ydGR3TDIxbU5zbXN5cFBObTZmSnROWm1pV1Q5N1RzTmprbE9jZXUxdU42ejdndVo2cGlhaDFJXzhXZ2dmNkpzMTB2NHp3Y1VjMnRWT3pqLXRiLUdSMzE0VEthVzlDczVfdTR2cW5peURBdl9DekhDLXNpOWM1NnhNbzZvdw?oc=5",
+          "id": "f963830a931aef9d",
+          "title": "JAPAN ONE_ダイスリンク株式会社 | JS-Links 海外ビジネスに係るサービスプロバイダーリスト - 輸出 - 目的別に見る",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1oc29xSWRLa2lpQ2NsT0VPRTZIaEJyMk9abUdvMTNtLU5oRVZ6MVJ5TUFVZ1BEbFpwSGVhSHNEckJsRVZoOVBuMGx0RVg2SDlvVl9HaDVEWGFTd2x0UEFrS0ZQejhOaklYSUl3?oc=5",
           "source": "ジェトロ（日本貿易振興機構）",
-          "published_at": "2026-12-18T09:40:09Z",
-          "language": "ja",
-          "category": "overseas",
-          "link_provider": "google_news_rss"
-        },
-        {
-          "id": "80a8922b45eaed4e",
-          "title": "多角化・戦略化が進むマレーシア企業の海外展開 | 地域・分析レポート - 海外ビジネス情報",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBYNTVBYlpmOEZodlhwcUkwT0d2dVJ4bFBMYldrNGh2bUdPWkUzZzdoOWJQUmtVRVk3SndiTU93QWpCdnJRekVodHFvbDg4clduSU0teFhJazBzVjk0NHBtSEZjTUgtWXRMZGhSTmpULWV2N1Mt?oc=5",
-          "source": "ジェトロ（日本貿易振興機構）",
-          "published_at": "2026-12-18T06:40:08Z",
-          "language": "ja",
-          "category": "overseas",
-          "link_provider": "google_news_rss"
-        },
-        {
-          "id": "1fe37b28284bbc7b",
-          "title": "中国投資、先端技術にも広がる（タイ） 中資系の海外展開（2）",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQb3JQWGVacFhZZGFkV3dQZFFRcGhsbDQxSmtubTlScFQyb1JnakZQNks5SlllNHN4Z0VMeHl5VzBsdVRVNkhudEg5dXNLS0U1UFRvTDdTaDhnX3czTTYyNHNwWVhqTElhZXJFV2RKa3k4azhaTnVjZ2Z3Sm1YblZ5SHh3MHNodw?oc=5",
-          "source": "ジェトロ（日本貿易振興機構）",
-          "published_at": "2026-12-18T06:40:08Z",
+          "published_at": "2026-12-20T08:49:22Z",
           "language": "ja",
           "category": "overseas",
           "link_provider": "google_news_rss"
@@ -69,6 +49,16 @@
           "link_provider": "google_news_rss"
         },
         {
+          "id": "37aa9ce55d1b3417",
+          "title": "野村 世界業種別投資シリーズ(世界半導体株投資)【01313098】：基準価格・投資信託情報",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE13U2tSeDgwM2x6NWhvM3FQd3VfcU94dTd0MFRoUFVUZVZGOGNpWDdXQ1FoQk5kSmkxWHpxNkZyWDJoWjVrcVNZNWh4WWlVMUkxMDZHRA?oc=5",
+          "source": "Yahoo!ファイナンス",
+          "published_at": "2026-12-20T10:12:18Z",
+          "language": "ja",
+          "category": "overseas",
+          "link_provider": "google_news_rss"
+        },
+        {
           "id": "8659b9442d32170b",
           "title": "中国主導の「世界AI協力機構」が正式運用開始 王毅外相、AIの安全確保へルール作りを呼びかけ",
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1odnAwWURHWGkyY2t5WU1UcXBqWTFUa2FWRlBzYW43M3lwOGJINHZOVWtrRUpDYWE1YmhUUEVwUUZScHVHNDU0NVZ0UXFkczJNeTRzSkRpYjV1Q3FLaUluUmdyNTBBSDZERWs5SVhTZmltWXI0c0hBdjdPcDJsWGM?oc=5",
@@ -79,11 +69,21 @@
           "link_provider": "google_news_rss"
         },
         {
-          "id": "79d2485005543d2a",
-          "title": "世界遺産・二条城近くにマクドナルド 京都らしい和の趣（テレビ朝日系（ANN））",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1sLUlFdXhOeTl4N2huaFRSUEV0SjVSYWl3cEdEYUVIa2FNbVVOSm1uOGtYOE1SenFMOERrYXVkZTFwLVcwTWE4QnphUGtQSjBVd09kNUc2eE5YcGVBX215VlAwRC1EMmNpTWQ4bnlvMU9iSkFzdEg4YnBWZEZqaG8?oc=5",
-          "source": "Yahoo!ニュース",
-          "published_at": "2026-12-20T00:36:32Z",
+          "id": "314b17b950ed668e",
+          "title": "公費で海外 ５６議会/「視察ありき」のケースも/本紙と地方議員団 全国９８議会を調査 | しんぶん赤旗",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB6TVJGSXVMaXAyczJuZldIOWVJNFFzS2dLaHl4YjBfaU8wM05PSVpDUG52Q2pQcExCbHFVcGZ4UWRjWDRYdTlMOXltNFdQSWlWQzN6WkRjdGZyQVRaYlpDZTNDdkYyOXhmSngyOVdyUjF1bk1N?oc=5",
+          "source": "日本共産党",
+          "published_at": "2026-12-20T00:03:20Z",
+          "language": "ja",
+          "category": "overseas",
+          "link_provider": "google_news_rss"
+        },
+        {
+          "id": "d1fcf7a2721681e2",
+          "title": "ティナがムーンウォーク世界一に！",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE55cFJEUXJaMXRPdE9HTlV3WFMyenA4VFBxZWV6RHZMU2cwTnpNUkhVVG0xNnpydUh3MXJFaUlvR1FBS3BsODF4M0xNdWU0ZFVGTTlj?oc=5",
+          "source": "仙台89ERS",
+          "published_at": "2026-12-19T13:47:54Z",
           "language": "ja",
           "category": "overseas",
           "link_provider": "google_news_rss"
@@ -154,11 +154,11 @@
           "link_provider": "google_news_rss"
         },
         {
-          "id": "2f2cb7845382b2c3",
+          "id": "c26e93d6c7b10043",
           "title": "革新的なトップローディング・ロボット技術が包装機械市場を再構築 ― 2030年までに641.8億ドルへ",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9jWjJPVTM5OWVnOUJkcXZQMGVwYmhaSHh5aDZaLXFoWTBZVEQ2dkgxeDNQcWpDajZncFBTU2FVUHRzc1NjSTM5VTFEVllhYk1aX21uYlduNmRONW9yUDlzUGVHaHoxQzlIVlN1T1pqV19ORTA?oc=5",
-          "source": "ニコニコニュース",
-          "published_at": "2026-12-16T01:36:14Z",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1iT1lRR0NtZW5aSG5GXzNQT0FxZVVPSV9IOUh2ak1xZVJQWVRWRzdxVmJha1ZydW1CN0l5VjY1NHNZRW56QzZXcXNiTUlMN3NUUGtOTFB6NHhoaFkwc0lOMXZfVmZ4LVZxM3c?oc=5",
+          "source": "Excite エキサイト",
+          "published_at": "2026-12-16T01:30:00Z",
           "language": "ja",
           "category": "food_machinery",
           "link_provider": "google_news_rss"
@@ -254,6 +254,16 @@
           "link_provider": "google_news_rss"
         },
         {
+          "id": "631945fdf0c289eb",
+          "title": "カネスエ商事／愛知県名古屋市に「（仮称）カネスエ滝子店（店舗面積2510m2）」27年6月30日新設",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4ySTQ5dG55TXFUeC04SGlzWWZNalFlLXd2aVhRLWl3cXhZRkpqd0U3VVpfMDloNkpvLXhEWE0tSm9kYXpYcXRkcG5ONEdCczdPUEJoaGZn?oc=5",
+          "source": "流通ニュース",
+          "published_at": "2026-12-14T01:30:00Z",
+          "language": "ja",
+          "category": "retail",
+          "link_provider": "google_news_rss"
+        },
+        {
           "id": "f5ff69aa7437cba4",
           "title": "スーパーマーケット 売上ランキング30社／イオン系が9社、トライアルは増収率トップ",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5lVnl0djZvUXRxZENZWEI3dkl0ZG1TdUlxaUllODh3R2pkOXo4bDNOd1VZNnVTYk1SaVZUTnVNeDRPWEpIUkZjYnhzMDlsRDNoOTFFUHVUb0g?oc=5",
@@ -302,16 +312,6 @@
           "language": "ja",
           "category": "retail",
           "link_provider": "google_news_rss"
-        },
-        {
-          "id": "75f47ed2a7abfd6d",
-          "title": "トライアル／茨城県常陸太田市に「スーパーセンタートライアル常陸太田店（店舗面積3844m2）」27年6月8日新設",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5iRXgyZ3VXYmkyTGg4bDU0SG5Yem5QZUdFLUY1Ukowa00zVkQzakpJLTZUU3poX3c5R05XaVM0NlYxZ29FcXFSM2wwemNzYzB5SjhNYkxB?oc=5",
-          "source": "流通ニュース",
-          "published_at": "2026-11-24T08:00:00Z",
-          "language": "ja",
-          "category": "retail",
-          "link_provider": "google_news_rss"
         }
       ]
     },
@@ -324,6 +324,16 @@
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5PNFJrcy1leEJnNlYySU5LUXloQVM2b1liMDJkZzRCSUtuRHNJcUl6QXdUOEY1Q3BFYlBiYVU4LXRob3NjbFJzM3NqWTc4YmNjQ0hjaVdKdlN4N1NBSjF1a2FWXzFtVnNDZ2c?oc=5",
           "source": "PR TIMES",
           "published_at": "2026-11-25T08:00:00Z",
+          "language": "ja",
+          "category": "regulations",
+          "link_provider": "google_news_rss"
+        },
+        {
+          "id": "461f2ef57bacd84e",
+          "title": "輸出における飛躍的な成長を達成するため、市場の変化に積極的に適応する。",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPREUtR2EzQjhXS2haZVpUMnhLSGtMVmlGVG53Q3dieXh3WmhJbHFVMGljMFlodERBaVhUNW94OUlEdExHTnB1elRGWlZaSUJfOUZucE52VktRVFVlVHR5dW1lV2J1eGpZNFNvdnM5LVF2bFpuZkJHcU1YSTJ4Z0JNbmh3?oc=5",
+          "source": "Vietnam.vn",
+          "published_at": "2026-12-15T00:16:36Z",
           "language": "ja",
           "category": "regulations",
           "link_provider": "google_news_rss"
@@ -349,16 +359,6 @@
           "link_provider": "google_news_rss"
         },
         {
-          "id": "00bc212ffb5ce9a9",
-          "title": "【消費者庁】令和8年度第3回食品衛生基準審議会 ～サプリメント食品の規格基準案と乳等命令等の試験法改正報告、ほか～",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9KaUtHb2l2ODQ3ZkdlZFJJMEdyaWl3cmYxa0tDLWJjcW5CaEk4NEZ4amZhMmVldmxsWm5KRGNwRmF1bnU4di1KRnFVNnk2T2xVandlMHJrOUVJZw?oc=5",
-          "source": "note",
-          "published_at": "2026-12-03T08:00:00Z",
-          "language": "ja",
-          "category": "regulations",
-          "link_provider": "google_news_rss"
-        },
-        {
           "id": "ef503c10ab6704c7",
           "title": "ヘルシーDo(北海道食品機能性表示制度) - 経済部食関連産業局食産業振興課",
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1veTRGMGlHNnUzZDJBaDdkX29PR1IwM3pITkMyT2JYVGN2RWMyTXdyeXNFWElEcGQyaVBHRGZ5VV94V3FoZXVEOEZ3dmJzeWM5NnBsNG5rdUFNTndNNm9JMW1DNmlQT1N6MWc?oc=5",
@@ -379,11 +379,11 @@
           "link_provider": "google_news_rss"
         },
         {
-          "id": "0582cf244a941c8e",
-          "title": "商工省は、生米麺とフォー麺に関する規制を発布した。",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYmI0ekpQYXhGaUtVNGFGQ2VXLTN6Tlh0YTlqX1RMNm5raHNpcGgtTmN0Q2ZzN3N4eEhYaVRiNndaMkdwaHVRdmZfQjdXdzFjRzdiT1dLMkZTV1lZVW4yUlNrTlZPaHhyWThNN3NpT3RNd01ENVhHUDlhTnBzWmhYd1FsTE9hdXM?oc=5",
-          "source": "Vietnam.vn",
-          "published_at": "2026-11-19T08:00:00Z",
+          "id": "00bc212ffb5ce9a9",
+          "title": "【消費者庁】令和8年度第3回食品衛生基準審議会 ～サプリメント食品の規格基準案と乳等命令等の試験法改正報告、ほか～",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9KaUtHb2l2ODQ3ZkdlZFJJMEdyaWl3cmYxa0tDLWJjcW5CaEk4NEZ4amZhMmVldmxsWm5KRGNwRmF1bnU4di1KRnFVNnk2T2xVandlMHJrOUVJZw?oc=5",
+          "source": "note",
+          "published_at": "2026-12-03T08:00:00Z",
           "language": "ja",
           "category": "regulations",
           "link_provider": "google_news_rss"
@@ -391,7 +391,7 @@
       ]
     }
   },
-  "last_attempt_at": "2026-12-20T05:18:47Z",
-  "last_success_at": "2026-12-20T05:18:47Z",
+  "last_attempt_at": "2026-12-20T12:37:50Z",
+  "last_success_at": "2026-12-20T12:37:50Z",
   "consecutive_failure_count": 0
 }
