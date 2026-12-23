@@ -2,7 +2,7 @@
   "schema_version": 2,
   "status": "partial",
   "language": "ja",
-  "generated_at": "2026-12-23T06:15:49Z",
+  "generated_at": "2026-12-23T14:02:33Z",
   "successful_categories": [
     "regulations",
     "food_machinery",
@@ -18,6 +18,16 @@
     "overseas": {
       "label": "海外ニュース",
       "articles": [
+        {
+          "id": "5c9e6a7dfe312c93",
+          "title": "赤穂あらなみ塩を世界へ、海外市場への挑戦が生み出す新たな成長 | 地域・分析レポート - 海外ビジネス情報",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1QMnNGVWtSX1Vqbnc0azB4VFdURFVuelEwZlE1Z2xfYVBTaDd6MlZ5VHVNcXhIdURCNFFMektFd2lnS0lIUURIOGhTWUpRQWpmaUw5c2d0NmRaLU8wQU5HU2RkZ3BBOHZvTzNaakl4d184YkVU?oc=5",
+          "source": "ジェトロ（日本貿易振興機構）",
+          "published_at": "2026-12-23T08:41:22Z",
+          "language": "ja",
+          "category": "overseas",
+          "link_provider": "google_news_rss"
+        },
         {
           "id": "7a3fc558139091ab",
           "title": "スタートアップの海外展開支援を行う米USMAC社が東京都に日本拠点を設立 | 2026年 - お知らせ - 対日投資",
@@ -49,41 +59,31 @@
           "link_provider": "google_news_rss"
         },
         {
-          "id": "78e782214c1e011d",
-          "title": "「国際理解は、日本を理解することにもつながる」高校生未来会議で深作ヘスス国際局長が演説",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBGdkhFMlN3d29Xa0lNa1Q1dHdlcUNQZUxwTmpfX1VlQVVuNTFTYXdMOENnaElJWF9NSC1NMUtWeDJSd1g2Qi1tYm9sb0tMeDRkUlNkTDV4WmpFQzA?oc=5",
-          "source": "新・国民民主党",
-          "published_at": "2026-12-23T05:39:09Z",
+          "id": "9893f90ef4406a46",
+          "title": "国際交流イベント「お正月遊び」を開催しました",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5abjhlVGZXOGlQcUJCX2RtRUZGWmhBd3k1ZFV0YXBfWm9TUDladzVuRUlmV1N0Q1RlRm55TF9OTlEtUWotbGh0XzlvYURZNTdRYXMxTjM1bVNSdw?oc=5",
+          "source": "京都大学",
+          "published_at": "2026-12-23T11:07:05Z",
           "language": "ja",
           "category": "overseas",
           "link_provider": "google_news_rss"
         },
         {
-          "id": "f9bb30548b8498af",
-          "title": "トヨタ 27年世界生産1000万台計画",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB4Ym1rVEo1U3ZyRlEydGNmNVB6TGlmNGlObDVqQWJ3Sm5sOWJ6enlLMVJ1SXJwY1dPMDdkVlEteHdLT3Y0YWlZUEMxSVF2MVRE?oc=5",
-          "source": "Yahoo!ニュース",
-          "published_at": "2026-12-23T05:05:39Z",
+          "id": "fdf1f0ab9d5692fb",
+          "title": "労働生産性の国際比較2026",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1rR1NNZjZrOGxjVGoyVGNTVV9NNHprc1VWNHF1Q2YxVzg1UjBNQV9DY1FTWldhaF9JdTNoZFZ1RlJQdjRYaWdaOWpGaHZfZU04ay1laDY0VlRyS296V3M4?oc=5",
+          "source": "公益財団法人日本生産性本部",
+          "published_at": "2026-12-23T06:46:39Z",
           "language": "ja",
           "category": "overseas",
           "link_provider": "google_news_rss"
         },
         {
-          "id": "6138a189aba614d3",
-          "title": "日本通運／海外設備の輸送から資金まで一体支援、NX・TCリース＆ファイナンスとスキーム提供",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBoOFNlRFMxbmdSd2s2MG1vS3QxLVF5S0xnR0VkeGtNUS1iX3U4VW5SRXZhOTR5djV2SWpiRTN0NS1VYm9teERlSk1lM2ZMdGtwQWRyaA?oc=5",
+          "id": "1d2813274b51d11d",
+          "title": "成田国際空港／11月の国際航空貨物量は6％増、32か月連続で前年同月比増加",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ObXZibi1mZnNnbE9DaGU5Z3lDQ0ZZcUMyXy1valhfeVFiSk9ZX0t1WlliV2xaejNzZU40TkZOaklHa0ZsTFlKdUI4RVJfTUZRZ1JEZQ?oc=5",
           "source": "物流ニュースのLNEWS",
-          "published_at": "2026-12-23T04:25:19Z",
-          "language": "ja",
-          "category": "overseas",
-          "link_provider": "google_news_rss"
-        },
-        {
-          "id": "2b16c34b3a8bdfeb",
-          "title": "[国際シンポジウム] REvision2027 未来を拓く力を選ぶ：成長、安心、脱炭素を支えるエネルギー | イベント",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5wSk8wRnNhREtXa0Frb0hPSzgwSDAzYUVKcEoxYVJ4U252ZXdPWWZDeURRVmJmUTJibFo3bWFNV0Z2b3YwNjg0TXNqbEZJakZBMFNrSUVUTkpINzh6X0xCU2NpMkY4UnAtTWxR?oc=5",
-          "source": "自然エネルギー財団",
-          "published_at": "2026-12-23T02:31:03Z",
+          "published_at": "2026-12-23T05:57:10Z",
           "language": "ja",
           "category": "overseas",
           "link_provider": "google_news_rss"
@@ -93,6 +93,16 @@
     "food_machinery": {
       "label": "食品機械",
       "articles": [
+        {
+          "id": "4de50550a9b23a23",
+          "title": "知らない仕事は、将来の選択肢にならない。包装機械メーカーのフジキカイがRobloxで小中学生向けゲームを公開",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9qZ3dKZW5BZjZfM0xYTWlnUjBiRHpYMk5sOXdpMFZIdUNUbWJBbi1iOWRpMEN1UVJueW01c3JPV2RlRXFobWZ5cXRzanQ0QlFzWDhYUDQ2dVlzajNoMkNKczZLY0s5X24ybEpJ?oc=5",
+          "source": "PR TIMES",
+          "published_at": "2026-12-23T08:00:01Z",
+          "language": "ja",
+          "category": "food_machinery",
+          "link_provider": "google_news_rss"
+        },
         {
           "id": "228e19e0b2bce834",
           "title": "ソディック、食品機械でパン・菓子向け参入目指す 展示エリア刷新",
@@ -124,6 +134,16 @@
           "link_provider": "google_news_rss"
         },
         {
+          "id": "3a14cb5340de1fd9",
+          "title": "X線透過式鉱石選別機の世界市場2026年、グローバル市場規模（定格供給粒径60ミリメートル以下、60ミリメートル～15",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE93MkpFSDRudGdIaERxSUtiSHYtS2FZMnZaQVNtZkF6aXR3anZMMGp2Z01HVmliSWIwbC1FanZKSUNNSXFWcWlkdmNLbkl3ZVUtUzQtUU5hcnpIWHIwcXB4T0x4MkRlUFVNTEFOZVRjZS1JRk5kVlE?oc=5",
+          "source": "ニコニコニュース",
+          "published_at": "2026-12-22T05:09:11Z",
+          "language": "ja",
+          "category": "food_machinery",
+          "link_provider": "google_news_rss"
+        },
+        {
           "id": "66334e807224f807",
           "title": "X線透過式鉱石選別機の世界市場2026年、グローバル市場規模（定格供給粒径60ミリメートル以下、60ミリメートル～150ミリメートル以下、150ミリメートル以上）・分析レポートを発表 (2026年12月22日掲載)",
           "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBMb0FwZHZCUDgxOHpwbmxNcGhJdXdsRzRjZXowSTVxdWdMLWZKNWVVUXRzSDJNV0hWcVBnQ1FtTzF6MVoyYlg3UnZDQmJ0UWUwSTIzY3lZNWtfUXV0eXM2eTJ3?oc=5",
@@ -139,26 +159,6 @@
           "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1acXE2aFhVN1NfLW1YOE1rMTVaM1pSamVHRlF6R29QVlRiT2t6NHdIbFpoeE1SdERSZ3hDVDZBOXQ0ZUw0ckJzZmc4bkhTcW1vTDVZYkVHZFgzcGJVVy1UcEg2Yw?oc=5",
           "source": "ライブドアニュース",
           "published_at": "2026-12-22T05:00:00Z",
-          "language": "ja",
-          "category": "food_machinery",
-          "link_provider": "google_news_rss"
-        },
-        {
-          "id": "7c1a917d320c66ab",
-          "title": "【画像】X線透過式鉱石選別機の世界市場2026年、グローバル市場規模（定格供給粒径60ミリメートル以下、60ミリメートル～150ミリメートル以下、150ミリメートル以上）・分析レポートを発表",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE96UTlHbGZSTG1mMGVfR3ExM2hTY3BmeHp6N2pOVXFsX3pNeUk5Yzl5eWhnSVhYNjk1RGoxdlJDSWc3MU1PWlJLQldKN2d6ZUd2Uy1lSjBsbnRrWW9pWFZBc0dSaTRiMjlzaWQzaXFlVGdhYWU3VE1Z?oc=5",
-          "source": "ライブドアニュース",
-          "published_at": "2026-12-22T05:00:00Z",
-          "language": "ja",
-          "category": "food_machinery",
-          "link_provider": "google_news_rss"
-        },
-        {
-          "id": "779972eb137bd516",
-          "title": "世界の連続式充填機市場、包装ラインの高速化需要を背景に2035年まで拡大へ - ニュースと統計",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPSUxrSHlrZ0hheHZfVVdaRDRISW9sSDUyaUR1ajBPOFlsNTJGYVd4WFhqUXZuUVNhbmpCdUoyd3VQeHFVcmlBdzJta19fS3g5UHJPNXRHQThOYUItSXlGbWt3S2tRMHlPUmgxX0U0TG1SZFBjWGRNRWUtRXpkWk1YazFZdS1TeFZXdHJBYnhXV0F0YWhpM2E4SXlRQlJ0RUh0QUxHTmgtVHVITWtyRkFGWVBPdlc0NEZ3VDRDRldWUzBOdWdmS0I4QWF0dlJkUlVzMWI3ZG10RnpGeVJITjc0Xw?oc=5",
-          "source": "IndexBox",
-          "published_at": "2026-12-21T20:01:16Z",
           "language": "ja",
           "category": "food_machinery",
           "link_provider": "google_news_rss"
@@ -199,6 +199,16 @@
           "link_provider": "google_news_rss"
         },
         {
+          "id": "a28dd96502b19e23",
+          "title": "みずほFG木原社長が語る「ROE15～16％」への勝算・ゼネコン「技術者数」ランキング【日建連加盟128社】・神奈川県の食品メーカー製造拠点を買収したスーパーの「実名」と狙い",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9jVE1lNzdvQmtQbW8wakRMc3RzZXVpY3FvZVo1YVlXQlJmZkxpRi1WQW1fUHFYYTBWMTdmVjRNTC1zMmJRZFZRV2lWQlE?oc=5",
+          "source": "ダイヤモンド・オンライン",
+          "published_at": "2026-12-18T08:00:00Z",
+          "language": "ja",
+          "category": "food_factory",
+          "link_provider": "google_news_rss"
+        },
+        {
           "id": "e69871f61d40deca",
           "title": "ハンバーグディッシュを自動調理・提供 「びっくりドンキー」のアレフが「食品工場Week2026」で実演販売",
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9fRnBoUERHOFY5NnNvaGtJNFFTSEtQaS00T1ltamVCeVFSbXcwS1dUMTl0NmgzWkFTNVBkNHpROW9iYmhEdVp2b29ibHdrZ0dxM2oxcQ?oc=5",
@@ -224,16 +234,6 @@
           "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE90SkhVYkdtN2JwV1BpRXpmVkx6dTRwNS1SX1VzZTJyQmwzNU9YVUh4LXFnbDFlWGtKWmpZVk94WlFMZENhWFZxRDBQbGQxbHUzLUNHeXRvSS1MNTB5TExCSFlWM3o0STVpSzFianJtbw?oc=5",
           "source": "MONOist",
           "published_at": "2026-11-16T08:00:00Z",
-          "language": "ja",
-          "category": "food_factory",
-          "link_provider": "google_news_rss"
-        },
-        {
-          "id": "3b77f26d62fddc9c",
-          "title": "食品工場Week東京、物流効率化技術も展示",
-          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5UeEpVS0otc2YxckJ1R2NyLXljQUEzWVAyUDNwc3NwX3RPLURhdW1rQ3hIY3p5WnBrZDROTEx1bWxHNmk0VkI1M2V3?oc=5",
-          "source": "LOGISTICS TODAY",
-          "published_at": "2026-10-26T07:00:00Z",
           "language": "ja",
           "category": "food_factory",
           "link_provider": "google_news_rss"
@@ -329,16 +329,6 @@
           "link_provider": "google_news_rss"
         },
         {
-          "id": "461f2ef57bacd84e",
-          "title": "輸出における飛躍的な成長を達成するため、市場の変化に積極的に適応する。",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPREUtR2EzQjhXS2haZVpUMnhLSGtMVmlGVG53Q3dieXh3WmhJbHFVMGljMFlodERBaVhUNW94OUlEdExHTnB1elRGWlZaSUJfOUZucE52VktRVFVlVHR5dW1lV2J1eGpZNFNvdnM5LVF2bFpuZkJHcU1YSTJ4Z0JNbmh3?oc=5",
-          "source": "Vietnam.vn",
-          "published_at": "2026-12-15T00:16:36Z",
-          "language": "ja",
-          "category": "regulations",
-          "link_provider": "google_news_rss"
-        },
-        {
           "id": "335dcbbf99287a67",
           "title": "ドイツの法案、民間検査機関の食品安全問題の報告義務を廃止へ",
           "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPb0RFdlZHTC1RZ2Q1eWtndHFnMTBNVW0xdWhNRGlEWXhNcnJuQ0NXMG5rNjN1NlI5dnFjN190dmJuVC1qNWRSb1ZDT3paSU9QbzZGdDFGbWNHVEFHXzJIbHR5eDJOdDRsVkxQdVFJbEpLbTBNOUN6Rzl6bVBfMXFrTlN5eFVINjRYay1JcVVUa3NFbjh4SFdOaFJuTzQyNWlxbkVlem02RzNpd2V2NG9iTE00SzJFVnRsTG5uM3hiY2Q2MHNyaUd5b2diX3VBUdIB0wFBVV95cUxNX1RwQks0V05lY08tbnJyV0NQQmhLV3lnVUFZOGFkX2pzR1pwR05kTXZTU09qWW5Ib00weVlHcmxYTWc3clVBR3FUejB2OXVDWGJCekFMMWRwam9IaDFKMnZkNk54bnZDMTNMU3huSWtKamdfLUJHVy1YSUUtNG9UTTk2UnIxcEUyQTFoRTM0dVhxRWtrRzFPMmtPZVFMR055a19SN0NEbHdTRjVMM0dLaUZGMlU3OWptZ290WUlZczctSVFvcHY4azd1ck9zYjQ3TVMw?oc=5",
@@ -369,6 +359,16 @@
           "link_provider": "google_news_rss"
         },
         {
+          "id": "461f2ef57bacd84e",
+          "title": "輸出における飛躍的な成長を達成するため、市場の変化に積極的に適応する。",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPREUtR2EzQjhXS2haZVpUMnhLSGtMVmlGVG53Q3dieXh3WmhJbHFVMGljMFlodERBaVhUNW94OUlEdExHTnB1elRGWlZaSUJfOUZucE52VktRVFVlVHR5dW1lV2J1eGpZNFNvdnM5LVF2bFpuZkJHcU1YSTJ4Z0JNbmh3?oc=5",
+          "source": "Vietnam.vn",
+          "published_at": "2026-12-15T00:16:36Z",
+          "language": "ja",
+          "category": "regulations",
+          "link_provider": "google_news_rss"
+        },
+        {
           "id": "e26f99d5fa7566eb",
           "title": "サプリメント食品の表示規制に関する意見募集を開始｜桜山 響詩朗",
           "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBqYnphay1iUk1raGNSNUZ3VVp5TUVxam9BamRTT2pfNFFFNmFHS0hnMlJvVUNNalpjM3hZMGxvMTFPU2R6dmpaY1FScEJDY0RQNDdvQWg2R1pqZw?oc=5",
@@ -391,7 +391,7 @@
       ]
     }
   },
-  "last_attempt_at": "2026-12-23T06:15:49Z",
-  "last_success_at": "2026-12-23T06:15:49Z",
+  "last_attempt_at": "2026-12-23T14:02:33Z",
+  "last_success_at": "2026-12-23T14:02:33Z",
   "consecutive_failure_count": 0
 }
