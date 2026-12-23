@@ -2,7 +2,7 @@
   "schema_version": 2,
   "status": "partial",
   "language": "ja",
-  "generated_at": "2026-12-23T14:02:33Z",
+  "generated_at": "2026-12-23T23:15:04Z",
   "successful_categories": [
     "regulations",
     "food_machinery",
@@ -18,6 +18,16 @@
     "overseas": {
       "label": "海外ニュース",
       "articles": [
+        {
+          "id": "dff12be0eadb2ce3",
+          "title": "航空宇宙産業の国際商談会「エアロマート・トゥールーズ2026」開催、次世代機開発と供給網強靱化が主要テーマに",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1zdTByRlEzeDdPMEt3czV6ZnRRV1AtcGd6MEhSTnBPTktZRko0djlTYmFyZVlsNE9CRlpncVltS2Q4VWtOem1NVXBid1dHeXQ2SlZSaHNGc3Z1ei0zU3BTbjNtR0xKcWlFM2Q0OXRB?oc=5",
+          "source": "ジェトロ（日本貿易振興機構）",
+          "published_at": "2026-12-23T15:35:42Z",
+          "language": "ja",
+          "category": "overseas",
+          "link_provider": "google_news_rss"
+        },
         {
           "id": "5c9e6a7dfe312c93",
           "title": "赤穂あらなみ塩を世界へ、海外市場への挑戦が生み出す新たな成長 | 地域・分析レポート - 海外ビジネス情報",
@@ -49,41 +59,31 @@
           "link_provider": "google_news_rss"
         },
         {
-          "id": "294ed128359ec7e9",
-          "title": "髙木経済産業副大臣がG7貿易大臣会合（オンライン）に出席しました",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ZQnNXbG1nVGkwTWIyWjR5MVhLMGdRZ29aS0Z2RmVXRmo0UmRHMFFHa3VRTHZXY0IyWmFqRHR0ZUFJLWtMM2kzbmNCc0RiNWdZRlpHRmZ1MEFMUHN5TEpTR0F6dw?oc=5",
-          "source": "経済産業省",
-          "published_at": "2026-12-16T15:56:56Z",
+          "id": "7027689f95e111e9",
+          "title": "GREEN×EXPO 2027（2027年国際園芸博覧会）に向けた対外発信",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSFFIdXY4TDBKUHBUWVozQnFYUFJaSWVaYzhFNGR5Z2YzWDBhb2NXRlRkN0NlVzh5ZGVEenIzQnNaME93bWltdEF5Y2RpU1BiRTBSdThfb1dpcEl3ek1lZ2x5M3VkeE5OdHpRM3A4bnFXcGJsR1ItUmRaanp6WEppWHE0dU40X3Zxemc?oc=5",
+          "source": "国土交通省",
+          "published_at": "2026-12-23T16:10:07Z",
           "language": "ja",
           "category": "overseas",
           "link_provider": "google_news_rss"
         },
         {
-          "id": "9893f90ef4406a46",
-          "title": "国際交流イベント「お正月遊び」を開催しました",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5abjhlVGZXOGlQcUJCX2RtRUZGWmhBd3k1ZFV0YXBfWm9TUDladzVuRUlmV1N0Q1RlRm55TF9OTlEtUWotbGh0XzlvYURZNTdRYXMxTjM1bVNSdw?oc=5",
-          "source": "京都大学",
-          "published_at": "2026-12-23T11:07:05Z",
+          "id": "e3311154d949a05e",
+          "title": "クールジャパンの海外展開",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNGkyUnZaRGt4VXl1d1NjTENkdV9qU00wX2FmUEhseUxPM01tR2d1R2FIYlJhUUVqb1AyYXBpNlM4M0xRUkdFVmpseW1LbThackhzeE5fOVgyeUQ1YmQ0dGxFZ0htNUZSRnlXSlcyNHBfZ3VQRnVXdFZBX1JWNWJSeUVoQQ?oc=5",
+          "source": "国土交通省",
+          "published_at": "2026-12-23T14:25:56Z",
           "language": "ja",
           "category": "overseas",
           "link_provider": "google_news_rss"
         },
         {
-          "id": "fdf1f0ab9d5692fb",
-          "title": "労働生産性の国際比較2026",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1rR1NNZjZrOGxjVGoyVGNTVV9NNHprc1VWNHF1Q2YxVzg1UjBNQV9DY1FTWldhaF9JdTNoZFZ1RlJQdjRYaWdaOWpGaHZfZU04ay1laDY0VlRyS296V3M4?oc=5",
-          "source": "公益財団法人日本生産性本部",
-          "published_at": "2026-12-23T06:46:39Z",
-          "language": "ja",
-          "category": "overseas",
-          "link_provider": "google_news_rss"
-        },
-        {
-          "id": "1d2813274b51d11d",
-          "title": "成田国際空港／11月の国際航空貨物量は6％増、32か月連続で前年同月比増加",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ObXZibi1mZnNnbE9DaGU5Z3lDQ0ZZcUMyXy1valhfeVFiSk9ZX0t1WlliV2xaejNzZU40TkZOaklHa0ZsTFlKdUI4RVJfTUZRZ1JEZQ?oc=5",
-          "source": "物流ニュースのLNEWS",
-          "published_at": "2026-12-23T05:57:10Z",
+          "id": "a900d53099d04407",
+          "title": "海外の青少年等との交流促進",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPR0k0Z0hoU0pOS0hMamZFMEllMUxYdGVpRWdRYnNtR3pWcW83SVVTdmlGY21ybWlQYU02YWRZYlEtQWNva2JWTGZwaUxmRjBVMXJpWlgtdVJnQlFwLU95N1RCTnppRXlwTTNWVWJCV2F4OEp6YmdvWE5nYm85cW13TC1RQ2x0bDNn?oc=5",
+          "source": "国土交通省",
+          "published_at": "2026-12-23T14:13:31Z",
           "language": "ja",
           "category": "overseas",
           "link_provider": "google_news_rss"
@@ -93,16 +93,6 @@
     "food_machinery": {
       "label": "食品機械",
       "articles": [
-        {
-          "id": "4de50550a9b23a23",
-          "title": "知らない仕事は、将来の選択肢にならない。包装機械メーカーのフジキカイがRobloxで小中学生向けゲームを公開",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9qZ3dKZW5BZjZfM0xYTWlnUjBiRHpYMk5sOXdpMFZIdUNUbWJBbi1iOWRpMEN1UVJueW01c3JPV2RlRXFobWZ5cXRzanQ0QlFzWDhYUDQ2dVlzajNoMkNKczZLY0s5X24ybEpJ?oc=5",
-          "source": "PR TIMES",
-          "published_at": "2026-12-23T08:00:01Z",
-          "language": "ja",
-          "category": "food_machinery",
-          "link_provider": "google_news_rss"
-        },
         {
           "id": "228e19e0b2bce834",
           "title": "ソディック、食品機械でパン・菓子向け参入目指す 展示エリア刷新",
@@ -134,21 +124,21 @@
           "link_provider": "google_news_rss"
         },
         {
-          "id": "3a14cb5340de1fd9",
-          "title": "X線透過式鉱石選別機の世界市場2026年、グローバル市場規模（定格供給粒径60ミリメートル以下、60ミリメートル～15",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE93MkpFSDRudGdIaERxSUtiSHYtS2FZMnZaQVNtZkF6aXR3anZMMGp2Z01HVmliSWIwbC1FanZKSUNNSXFWcWlkdmNLbkl3ZVUtUzQtUU5hcnpIWHIwcXB4T0x4MkRlUFVNTEFOZVRjZS1JRk5kVlE?oc=5",
+          "id": "e23b066112682b46",
+          "title": "知らない仕事は、将来の選択肢にならない。包装機械メーカーのフジキカイがRobloxで小中学生向けゲームを公開",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1MVHlxNWJsUGVnRkNqRUxuM1JwTjFrdkVlN0lDM0R4WmNyTzJQNnkyZ1FfaDhRbEJ3dURPZm5SZjBvYTM1djlnMC1iTFNUZnpkTG5yZUg0UFRBY3p1Nm13b1VxNXRIWUFsODZ6WW5HVG1QQ0F3RDgzM3hMTQ?oc=5",
           "source": "ニコニコニュース",
-          "published_at": "2026-12-22T05:09:11Z",
+          "published_at": "2026-12-23T19:30:20Z",
           "language": "ja",
           "category": "food_machinery",
           "link_provider": "google_news_rss"
         },
         {
-          "id": "66334e807224f807",
-          "title": "X線透過式鉱石選別機の世界市場2026年、グローバル市場規模（定格供給粒径60ミリメートル以下、60ミリメートル～150ミリメートル以下、150ミリメートル以上）・分析レポートを発表 (2026年12月22日掲載)",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBMb0FwZHZCUDgxOHpwbmxNcGhJdXdsRzRjZXowSTVxdWdMLWZKNWVVUXRzSDJNV0hWcVBnQ1FtTzF6MVoyYlg3UnZDQmJ0UWUwSTIzY3lZNWtfUXV0eXM2eTJ3?oc=5",
-          "source": "ライブドアニュース",
-          "published_at": "2026-12-22T05:00:00Z",
+          "id": "e6eb4fcb8660d50c",
+          "title": "X線透過式鉱石選別機の世界市場2026年、グローバル市場規模（定格供給粒径60ミリメートル以下、60ミリメートル～15",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4zUTlsZ1NhOXpxZXhKU3k0RXV0MHhlbEFYLXNHRko4ZG5TdnI1U05FR3BTSXg1RUVGeUtKVVJnZURCb1VwRTJHQXdEbGtEdW04NFBPSjJWSGI4VWdERkxyQndWT3gyYU9BVm5sYzk4TEtxUWZpUnRsSkM1WQ?oc=5",
+          "source": "ニコニコニュース",
+          "published_at": "2026-12-22T05:09:11Z",
           "language": "ja",
           "category": "food_machinery",
           "link_provider": "google_news_rss"
@@ -157,6 +147,16 @@
           "id": "ff0a52fe136a1089",
           "title": "X線透過式鉱石選別機の世界市場2026年、グローバル市場規模（定格供給粒径60ミリメートル以下、60ミリメートル～150ミリメートル以下、150ミリメートル以上）・分析レポートを発表",
           "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1acXE2aFhVN1NfLW1YOE1rMTVaM1pSamVHRlF6R29QVlRiT2t6NHdIbFpoeE1SdERSZ3hDVDZBOXQ0ZUw0ckJzZmc4bkhTcW1vTDVZYkVHZFgzcGJVVy1UcEg2Yw?oc=5",
+          "source": "ライブドアニュース",
+          "published_at": "2026-12-22T05:00:00Z",
+          "language": "ja",
+          "category": "food_machinery",
+          "link_provider": "google_news_rss"
+        },
+        {
+          "id": "7c1a917d320c66ab",
+          "title": "【画像】X線透過式鉱石選別機の世界市場2026年、グローバル市場規模（定格供給粒径60ミリメートル以下、60ミリメートル～150ミリメートル以下、150ミリメートル以上）・分析レポートを発表",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE96UTlHbGZSTG1mMGVfR3ExM2hTY3BmeHp6N2pOVXFsX3pNeUk5Yzl5eWhnSVhYNjk1RGoxdlJDSWc3MU1PWlJLQldKN2d6ZUd2Uy1lSjBsbnRrWW9pWFZBc0dSaTRiMjlzaWQzaXFlVGdhYWU3VE1Z?oc=5",
           "source": "ライブドアニュース",
           "published_at": "2026-12-22T05:00:00Z",
           "language": "ja",
@@ -264,11 +264,11 @@
           "link_provider": "google_news_rss"
         },
         {
-          "id": "d0f9d1ef8a1bb2b2",
-          "title": "【新店舗】高価買取おたからやが愛知県豊川市の「フィール豊川店」に進出！｜「高価買取おたからやフィール豊川店」2026年12月7日（月）オープン！",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9GTzExM1ptU0JDNTlkN2VjSG8tLXplNzhaUnlULV9wVDlybUx4UUxlMlJqU2YyMGI0WDlRZE4zQ3hCcElKUmstTkk5WHRuTHJ2My16R1Q3dlo0ODZ4RXdhRmJXTG9uV09xZ2tv?oc=5",
+          "id": "7432e62321edf933",
+          "title": "【新店舗】いーふらん、大分県宇佐市に「高価買取おたからや宇佐店」を出店！｜2026年12月7日（月）オープン！｜金・腕時計・ブランドバッグなどの査定・買取は「高価買取おたからや」へ！",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5pc1R3eXVMZUtjSVBwX05UbXh1VnZNRll5aFcyajZPQ003dkpiOUZNUmJCckk3ZjhPd2U4U29rd1BIUkpqVWJyVmJkY1BmYkx0N1doY0VjLV92V0FOTk5XV1hYNGNwQUp1Q2Y4?oc=5",
           "source": "PR TIMES",
-          "published_at": "2026-12-12T08:00:00Z",
+          "published_at": "2026-12-13T08:00:00Z",
           "language": "ja",
           "category": "retail",
           "link_provider": "google_news_rss"
@@ -294,21 +294,21 @@
           "link_provider": "google_news_rss"
         },
         {
-          "id": "38d39dccbd901c1c",
-          "title": "「フードスタイル日本橋浜町店」がオープン！ | ユナイテッド・スーパーマーケット・ホールディングス株式会社のプレスリリース",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1lUVRJcmtNdTFMdUxJU0dFcDZZUTA2NjhTYUZsSjNfOTViTzhEcHZyMVo0QTVQTjliVjhHNkZmdTR6cmNTU1VuQjU2U3Nlc09pMFBtcXY1T2hPRTBjRUdtTnpXeWdmUDBnM0xn?oc=5",
-          "source": "PR TIMES",
-          "published_at": "2026-12-04T08:00:00Z",
+          "id": "dd85c931c1790532",
+          "title": "PPIH／首都圏2店舗目「ロビン・フッド亀戸店」オープン、売上は転換前比1.5倍目標",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBvaGk3cjcxNEJfenVlQlVJSzc4cjN2OVdpTmVHZDBHQ1lub252dGVJUXd5Sk9TY2hoajdhanNlUlNVSFcwM3EtTmxvQUgtYURVYjR3bS13?oc=5",
+          "source": "流通ニュース",
+          "published_at": "2026-12-08T08:00:00Z",
           "language": "ja",
           "category": "retail",
           "link_provider": "google_news_rss"
         },
         {
-          "id": "b388853f84e0e78e",
-          "title": "松源／和歌山県新宮市に「新宮店（店舗面積3690m2）」27年7月1日新設",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5pYUY4bHhiZmxjUEU4NDNCZlc2VnBnLXdiT0hOTERXMHVHQW1CZWptaGlxemRYM18yLUpaN1FWNW1xalZ1cXZrRGdWU0FUYzFtV0pSZU13?oc=5",
-          "source": "流通ニュース",
-          "published_at": "2026-11-26T08:00:00Z",
+          "id": "38d39dccbd901c1c",
+          "title": "「フードスタイル日本橋浜町店」がオープン！ | ユナイテッド・スーパーマーケット・ホールディングス株式会社のプレスリリース",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1lUVRJcmtNdTFMdUxJU0dFcDZZUTA2NjhTYUZsSjNfOTViTzhEcHZyMVo0QTVQTjliVjhHNkZmdTR6cmNTU1VuQjU2U3Nlc09pMFBtcXY1T2hPRTBjRUdtTnpXeWdmUDBnM0xn?oc=5",
+          "source": "PR TIMES",
+          "published_at": "2026-12-04T08:00:00Z",
           "language": "ja",
           "category": "retail",
           "link_provider": "google_news_rss"
@@ -349,11 +349,31 @@
           "link_provider": "google_news_rss"
         },
         {
+          "id": "00bc212ffb5ce9a9",
+          "title": "【消費者庁】令和8年度第3回食品衛生基準審議会 ～サプリメント食品の規格基準案と乳等命令等の試験法改正報告、ほか～",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9KaUtHb2l2ODQ3ZkdlZFJJMEdyaWl3cmYxa0tDLWJjcW5CaEk4NEZ4amZhMmVldmxsWm5KRGNwRmF1bnU4di1KRnFVNnk2T2xVandlMHJrOUVJZw?oc=5",
+          "source": "note",
+          "published_at": "2026-12-03T08:00:00Z",
+          "language": "ja",
+          "category": "regulations",
+          "link_provider": "google_news_rss"
+        },
+        {
           "id": "ef503c10ab6704c7",
           "title": "ヘルシーDo(北海道食品機能性表示制度) - 経済部食関連産業局食産業振興課",
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1veTRGMGlHNnUzZDJBaDdkX29PR1IwM3pITkMyT2JYVGN2RWMyTXdyeXNFWElEcGQyaVBHRGZ5VV94V3FoZXVEOEZ3dmJzeWM5NnBsNG5rdUFNTndNNm9JMW1DNmlQT1N6MWc?oc=5",
           "source": "北海道のホームページ",
           "published_at": "2026-11-02T08:00:00Z",
+          "language": "ja",
+          "category": "regulations",
+          "link_provider": "google_news_rss"
+        },
+        {
+          "id": "829f0988823d7e07",
+          "title": "環境省、不適正スクラップヤード・輸出入対策に7.18億円 許可制度と水際監視を整備",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5jXzA1V3JDQnE5dmtBMUdJc0ZqSzduczFpNGJ0bXBjR09wT3Y4M09ZTWdPcmJxS2ttU3JkQkFqU2VjMVB3V0kwMHEzRlRjUDFX?oc=5",
+          "source": "株式会社電力シェアリング",
+          "published_at": "2026-08-28T07:00:00Z",
           "language": "ja",
           "category": "regulations",
           "link_provider": "google_news_rss"
@@ -367,31 +387,11 @@
           "language": "ja",
           "category": "regulations",
           "link_provider": "google_news_rss"
-        },
-        {
-          "id": "e26f99d5fa7566eb",
-          "title": "サプリメント食品の表示規制に関する意見募集を開始｜桜山 響詩朗",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBqYnphay1iUk1raGNSNUZ3VVp5TUVxam9BamRTT2pfNFFFNmFHS0hnMlJvVUNNalpjM3hZMGxvMTFPU2R6dmpaY1FScEJDY0RQNDdvQWg2R1pqZw?oc=5",
-          "source": "note",
-          "published_at": "2026-12-08T08:00:00Z",
-          "language": "ja",
-          "category": "regulations",
-          "link_provider": "google_news_rss"
-        },
-        {
-          "id": "aef7fc6af36da38c",
-          "title": "【インタビュー】 農林水産省 輸出・国際局 規制対策グループ 大臣官房新事業・食品産業部 外食・食文化課 食品ﾛｽ・ﾘｻｲｸﾙ対策室～日本産の食品輸出に迫るPPWRの新たなハードル お茶・牛肉等の包装材に求められる対応とは",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9odDhVd3NYb1UzVHgwd09ibThnT0d3S29JTmlBamwxUnFtRHVxR1dUdWFVX1I0NDVmVXRoaWVZNDhDYXNYUzRLcVBieWpZWlVyR3pOQ1hVU1J3UHlJWFBYTFo2bGtUUVVkZHFIM19mamQ1SGZqRU5NZw?oc=5",
-          "source": "plasticjournal.net",
-          "published_at": "2026-10-27T23:04:46Z",
-          "language": "ja",
-          "category": "regulations",
-          "link_provider": "google_news_rss"
         }
       ]
     }
   },
-  "last_attempt_at": "2026-12-23T14:02:33Z",
-  "last_success_at": "2026-12-23T14:02:33Z",
+  "last_attempt_at": "2026-12-23T23:15:04Z",
+  "last_success_at": "2026-12-23T23:15:04Z",
   "consecutive_failure_count": 0
 }
