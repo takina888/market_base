@@ -2,7 +2,7 @@
   "schema_version": 2,
   "status": "partial",
   "language": "ja",
-  "generated_at": "2026-12-24T06:23:52Z",
+  "generated_at": "2026-12-24T18:57:28Z",
   "successful_categories": [
     "regulations",
     "food_machinery",
@@ -18,6 +18,16 @@
     "overseas": {
       "label": "海外ニュース",
       "articles": [
+        {
+          "id": "c64a90c3b3d5c7ac",
+          "title": "国際金融特区をインド国内に（5）GCC活用事例、検討時の着眼点 | 地域・分析レポート - 海外ビジネス情報",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9xN0FiTlNuT1NtTHhUQ3lMSFdDWWpDWHlnbHJiaVBiT3JzSW82Yzd1TExvRTVlV3ZqYjZKM01vT253RW1Ib3VtcHlaSzctUGlUY0x5bi1QZ0NJY1lLX2RyeGxXQlBrc0NMTzlBM3dRc0NhS2Fu?oc=5",
+          "source": "ジェトロ（日本貿易振興機構）",
+          "published_at": "2026-12-24T11:19:00Z",
+          "language": "ja",
+          "category": "overseas",
+          "link_provider": "google_news_rss"
+        },
         {
           "id": "dff12be0eadb2ce3",
           "title": "航空宇宙産業の国際商談会「エアロマート・トゥールーズ2026」開催、次世代機開発と供給網強靱化が主要テーマに",
@@ -39,21 +49,21 @@
           "link_provider": "google_news_rss"
         },
         {
-          "id": "7a3fc558139091ab",
-          "title": "スタートアップの海外展開支援を行う米USMAC社が東京都に日本拠点を設立 | 2026年 - お知らせ - 対日投資",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5hRVMzWXB1aUd0RmFkU3FSOWxIMENiYkdXQm9UYndacTZBcmI1REg1NWlOSWw1WTRSay1QbTYxRUlpQy02R2NTZmQ3OENIb0hici1EdDRpQjdPMWJwelVOYVoyQmo4dUZ0YnRueS1sbEREWjZn?oc=5",
-          "source": "ジェトロ（日本貿易振興機構）",
-          "published_at": "2026-12-22T11:39:48Z",
+          "id": "d278801969c68214",
+          "title": "アメリカと中国、貿易「休戦」の6カ月延長で合意",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1UOGVzZlBfNWFvdndhb3lQUlhWU2VYU2FuUzNLUm55T08tQ0dWT1JLSlVSZTdUQ1VPVWhrWlVCaWN2cTNKNkZKUUlwYms5TmRwTDBYbFp2V3QxekdlWkV5Z9IBZkFVX3lxTFA1N3ZDNXBMdGpEZWV1cUQ0UExIMm11dkJyeUEyTC1sOGhITDh3QTluMERGQWd3dndubWJwV1l2YlBaT240Tk9SWm5OTVlRS1BScElTbEdINGNHVFhVZ3FIY25RTW1xdw?oc=5",
+          "source": "BBC",
+          "published_at": "2026-12-24T07:33:07Z",
           "language": "ja",
           "category": "overseas",
           "link_provider": "google_news_rss"
         },
         {
-          "id": "66dcad2e3476be76",
-          "title": "サンタクロース 世界一周へ出発 子どもにプレゼントを フィンランドで恒例の出発式（テレビ朝日系（ANN））",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFByX0pNbnJTTmVEOWhtSWloMFFvdE1Ja0FNOTFreTIwcEc0NFVaV0ZZUWplNUl1UXJJSW9oV3I4M0VNREJPcFRLVjJWV2ZYMUxmMmlVMnV1MXpOZG93TkRBcFdJeFhsU2otRkotWTdhQ0dOdWpIbEVkX2JmcUJtZnc?oc=5",
-          "source": "Yahoo!ニュース",
-          "published_at": "2026-12-24T05:44:39Z",
+          "id": "deef68b545216cf7",
+          "title": "【国際経済学科】日本とケニアの生徒によるオンライン交流会に参加しました！",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5RYklZX0E5YWVNZlRJTHFIYWxzV2VZVm80Y2gxX1JfS2lEeUlXakRUWGIySnNlOWo2clA4eWZBYnhvUVdhTUQtTEFwMmtYT2lFeXRhOW8wbG1pQ19jZ3hnZ1pXc18?oc=5",
+          "source": "福山大学",
+          "published_at": "2026-12-24T05:52:55Z",
           "language": "ja",
           "category": "overseas",
           "link_provider": "google_news_rss"
@@ -74,16 +84,6 @@
           "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1DODl1VlIweEZ0UVRKc1ZWY3dmbXZzNVF5OTl4T2xNd2NkQVpVQmpNd2xGaU5tbFlrQjZVc1dicm1lckpJZjNvU3l6TEFlSklOZlRucEpLNkk4WUZ0ME9neGZBdGk?oc=5",
           "source": "茨城大学",
           "published_at": "2026-12-24T03:43:12Z",
-          "language": "ja",
-          "category": "overseas",
-          "link_provider": "google_news_rss"
-        },
-        {
-          "id": "0e3abe33082bbb54",
-          "title": "eMAXIS Slim全世界株式(オール･カントリー)【0331418A】：基準価格・投資信託情報",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1BN1c3YjE1dGRjUzFOcHZ5cHM3U2Q2dkE2Mm1kZ3lVdUJCNi16ZDZ5LUlaaHB3V2NyVlpCTVdaRzBPVnBkT1ZxNDRhdWZrcnhvak9nQw?oc=5",
-          "source": "Yahoo!ファイナンス",
-          "published_at": "2026-12-24T01:05:03Z",
           "language": "ja",
           "category": "overseas",
           "link_provider": "google_news_rss"
@@ -134,11 +134,11 @@
           "link_provider": "google_news_rss"
         },
         {
-          "id": "e6eb4fcb8660d50c",
-          "title": "X線透過式鉱石選別機の世界市場2026年、グローバル市場規模（定格供給粒径60ミリメートル以下、60ミリメートル～15",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4zUTlsZ1NhOXpxZXhKU3k0RXV0MHhlbEFYLXNHRko4ZG5TdnI1U05FR3BTSXg1RUVGeUtKVVJnZURCb1VwRTJHQXdEbGtEdW04NFBPSjJWSGI4VWdERkxyQndWT3gyYU9BVm5sYzk4TEtxUWZpUnRsSkM1WQ?oc=5",
-          "source": "ニコニコニュース",
-          "published_at": "2026-12-22T05:09:11Z",
+          "id": "66334e807224f807",
+          "title": "X線透過式鉱石選別機の世界市場2026年、グローバル市場規模（定格供給粒径60ミリメートル以下、60ミリメートル～150ミリメートル以下、150ミリメートル以上）・分析レポートを発表 (2026年12月22日掲載)",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBMb0FwZHZCUDgxOHpwbmxNcGhJdXdsRzRjZXowSTVxdWdMLWZKNWVVUXRzSDJNV0hWcVBnQ1FtTzF6MVoyYlg3UnZDQmJ0UWUwSTIzY3lZNWtfUXV0eXM2eTJ3?oc=5",
+          "source": "ライブドアニュース",
+          "published_at": "2026-12-22T05:00:00Z",
           "language": "ja",
           "category": "food_machinery",
           "link_provider": "google_news_rss"
@@ -274,9 +274,9 @@
           "link_provider": "google_news_rss"
         },
         {
-          "id": "7432e62321edf933",
-          "title": "【新店舗】いーふらん、大分県宇佐市に「高価買取おたからや宇佐店」を出店！｜2026年12月7日（月）オープン！｜金・腕時計・ブランドバッグなどの査定・買取は「高価買取おたからや」へ！",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5pc1R3eXVMZUtjSVBwX05UbXh1VnZNRll5aFcyajZPQ003dkpiOUZNUmJCckk3ZjhPd2U4U29rd1BIUkpqVWJyVmJkY1BmYkx0N1doY0VjLV92V0FOTk5XV1hYNGNwQUp1Q2Y4?oc=5",
+          "id": "140e517c6acf0e29",
+          "title": "【新店舗】いーふらん、福岡県福岡市に「高価買取おたからや和白店」を出店！｜2026年12月7日（月）オープン！｜金・腕時計・ブランドバッグなどの査定・買取は「高価買取おたからや」へ！",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4wQUVpcmRqbUI5eDcwWk9QTVpRSnMxdmRQQXM2c2dWLWxCNFk1SktNeW50UnZLX3djLXQ2ZGtUVVRZbThqYXFRVnFHZU9jQXJCdjlFak16TjM1Vm1UUGFBaUhDOFpDeUdXalBn?oc=5",
           "source": "PR TIMES",
           "published_at": "2026-12-13T08:00:00Z",
           "language": "ja",
@@ -319,9 +319,9 @@
       "label": "規制関連",
       "articles": [
         {
-          "id": "1e036fb13b4e9ef5",
+          "id": "3db17552ea007cc1",
           "title": "元・農林水産省 輸出・国際局長の杉中淳氏がSTANDAGEの顧問に就任",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5PNFJrcy1leEJnNlYySU5LUXloQVM2b1liMDJkZzRCSUtuRHNJcUl6QXdUOEY1Q3BFYlBiYVU4LXRob3NjbFJzM3NqWTc4YmNjQ0hjaVdKdlN4N1NBSjF1a2FWXzFtVnNDZ2c?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1mQnBFSTZIOGhTbjYwQnZZMWpxczdtLTdtWnNJLXo3TUd5WUxFa0oxa1lYZ0IzcWY3RG5YWFd3SEFDbzFMNDFxTG1FLXNxeEJGZEtZOFJaVW5FeVYwaU9MVXdMYnl4SEZ0Z3FJ?oc=5",
           "source": "PR TIMES",
           "published_at": "2026-11-25T08:00:00Z",
           "language": "ja",
@@ -391,7 +391,7 @@
       ]
     }
   },
-  "last_attempt_at": "2026-12-24T06:23:52Z",
-  "last_success_at": "2026-12-24T06:23:52Z",
+  "last_attempt_at": "2026-12-24T18:57:28Z",
+  "last_success_at": "2026-12-24T18:57:28Z",
   "consecutive_failure_count": 0
 }
