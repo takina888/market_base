@@ -2,7 +2,7 @@
   "schema_version": 2,
   "status": "partial",
   "language": "ja",
-  "generated_at": "2026-12-23T23:15:04Z",
+  "generated_at": "2026-12-24T06:23:52Z",
   "successful_categories": [
     "regulations",
     "food_machinery",
@@ -49,41 +49,41 @@
           "link_provider": "google_news_rss"
         },
         {
-          "id": "afea182536004ba1",
-          "title": "第12回中国国際シルバー産業博覧会、ジェトロがジャパンパビリオンを設置(中国、日本) | ビジネス短信",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBfMUt4RTdJWlFzZ3VEVkRhMVN0T3ItU25YcmtrNXc2ZHJWUDY0aUppc0VfaWRiZllMNTlJc0lIV3R1NnlSVEJBSUk4MnVBbzN3QXJQTzEwTmU4YllzUU1RdkdCVHVkblpPVWg1RUxB?oc=5",
-          "source": "ジェトロ（日本貿易振興機構）",
-          "published_at": "2026-12-21T15:36:14Z",
+          "id": "66dcad2e3476be76",
+          "title": "サンタクロース 世界一周へ出発 子どもにプレゼントを フィンランドで恒例の出発式（テレビ朝日系（ANN））",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFByX0pNbnJTTmVEOWhtSWloMFFvdE1Ja0FNOTFreTIwcEc0NFVaV0ZZUWplNUl1UXJJSW9oV3I4M0VNREJPcFRLVjJWV2ZYMUxmMmlVMnV1MXpOZG93TkRBcFdJeFhsU2otRkotWTdhQ0dOdWpIbEVkX2JmcUJtZnc?oc=5",
+          "source": "Yahoo!ニュース",
+          "published_at": "2026-12-24T05:44:39Z",
           "language": "ja",
           "category": "overseas",
           "link_provider": "google_news_rss"
         },
         {
-          "id": "7027689f95e111e9",
-          "title": "GREEN×EXPO 2027（2027年国際園芸博覧会）に向けた対外発信",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSFFIdXY4TDBKUHBUWVozQnFYUFJaSWVaYzhFNGR5Z2YzWDBhb2NXRlRkN0NlVzh5ZGVEenIzQnNaME93bWltdEF5Y2RpU1BiRTBSdThfb1dpcEl3ek1lZ2x5M3VkeE5OdHpRM3A4bnFXcGJsR1ItUmRaanp6WEppWHE0dU40X3Zxemc?oc=5",
-          "source": "国土交通省",
-          "published_at": "2026-12-23T16:10:07Z",
+          "id": "af35da339e7d427a",
+          "title": "茨城大学とボゴール農科大学との国際連携教育20年②―学部１年生による訪問 国際交流の入口に",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5wQTRENHJIZmtGc3BnSDVvcVpCdzc4c1Z0VGZNenlXcDlUYW5LUGRNSkxibGg4TmVQLWJCanhkcTlWUENQaDVtSm1sTzhUd25Yc0M4aVNmaVgyLW85cTYzTDM2Nko?oc=5",
+          "source": "茨城大学",
+          "published_at": "2026-12-24T04:04:24Z",
           "language": "ja",
           "category": "overseas",
           "link_provider": "google_news_rss"
         },
         {
-          "id": "e3311154d949a05e",
-          "title": "クールジャパンの海外展開",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNGkyUnZaRGt4VXl1d1NjTENkdV9qU00wX2FmUEhseUxPM01tR2d1R2FIYlJhUUVqb1AyYXBpNlM4M0xRUkdFVmpseW1LbThackhzeE5fOVgyeUQ1YmQ0dGxFZ0htNUZSRnlXSlcyNHBfZ3VQRnVXdFZBX1JWNWJSeUVoQQ?oc=5",
-          "source": "国土交通省",
-          "published_at": "2026-12-23T14:25:56Z",
+          "id": "696cf2850f421999",
+          "title": "茨城大学とボゴール農科大学との国際連携教育20年①―農学研究科・農学部の短期研修プログラムの軌跡",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1DODl1VlIweEZ0UVRKc1ZWY3dmbXZzNVF5OTl4T2xNd2NkQVpVQmpNd2xGaU5tbFlrQjZVc1dicm1lckpJZjNvU3l6TEFlSklOZlRucEpLNkk4WUZ0ME9neGZBdGk?oc=5",
+          "source": "茨城大学",
+          "published_at": "2026-12-24T03:43:12Z",
           "language": "ja",
           "category": "overseas",
           "link_provider": "google_news_rss"
         },
         {
-          "id": "a900d53099d04407",
-          "title": "海外の青少年等との交流促進",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPR0k0Z0hoU0pOS0hMamZFMEllMUxYdGVpRWdRYnNtR3pWcW83SVVTdmlGY21ybWlQYU02YWRZYlEtQWNva2JWTGZwaUxmRjBVMXJpWlgtdVJnQlFwLU95N1RCTnppRXlwTTNWVWJCV2F4OEp6YmdvWE5nYm85cW13TC1RQ2x0bDNn?oc=5",
-          "source": "国土交通省",
-          "published_at": "2026-12-23T14:13:31Z",
+          "id": "0e3abe33082bbb54",
+          "title": "eMAXIS Slim全世界株式(オール･カントリー)【0331418A】：基準価格・投資信託情報",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1BN1c3YjE1dGRjUzFOcHZ5cHM3U2Q2dkE2Mm1kZ3lVdUJCNi16ZDZ5LUlaaHB3V2NyVlpCTVdaRzBPVnBkT1ZxNDRhdWZrcnhvak9nQw?oc=5",
+          "source": "Yahoo!ファイナンス",
+          "published_at": "2026-12-24T01:05:03Z",
           "language": "ja",
           "category": "overseas",
           "link_provider": "google_news_rss"
@@ -124,11 +124,11 @@
           "link_provider": "google_news_rss"
         },
         {
-          "id": "e23b066112682b46",
+          "id": "5ffefb7320e106fa",
           "title": "知らない仕事は、将来の選択肢にならない。包装機械メーカーのフジキカイがRobloxで小中学生向けゲームを公開",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1MVHlxNWJsUGVnRkNqRUxuM1JwTjFrdkVlN0lDM0R4WmNyTzJQNnkyZ1FfaDhRbEJ3dURPZm5SZjBvYTM1djlnMC1iTFNUZnpkTG5yZUg0UFRBY3p1Nm13b1VxNXRIWUFsODZ6WW5HVG1QQ0F3RDgzM3hMTQ?oc=5",
-          "source": "ニコニコニュース",
-          "published_at": "2026-12-23T19:30:20Z",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBoWmJRTVRhM0twTUJWNFJDdHROUzNKY2ZpcmZ0ZElhTHJsN3NaRHJ2VXByamhwc0RKMWlONWlNd3lQcDFId2hKTWtiN2piMVFFalgwcW5qaWdXLVluajh1YmkwS1RfSk9DamRwekVadGx3Zw?oc=5",
+          "source": "インサイド",
+          "published_at": "2026-12-23T08:00:00Z",
           "language": "ja",
           "category": "food_machinery",
           "link_provider": "google_news_rss"
@@ -199,16 +199,6 @@
           "link_provider": "google_news_rss"
         },
         {
-          "id": "a28dd96502b19e23",
-          "title": "みずほFG木原社長が語る「ROE15～16％」への勝算・ゼネコン「技術者数」ランキング【日建連加盟128社】・神奈川県の食品メーカー製造拠点を買収したスーパーの「実名」と狙い",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9jVE1lNzdvQmtQbW8wakRMc3RzZXVpY3FvZVo1YVlXQlJmZkxpRi1WQW1fUHFYYTBWMTdmVjRNTC1zMmJRZFZRV2lWQlE?oc=5",
-          "source": "ダイヤモンド・オンライン",
-          "published_at": "2026-12-18T08:00:00Z",
-          "language": "ja",
-          "category": "food_factory",
-          "link_provider": "google_news_rss"
-        },
-        {
           "id": "e69871f61d40deca",
           "title": "ハンバーグディッシュを自動調理・提供 「びっくりドンキー」のアレフが「食品工場Week2026」で実演販売",
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9fRnBoUERHOFY5NnNvaGtJNFFTSEtQaS00T1ltamVCeVFSbXcwS1dUMTl0NmgzWkFTNVBkNHpROW9iYmhEdVp2b29ibHdrZ0dxM2oxcQ?oc=5",
@@ -237,6 +227,16 @@
           "language": "ja",
           "category": "food_factory",
           "link_provider": "google_news_rss"
+        },
+        {
+          "id": "3b77f26d62fddc9c",
+          "title": "食品工場Week東京、物流効率化技術も展示",
+          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5UeEpVS0otc2YxckJ1R2NyLXljQUEzWVAyUDNwc3NwX3RPLURhdW1rQ3hIY3p5WnBrZDROTEx1bWxHNmk0VkI1M2V3?oc=5",
+          "source": "LOGISTICS TODAY",
+          "published_at": "2026-10-26T07:00:00Z",
+          "language": "ja",
+          "category": "food_factory",
+          "link_provider": "google_news_rss"
         }
       ]
     },
@@ -249,6 +249,16 @@
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9DTk1neTJHZGpOTWU1a1d2TFAxVDMyelZBNTU4a0ZlblRoUV9tLXhqb1FUUXJpX2hDZFFEQ3pKUFJ0VjVOeGZUT01ISlVqQzR0QnBMd2VmbEU?oc=5",
           "source": "流通ニュース",
           "published_at": "2026-12-22T07:23:00Z",
+          "language": "ja",
+          "category": "retail",
+          "link_provider": "google_news_rss"
+        },
+        {
+          "id": "cf4c8e6ddb6d2b6e",
+          "title": "成城石井、創業100周年を機に出店地域を拡大 2027年春、盛岡駅ビル「フェザン」に当社最北端・岩手県初となる新店舗をオープン",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9vVklYcVFiRUw4a1R1VmljUHBmTE10ZThQc3l6RGRtOUtRWGNRdWVnWVNGOEtyQW4zc0NRSGJkYWE3X1BZMDNyMUFsNHlKWWdkeUhwWFpka1djSFFKR05uRGx5cklFTXMwWXpB?oc=5",
+          "source": "PR TIMES",
+          "published_at": "2026-12-21T02:00:02Z",
           "language": "ja",
           "category": "retail",
           "link_provider": "google_news_rss"
@@ -289,16 +299,6 @@
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8yUGswS2tsZVJyMGVOU3FvbzdEV1hTdnZHaW5QclloTUw5T1pvdjUwM1hvbzNGOU51OFN4OGh0NFBPMDdOS1o3aE0tM0JWTkhVUHRIWURB?oc=5",
           "source": "流通ニュース",
           "published_at": "2026-12-10T08:00:00Z",
-          "language": "ja",
-          "category": "retail",
-          "link_provider": "google_news_rss"
-        },
-        {
-          "id": "dd85c931c1790532",
-          "title": "PPIH／首都圏2店舗目「ロビン・フッド亀戸店」オープン、売上は転換前比1.5倍目標",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBvaGk3cjcxNEJfenVlQlVJSzc4cjN2OVdpTmVHZDBHQ1lub252dGVJUXd5Sk9TY2hoajdhanNlUlNVSFcwM3EtTmxvQUgtYURVYjR3bS13?oc=5",
-          "source": "流通ニュース",
-          "published_at": "2026-12-08T08:00:00Z",
           "language": "ja",
           "category": "retail",
           "link_provider": "google_news_rss"
@@ -391,7 +391,7 @@
       ]
     }
   },
-  "last_attempt_at": "2026-12-23T23:15:04Z",
-  "last_success_at": "2026-12-23T23:15:04Z",
+  "last_attempt_at": "2026-12-24T06:23:52Z",
+  "last_success_at": "2026-12-24T06:23:52Z",
   "consecutive_failure_count": 0
 }
