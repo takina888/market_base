@@ -2,18 +2,19 @@
   "schema_version": 2,
   "status": "partial",
   "language": "ja",
-  "generated_at": "2026-12-26T22:04:09Z",
+  "generated_at": "2026-12-27T06:00:56Z",
   "successful_categories": [
     "regulations",
     "food_machinery",
     "food_factory",
-    "retail",
-    "overseas"
+    "retail"
   ],
   "retained_categories": [
     "regulations"
   ],
-  "failed_categories": {},
+  "failed_categories": {
+    "overseas": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
   "categories": {
     "overseas": {
       "label": "海外ニュース",
@@ -268,7 +269,7 @@
           "title": "ダイレックス／大阪府松原市に「（仮称）南新町店（店舗面積2527m2）」27年7月1日新設",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBqcmdzdEdoX1hTUVlzS1FEcVM5ek5NSk83dk0tcFNXSWpRTzdtZnktbFo5MmlOMkdVYVZaWEtTTHNxcExydUpMNURkRzBnejBtZWZ0QXpB?oc=5",
           "source": "流通ニュース",
-          "published_at": "2026-12-17T01:31:00Z",
+          "published_at": "2026-12-17T08:00:00Z",
           "language": "ja",
           "category": "retail",
           "link_provider": "google_news_rss"
@@ -342,7 +343,7 @@
           "id": "59c95028078f4135",
           "title": "マカオ市政署が「食品中の重金属汚染物質最大許容濃度」新基準周知へ説明会開催…指標は165項目へ拡大",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB5aE16a29heHMySUZyU3N5MTZsVU1ILTY4Z1B0WEg5cGI1LUlmbGVrd1AzY251QUF4VlhfR2U4NVcyeHRFYkUzbTVuM0daVHZpaHRyWERR?oc=5",
-          "source": "マカオ新聞",
+          "source": "The Macau Shimbun",
           "published_at": "2026-12-08T23:50:00Z",
           "language": "ja",
           "category": "regulations",
@@ -391,7 +392,7 @@
       ]
     }
   },
-  "last_attempt_at": "2026-12-26T22:04:09Z",
-  "last_success_at": "2026-12-26T22:04:09Z",
+  "last_attempt_at": "2026-12-27T06:00:56Z",
+  "last_success_at": "2026-12-27T06:00:56Z",
   "consecutive_failure_count": 0
 }

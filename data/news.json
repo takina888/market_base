@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
   "dataset_status": "partial",
-  "generated_at": "2026-12-26T22:04:09Z",
+  "generated_at": "2026-12-27T06:00:56Z",
   "phase": 1,
   "phase_label": "一部前回データ",
   "auto_update_status": "partial",
@@ -31,13 +31,14 @@
     "regulations",
     "food_machinery",
     "food_factory",
-    "retail",
-    "overseas"
+    "retail"
   ],
   "retained_categories": [
     "regulations"
   ],
-  "failed_categories": {},
+  "failed_categories": {
+    "overseas": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
   "articles": [
     {
       "id": "911b62c1ffab6d3f",
@@ -506,7 +507,7 @@
       "country_codes": [],
       "region_code": "global",
       "category": "retail",
-      "published_at": "2026-12-17T01:31:00Z",
+      "published_at": "2026-12-17T08:00:00Z",
       "source_name": "流通ニュース",
       "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBqcmdzdEdoX1hTUVlzS1FEcVM5ek5NSk83dk0tcFNXSWpRTzdtZnktbFo5MmlOMkdVYVZaWEtTTHNxcExydUpMNURkRzBnejBtZWZ0QXpB?oc=5",
       "source_language": "ja",
@@ -647,13 +648,13 @@
       "region_code": "global",
       "category": "regulations",
       "published_at": "2026-12-08T23:50:00Z",
-      "source_name": "マカオ新聞",
+      "source_name": "The Macau Shimbun",
       "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB5aE16a29heHMySUZyU3N5MTZsVU1ILTY4Z1B0WEg5cGI1LUlmbGVrd1AzY251QUF4VlhfR2U4NVcyeHRFYkUzbTVuM0daVHZpaHRyWERR?oc=5",
       "source_language": "ja",
       "scope": "global",
       "importance": 3,
       "classification_confidence": 1.0,
-      "source_id": "マカオ新聞",
+      "source_id": "The Macau Shimbun",
       "retrieved_via": "google_news_rss",
       "auto_generated": true,
       "is_test_data": false,
