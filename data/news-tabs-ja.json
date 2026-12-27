@@ -2,7 +2,7 @@
   "schema_version": 2,
   "status": "partial",
   "language": "ja",
-  "generated_at": "2026-12-27T13:38:53Z",
+  "generated_at": "2026-12-27T22:28:17Z",
   "successful_categories": [
     "regulations",
     "food_machinery",
@@ -18,6 +18,16 @@
     "overseas": {
       "label": "海外ニュース",
       "articles": [
+        {
+          "id": "9370b16cb0eb29a4",
+          "title": "ジェトロ、海外バイヤーとの商談会を実施、奈良・滋賀の酒蔵の販路開拓を支援",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5uSm95MXkyMDV4Z2k2LUhORktnbEpIY0cyOFl4cnNpOC0zeFpHRmhCaWJLT3JRS19JMkN0WDF0bDVLcE1WN0ZxcFdhNUdMb0NRYkZvNTBoTUVxM2RoUDJ6d3JRcGR4SGVjUWdmUFVB?oc=5",
+          "source": "ジェトロ（日本貿易振興機構）",
+          "published_at": "2026-12-27T15:36:29Z",
+          "language": "ja",
+          "category": "overseas",
+          "link_provider": "google_news_rss"
+        },
         {
           "id": "911b62c1ffab6d3f",
           "title": "2025年の日本とアフリカの貿易関係 自動車輸出の増加で輸出は過去最高を更新",
@@ -39,51 +49,41 @@
           "link_provider": "google_news_rss"
         },
         {
+          "id": "0e3abe33082bbb54",
+          "title": "eMAXIS Slim全世界株式(オール･カントリー)【0331418A】：基準価格・投資信託情報",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1BN1c3YjE1dGRjUzFOcHZ5cHM3U2Q2dkE2Mm1kZ3lVdUJCNi16ZDZ5LUlaaHB3V2NyVlpCTVdaRzBPVnBkT1ZxNDRhdWZrcnhvak9nQw?oc=5",
+          "source": "Yahoo!ファイナンス",
+          "published_at": "2026-12-27T19:24:57Z",
+          "language": "ja",
+          "category": "overseas",
+          "link_provider": "google_news_rss"
+        },
+        {
+          "id": "cb9eb7fae3d19055",
+          "title": "1. グローバル協力バロメーターの5つの柱",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQVHpKclBqaXIyVzZFY3VwLU5DQ2MtaURSWEp1Y3B3dG1UMFcyeTlKS2p3czNnOXkzc0taVXBwVTVuV0xhbEItOVdHSTlWWmIzb2Zrd09uQ3hoaFY5bU1UUUFlNzdyN3I4S3JrTG03emxINENEdngtdFlpMldmWE11cDNVaThqTkRRY2xYbWNaUUlKN0NHNGdiOFh1bXJHMWV5ZHJmelREOFd5NWpCOHNQMzNTcGhJcGdrSnVZb3oySGdEblloaUsxTWdHQQ?oc=5",
+          "source": "World Economic Forum",
+          "published_at": "2026-12-27T11:42:41Z",
+          "language": "ja",
+          "category": "overseas",
+          "link_provider": "google_news_rss"
+        },
+        {
+          "id": "2b9c1dfd001915df",
+          "title": "蔵内前議長、業者の選定関与か 福岡県議会海外視察、宿泊先にも（共同通信）",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9mbDMxcmVWdjRFajRlNHJXbVUyeDZZUk93NzRjWDZGdF9vWFdMMWc2bkJ3SFhwR1dGOWY4cHlWMGF0UTJDdFphUXVxVXJiaEk5X1R0UHpGdjZyUWl6SkpVcUU1WmpQUGFDZ2lVd0xkZ0dEOFpOMEoxVDVaU1ZTbzQ?oc=5",
+          "source": "Yahoo!ニュース",
+          "published_at": "2026-12-27T08:03:35Z",
+          "language": "ja",
+          "category": "overseas",
+          "link_provider": "google_news_rss"
+        },
+        {
           "id": "c683267493d60afc",
           "title": "年末年始の海外旅行は約5割が日本へ 中国も浮上＝韓国",
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBxcGZQTTNzb2lwNjJGT3VBdVNxWkVURWdJaW9GcldrSWdNME9xMmZISjdXNkYySTRGQVk0dXZmb3hKUjJXSmx0aE10amtXSVU2V2szY1lYY2hCNXRmV2k0bl8tcFZDbnBGUFVBMU92dVd4VTZ0d2ZBVzVtUjA3a28?oc=5",
           "source": "Yahoo!ニュース",
           "published_at": "2026-12-27T03:03:51Z",
-          "language": "ja",
-          "category": "overseas",
-          "link_provider": "google_news_rss"
-        },
-        {
-          "id": "ff4f8b01d4e60404",
-          "title": "海外視察の旅行会社やホテル、蔵内前議長が選定か 事務局が候補提示（朝日新聞）",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9sWVQtODdVaHpaX2EtUVFhVmxmMlRMNDV1VGh0dFJvMUdoa0l2VU9QWGJkOTl2cG1GXzNLaHRDbXp1TUNnTmZrRURCLTREUDgydFBnMXFNTnhQcG8zUDBoOWZQeDdzQzRYNkdHMWRWTkxuQ1gyWHhBcmR3Q2ZfWm8?oc=5",
-          "source": "Yahoo!ニュース",
-          "published_at": "2026-12-26T21:00:00Z",
-          "language": "ja",
-          "category": "overseas",
-          "link_provider": "google_news_rss"
-        },
-        {
-          "id": "5fea3e9b83dc2e8c",
-          "title": "金銭授受疑惑に海外視察2.8億円 福岡県議会 独自取材で判明した百条委での「不正確な答弁」とは?議員の“カバン持ち”のリストにはチキンラーメンまで【報道特集】（TBS NEWS DIG Powered by JNN）",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9LcEJEakpPLXlrSmtOVGdwMlFjMWxJc01iYVhKT3dvSHZZRGRwWGJjZzFFdkhpSS13VWZSQkgyUi1FdmRVWjU3ZDBlaWJpRFhnSFlqa2xOaTB4VXN3VmFYOWV0bnhWQ1BXS2d4dDNEeFJDYzJlYW1IVDF4czhiOTg?oc=5",
-          "source": "Yahoo!ニュース",
-          "published_at": "2026-12-26T10:49:13Z",
-          "language": "ja",
-          "category": "overseas",
-          "link_provider": "google_news_rss"
-        },
-        {
-          "id": "679d62a28308306f",
-          "title": "中国、「世界経済に大混乱」招くと警告 アメリカの半導体輸出規制法が成立すれば",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0tWEpIaWlQX3ZDNWxqelFjYklzYlJkN0w0ZEtpajV6Mk1oY3RfZkwxcEFaZFA1Vms0WTgxeElQSC1uV0tXLW5OU2ZRcERvNDc2UEpLRnJORWVfNEVMRFZKVNIBZkFVX3lxTE4xX3hQUkdYUTF0eEhvVWNKRlJ1bkl0OU9JbXBmVEdUcWF5Z1pFaWdhWW83cXRycTJtUmNja2dEbm53bDFlUHZ6dXJDZjlKU2Joc3FNdGxNdWtrVXNhU01NTHV5NlVJdw?oc=5",
-          "source": "BBC",
-          "published_at": "2026-12-26T04:43:57Z",
-          "language": "ja",
-          "category": "overseas",
-          "link_provider": "google_news_rss"
-        },
-        {
-          "id": "b4d1af2962415e03",
-          "title": "中国、米半導体輸出規制強化に報復表明 世界の供給網に「混乱」警告（ＡＦＰ＝時事）",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE80dGRud0NVaDNZd04zWndxZ2pDQVM3djkyTUxqQWFkNVVaTUNJWWxqcEVMYUNjRTJuVEp6U1R2VE9HVm84ZDJrbnFZN3Z3dkZYZEJ2UEVoUVZ0NHlFcFBjakRuZjZCSHJjNXF0VkV2a3NqX2JCbU5LMTR1TXU3RW8?oc=5",
-          "source": "Yahoo!ニュース",
-          "published_at": "2026-12-26T03:43:42Z",
           "language": "ja",
           "category": "overseas",
           "link_provider": "google_news_rss"
@@ -134,16 +134,6 @@
           "link_provider": "google_news_rss"
         },
         {
-          "id": "7c1a917d320c66ab",
-          "title": "【画像】X線透過式鉱石選別機の世界市場2026年、グローバル市場規模（定格供給粒径60ミリメートル以下、60ミリメートル～150ミリメートル以下、150ミリメートル以上）・分析レポートを発表",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE96UTlHbGZSTG1mMGVfR3ExM2hTY3BmeHp6N2pOVXFsX3pNeUk5Yzl5eWhnSVhYNjk1RGoxdlJDSWc3MU1PWlJLQldKN2d6ZUd2Uy1lSjBsbnRrWW9pWFZBc0dSaTRiMjlzaWQzaXFlVGdhYWU3VE1Z?oc=5",
-          "source": "ライブドアニュース",
-          "published_at": "2026-12-22T05:00:00Z",
-          "language": "ja",
-          "category": "food_machinery",
-          "link_provider": "google_news_rss"
-        },
-        {
           "id": "ce1c65d3bdfd45fc",
           "title": "【和大工業 FY2026 Q4 決算説明会】1〜11月売上高45.48億台湾ドルで前年比約1割増 沈千慈会長：ロボットと無人車両は2027年下期に量産拡大、半導体選別機は年末受注を目指す",
           "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8xOVU1Qmw5eVdGb2xYTE9aV1lzcXdSamVCWGk2SG5mS0dWLXpmbHMtaG12dkdwQjNxb0FHWHhzUVFTTW9RMVBiYzZEQ01sU1JCbzN2TzhHQWtLS3RQRlhGNg?oc=5",
@@ -159,6 +149,16 @@
           "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE93OFB1cnhBNjNELWRrZWhfMXl4VmFySUR0aS05T0p0UlR2UFhELTllcm5UVVR3VE9Fc2lpdzFaSTFLRERyT3Jhb0JVUEpFWGM?oc=5",
           "source": "Newscast.jp",
           "published_at": "2026-12-16T08:00:00Z",
+          "language": "ja",
+          "category": "food_machinery",
+          "link_provider": "google_news_rss"
+        },
+        {
+          "id": "351885af4a0afddc",
+          "title": "革新的なトップローディング・ロボット技術が包装機械市場を再構築 ― 2030年までに641.8億ドルへ",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1seDRCSzlOejNXVlhsQVJJVmNIX3ZEakcyVl9Gak1SQmdZclh6ZEZ3WHEwRlNYb19SSkJlWWdxdlc5TTlobFV5VWcxRFBDRzRIMXFwQXM0MU45Z2lzRHJhcG8zTQ?oc=5",
+          "source": "ライブドアニュース",
+          "published_at": "2026-12-16T01:30:00Z",
           "language": "ja",
           "category": "food_machinery",
           "link_provider": "google_news_rss"
@@ -199,16 +199,6 @@
           "link_provider": "google_news_rss"
         },
         {
-          "id": "c4f28d390382c422",
-          "title": "金正恩氏、地方振興に注力 温室農場や食品工場視察",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBpYks0bU94eFN3SmlTZUpEcktqYm53Z2R0MUEyUmVMZkhEMDV6YnBoWjhzdjhiUjBtXzNPSXYwM3BRMUszaTdlSV84Q19xSndlUmpaRWc0U0xFVVla?oc=5",
-          "source": "琉球新報デジタル",
-          "published_at": "2026-12-26T23:52:26Z",
-          "language": "ja",
-          "category": "food_factory",
-          "link_provider": "google_news_rss"
-        },
-        {
           "id": "41f2711e4c2e470f",
           "title": "【独自】食品スーパーの首都圏攻略に“新潮流”、熱視線は周辺業種へも？神奈川県の食品メーカー製造拠点を買収したスーパーの「実名」と狙い",
           "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE91dkxxUm5MV056NXg2alZVUHRWUXI2NldmSEh3Z215enhZOVBXVF8tY2k1YTJ0MmF4Zy10SXNZVlRUU1RQbFYyZjFiYVg?oc=5",
@@ -237,12 +227,32 @@
           "language": "ja",
           "category": "food_factory",
           "link_provider": "google_news_rss"
+        },
+        {
+          "id": "7cf99bf211754396",
+          "title": "元トヨタ生技が見た食品工場のなぜ：電子ブックレット（FA）",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE90SkhVYkdtN2JwV1BpRXpmVkx6dTRwNS1SX1VzZTJyQmwzNU9YVUh4LXFnbDFlWGtKWmpZVk94WlFMZENhWFZxRDBQbGQxbHUzLUNHeXRvSS1MNTB5TExCSFlWM3o0STVpSzFianJtbw?oc=5",
+          "source": "MONOist",
+          "published_at": "2026-11-16T08:00:00Z",
+          "language": "ja",
+          "category": "food_factory",
+          "link_provider": "google_news_rss"
         }
       ]
     },
     "retail": {
       "label": "小売店",
       "articles": [
+        {
+          "id": "69bbc0c92063dcae",
+          "title": "流通ニュース2026年PVランキング／コンビニ価格競争、スーパーマーケット記事が上位",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBEQ0UyakJuVV9TOUdZc0F4bGZkVjl2cDMxcmR3NXJQSUEybFVBcHRwLXo5azlTWXU1SFcyNk1tcW1rY0ZPZGFrV1hUYndiTlJyQ2pldDdnZ3o?oc=5",
+          "source": "流通ニュース",
+          "published_at": "2026-12-25T06:23:00Z",
+          "language": "ja",
+          "category": "retail",
+          "link_provider": "google_news_rss"
+        },
         {
           "id": "fe9e4094c761703b",
           "title": "スーパーマーケット2026年店舗レポートまとめ／生鮮・総菜強化、M＆Aで既存店改革",
@@ -264,21 +274,21 @@
           "link_provider": "google_news_rss"
         },
         {
-          "id": "7fb597b57b2ed2e1",
-          "title": "ダイレックス／大阪府松原市に「（仮称）南新町店（店舗面積2527m2）」27年7月1日新設",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBqcmdzdEdoX1hTUVlzS1FEcVM5ek5NSk83dk0tcFNXSWpRTzdtZnktbFo5MmlOMkdVYVZaWEtTTHNxcExydUpMNURkRzBnejBtZWZ0QXpB?oc=5",
-          "source": "流通ニュース",
-          "published_at": "2026-12-17T08:00:00Z",
+          "id": "4d9422d809712b4f",
+          "title": "【新店舗】高価買取おたからやが宮城県仙台市の「ゼライスタウン若林」に進出！｜「高価買取おたからやゼライスタウン若林店」2026年12月14日（月）オープン！",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1VY1VyYmU1MWptb28xQjhMd1djbVhjTFpuaThQa1p1bXBaTUR1aEJ4cUpWY082VURFeXAwMzZiVjBsN1VVcEI1WUxFZmpLeEtHOEM1LVUyQ0xrZHh6S3lLVENuWmNhTmJCVGlN?oc=5",
+          "source": "PR TIMES",
+          "published_at": "2026-12-19T00:10:01Z",
           "language": "ja",
           "category": "retail",
           "link_provider": "google_news_rss"
         },
         {
-          "id": "140e517c6acf0e29",
-          "title": "【新店舗】いーふらん、福岡県福岡市に「高価買取おたからや和白店」を出店！｜2026年12月7日（月）オープン！｜金・腕時計・ブランドバッグなどの査定・買取は「高価買取おたからや」へ！",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4wQUVpcmRqbUI5eDcwWk9QTVpRSnMxdmRQQXM2c2dWLWxCNFk1SktNeW50UnZLX3djLXQ2ZGtUVVRZbThqYXFRVnFHZU9jQXJCdjlFak16TjM1Vm1UUGFBaUhDOFpDeUdXalBn?oc=5",
-          "source": "PR TIMES",
-          "published_at": "2026-12-13T08:00:00Z",
+          "id": "7fb597b57b2ed2e1",
+          "title": "ダイレックス／大阪府松原市に「（仮称）南新町店（店舗面積2527m2）」27年7月1日新設",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBqcmdzdEdoX1hTUVlzS1FEcVM5ek5NSk83dk0tcFNXSWpRTzdtZnktbFo5MmlOMkdVYVZaWEtTTHNxcExydUpMNURkRzBnejBtZWZ0QXpB?oc=5",
+          "source": "流通ニュース",
+          "published_at": "2026-12-17T08:00:00Z",
           "language": "ja",
           "category": "retail",
           "link_provider": "google_news_rss"
@@ -299,16 +309,6 @@
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8yUGswS2tsZVJyMGVOU3FvbzdEV1hTdnZHaW5QclloTUw5T1pvdjUwM1hvbzNGOU51OFN4OGh0NFBPMDdOS1o3aE0tM0JWTkhVUHRIWURB?oc=5",
           "source": "流通ニュース",
           "published_at": "2026-12-10T08:00:00Z",
-          "language": "ja",
-          "category": "retail",
-          "link_provider": "google_news_rss"
-        },
-        {
-          "id": "38d39dccbd901c1c",
-          "title": "「フードスタイル日本橋浜町店」がオープン！ | ユナイテッド・スーパーマーケット・ホールディングス株式会社のプレスリリース",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1lUVRJcmtNdTFMdUxJU0dFcDZZUTA2NjhTYUZsSjNfOTViTzhEcHZyMVo0QTVQTjliVjhHNkZmdTR6cmNTU1VuQjU2U3Nlc09pMFBtcXY1T2hPRTBjRUdtTnpXeWdmUDBnM0xn?oc=5",
-          "source": "PR TIMES",
-          "published_at": "2026-12-04T08:00:00Z",
           "language": "ja",
           "category": "retail",
           "link_provider": "google_news_rss"
@@ -391,7 +391,7 @@
       ]
     }
   },
-  "last_attempt_at": "2026-12-27T13:38:53Z",
-  "last_success_at": "2026-12-27T13:38:53Z",
+  "last_attempt_at": "2026-12-27T22:28:17Z",
+  "last_success_at": "2026-12-27T22:28:17Z",
   "consecutive_failure_count": 0
 }
