@@ -2,19 +2,18 @@
   "schema_version": 2,
   "status": "partial",
   "language": "ja",
-  "generated_at": "2026-12-27T06:00:56Z",
+  "generated_at": "2026-12-27T13:38:53Z",
   "successful_categories": [
     "regulations",
     "food_machinery",
     "food_factory",
-    "retail"
+    "retail",
+    "overseas"
   ],
   "retained_categories": [
     "regulations"
   ],
-  "failed_categories": {
-    "overseas": "HTTPError: HTTP Error 429: Too Many Requests"
-  },
+  "failed_categories": {},
   "categories": {
     "overseas": {
       "label": "海外ニュース",
@@ -40,11 +39,21 @@
           "link_provider": "google_news_rss"
         },
         {
-          "id": "08ff2061d8765b68",
-          "title": "海外誘客へＰＲ期待",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBKOEtjTEZrbzJKZmg4VXRPSjlURUpKalRfckpMNVlDTGphTGpQc3hsMFFGX2pKU1dpN1NKTnczQjVMamtNZmNocnB4cnJuRXhfRnJ2OTFnNA?oc=5",
-          "source": "奄美新聞",
-          "published_at": "2026-12-26T13:00:59Z",
+          "id": "c683267493d60afc",
+          "title": "年末年始の海外旅行は約5割が日本へ 中国も浮上＝韓国",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBxcGZQTTNzb2lwNjJGT3VBdVNxWkVURWdJaW9GcldrSWdNME9xMmZISjdXNkYySTRGQVk0dXZmb3hKUjJXSmx0aE10amtXSVU2V2szY1lYY2hCNXRmV2k0bl8tcFZDbnBGUFVBMU92dVd4VTZ0d2ZBVzVtUjA3a28?oc=5",
+          "source": "Yahoo!ニュース",
+          "published_at": "2026-12-27T03:03:51Z",
+          "language": "ja",
+          "category": "overseas",
+          "link_provider": "google_news_rss"
+        },
+        {
+          "id": "ff4f8b01d4e60404",
+          "title": "海外視察の旅行会社やホテル、蔵内前議長が選定か 事務局が候補提示（朝日新聞）",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9sWVQtODdVaHpaX2EtUVFhVmxmMlRMNDV1VGh0dFJvMUdoa0l2VU9QWGJkOTl2cG1GXzNLaHRDbXp1TUNnTmZrRURCLTREUDgydFBnMXFNTnhQcG8zUDBoOWZQeDdzQzRYNkdHMWRWTkxuQ1gyWHhBcmR3Q2ZfWm8?oc=5",
+          "source": "Yahoo!ニュース",
+          "published_at": "2026-12-26T21:00:00Z",
           "language": "ja",
           "category": "overseas",
           "link_provider": "google_news_rss"
@@ -60,9 +69,9 @@
           "link_provider": "google_news_rss"
         },
         {
-          "id": "cb7747f75033d17c",
+          "id": "679d62a28308306f",
           "title": "中国、「世界経済に大混乱」招くと警告 アメリカの半導体輸出規制法が成立すれば",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBnVmN1ZF9VYkhKUVFrTmd4UGc2eTdyRHFCX2dJZm1ZeVVlUFpjeEY3RWFJWlREUmVreDlPeXhCTjRDNDlCa21xb0N2bmZsUWI3WlZRSXFYZFB5d3Zx0gFiQVVfeXFMUHBqMzV1UUpaSjdlSVhfZG45YnBFQTFSTF83X1ZlbjRYSUhqdlZDM1VfNG5hUmRsbWZCMklrb01LMThZRldQMDZGYk05V0VkZ3Y2ME1QMWNXdEk4SS1CWU5WZVE?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0tWEpIaWlQX3ZDNWxqelFjYklzYlJkN0w0ZEtpajV6Mk1oY3RfZkwxcEFaZFA1Vms0WTgxeElQSC1uV0tXLW5OU2ZRcERvNDc2UEpLRnJORWVfNEVMRFZKVNIBZkFVX3lxTE4xX3hQUkdYUTF0eEhvVWNKRlJ1bkl0OU9JbXBmVEdUcWF5Z1pFaWdhWW83cXRycTJtUmNja2dEbm53bDFlUHZ6dXJDZjlKU2Joc3FNdGxNdWtrVXNhU01NTHV5NlVJdw?oc=5",
           "source": "BBC",
           "published_at": "2026-12-26T04:43:57Z",
           "language": "ja",
@@ -75,16 +84,6 @@
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE80dGRud0NVaDNZd04zWndxZ2pDQVM3djkyTUxqQWFkNVVaTUNJWWxqcEVMYUNjRTJuVEp6U1R2VE9HVm84ZDJrbnFZN3Z3dkZYZEJ2UEVoUVZ0NHlFcFBjakRuZjZCSHJjNXF0VkV2a3NqX2JCbU5LMTR1TXU3RW8?oc=5",
           "source": "Yahoo!ニュース",
           "published_at": "2026-12-26T03:43:42Z",
-          "language": "ja",
-          "category": "overseas",
-          "link_provider": "google_news_rss"
-        },
-        {
-          "id": "1e444245c27d0dfd",
-          "title": "謎の組織「フリーメイソン」の実態…本当に世界を操っている？ 日本のトップは「隠すことは何もない」集会に行ったら驚きの連続…「我々には三つの敵がいる」（47NEWS）",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1oS2JfX2llMFpOYjhNZ3ZEaXVuU1BQQlc5bXlIMWxxTVBlbG1ienVKZWJqdkd3TmpubVVFUWtwbWp2RDZDX09DTS1VUGJhR3BWN09kUnJEZ1owQjJITXFjenhERVhQbmFOWUJuaDF4cFVRTGFXNnBrNVJCRmFVa2M?oc=5",
-          "source": "Yahoo!ニュース",
-          "published_at": "2026-12-26T01:32:22Z",
           "language": "ja",
           "category": "overseas",
           "link_provider": "google_news_rss"
@@ -145,21 +144,21 @@
           "link_provider": "google_news_rss"
         },
         {
-          "id": "a7e33e0fa72a7302",
-          "title": "X線透過式鉱石選別機の世界市場2026年、グローバル市場規模（定格供給粒径60ミリメートル以下、60ミリメートル～150ミリメートル以下、150ミリメートル以上）・分析レポートを発表",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5leExERTVXY3JlSTJhelQtS29td1pRSXpnSW5sb2pUOGk4bVZBR2d6UlFBTms2VTh5dFlhZUt4U0NlV0dNalpyc28wWUp3N2Fqb3Fn?oc=5",
-          "source": "ドリームニュース",
-          "published_at": "2026-12-22T05:00:00Z",
-          "language": "ja",
-          "category": "food_machinery",
-          "link_provider": "google_news_rss"
-        },
-        {
           "id": "ce1c65d3bdfd45fc",
           "title": "【和大工業 FY2026 Q4 決算説明会】1〜11月売上高45.48億台湾ドルで前年比約1割増 沈千慈会長：ロボットと無人車両は2027年下期に量産拡大、半導体選別機は年末受注を目指す",
           "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8xOVU1Qmw5eVdGb2xYTE9aV1lzcXdSamVCWGk2SG5mS0dWLXpmbHMtaG12dkdwQjNxb0FHWHhzUVFTTW9RMVBiYzZEQ01sU1JCbzN2TzhHQWtLS3RQRlhGNg?oc=5",
           "source": "BigGo ファイナンス",
           "published_at": "2026-12-21T09:54:00Z",
+          "language": "ja",
+          "category": "food_machinery",
+          "link_provider": "google_news_rss"
+        },
+        {
+          "id": "9f9a4cfb57db8fec",
+          "title": "包装機械市場は、2025年に534億5,000万米ドルと推定され、2036年までに936億4,000万米ドルに達すると予測されており、予測期間（2026年～2036年）",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE93OFB1cnhBNjNELWRrZWhfMXl4VmFySUR0aS05T0p0UlR2UFhELTllcm5UVVR3VE9Fc2lpdzFaSTFLRERyT3Jhb0JVUEpFWGM?oc=5",
+          "source": "Newscast.jp",
+          "published_at": "2026-12-16T08:00:00Z",
           "language": "ja",
           "category": "food_machinery",
           "link_provider": "google_news_rss"
@@ -200,11 +199,21 @@
           "link_provider": "google_news_rss"
         },
         {
+          "id": "c4f28d390382c422",
+          "title": "金正恩氏、地方振興に注力 温室農場や食品工場視察",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBpYks0bU94eFN3SmlTZUpEcktqYm53Z2R0MUEyUmVMZkhEMDV6YnBoWjhzdjhiUjBtXzNPSXYwM3BRMUszaTdlSV84Q19xSndlUmpaRWc0U0xFVVla?oc=5",
+          "source": "琉球新報デジタル",
+          "published_at": "2026-12-26T23:52:26Z",
+          "language": "ja",
+          "category": "food_factory",
+          "link_provider": "google_news_rss"
+        },
+        {
           "id": "41f2711e4c2e470f",
           "title": "【独自】食品スーパーの首都圏攻略に“新潮流”、熱視線は周辺業種へも？神奈川県の食品メーカー製造拠点を買収したスーパーの「実名」と狙い",
           "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE91dkxxUm5MV056NXg2alZVUHRWUXI2NldmSEh3Z215enhZOVBXVF8tY2k1YTJ0MmF4Zy10SXNZVlRUU1RQbFYyZjFiYVg?oc=5",
           "source": "ダイヤモンド・オンライン",
-          "published_at": "2026-12-17T19:30:00Z",
+          "published_at": "2026-12-18T08:00:00Z",
           "language": "ja",
           "category": "food_factory",
           "link_provider": "google_news_rss"
@@ -225,16 +234,6 @@
           "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5QX2J0Wk04SjIzdXFySm5vUnVEUWh6T0dPcXUzaG15UTBOVDRNdEo1ZjIwZ09GMzRFQzlObGdhbm1vSl9DRWRsWmF6TENxTFZ6cHo0aGdRUUxvTHdJX3BUVl92b1BGaDdhLWVWcGNIQk5jRVk?oc=5",
           "source": "www.event-marketing.co.jp",
           "published_at": "2026-11-18T08:00:00Z",
-          "language": "ja",
-          "category": "food_factory",
-          "link_provider": "google_news_rss"
-        },
-        {
-          "id": "7cf99bf211754396",
-          "title": "元トヨタ生技が見た食品工場のなぜ：電子ブックレット（FA）",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE90SkhVYkdtN2JwV1BpRXpmVkx6dTRwNS1SX1VzZTJyQmwzNU9YVUh4LXFnbDFlWGtKWmpZVk94WlFMZENhWFZxRDBQbGQxbHUzLUNHeXRvSS1MNTB5TExCSFlWM3o0STVpSzFianJtbw?oc=5",
-          "source": "MONOist",
-          "published_at": "2026-11-16T08:00:00Z",
           "language": "ja",
           "category": "food_factory",
           "link_provider": "google_news_rss"
@@ -343,7 +342,7 @@
           "id": "59c95028078f4135",
           "title": "マカオ市政署が「食品中の重金属汚染物質最大許容濃度」新基準周知へ説明会開催…指標は165項目へ拡大",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB5aE16a29heHMySUZyU3N5MTZsVU1ILTY4Z1B0WEg5cGI1LUlmbGVrd1AzY251QUF4VlhfR2U4NVcyeHRFYkUzbTVuM0daVHZpaHRyWERR?oc=5",
-          "source": "The Macau Shimbun",
+          "source": "マカオ新聞",
           "published_at": "2026-12-08T23:50:00Z",
           "language": "ja",
           "category": "regulations",
@@ -392,7 +391,7 @@
       ]
     }
   },
-  "last_attempt_at": "2026-12-27T06:00:56Z",
-  "last_success_at": "2026-12-27T06:00:56Z",
+  "last_attempt_at": "2026-12-27T13:38:53Z",
+  "last_success_at": "2026-12-27T13:38:53Z",
   "consecutive_failure_count": 0
 }
