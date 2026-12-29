@@ -2,7 +2,7 @@
   "schema_version": 2,
   "status": "partial",
   "language": "ja",
-  "generated_at": "2026-12-28T22:43:29Z",
+  "generated_at": "2026-12-29T07:24:58Z",
   "successful_categories": [
     "regulations",
     "food_machinery",
@@ -49,41 +49,41 @@
           "link_provider": "google_news_rss"
         },
         {
-          "id": "0e3abe33082bbb54",
-          "title": "eMAXIS Slim全世界株式(オール･カントリー)【0331418A】：基準価格・投資信託情報",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1BN1c3YjE1dGRjUzFOcHZ5cHM3U2Q2dkE2Mm1kZ3lVdUJCNi16ZDZ5LUlaaHB3V2NyVlpCTVdaRzBPVnBkT1ZxNDRhdWZrcnhvak9nQw?oc=5",
-          "source": "Yahoo!ファイナンス",
-          "published_at": "2026-12-28T19:29:13Z",
+          "id": "d61e0775ef0ffb26",
+          "title": "アメリカのキューバ攻撃、国際法に違反か？",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9fcXZNSlF3OURUenJoNF9tQVFmMkx2X3h0MTVqS0N5bkJSZXh4YmI4UEwwYzJRazd6VWFMUEQ3eTU4VF9Xb0pYSXpYd1BHNjNsRVUzN3dfbjk0RDV30gFiQVVfeXFMTWpYaDhqazhEVU56cG5iMDhRMjdYSHRwOWE0QnA3OEJOVHE4SjlUR0Jocm4tMHVQQ2pXS2ppWDZhOEpDc0NIazVnY3E4WGVFSDZwWndxVTNWN2ZwTlBGVjlhWXc?oc=5",
+          "source": "BBC",
+          "published_at": "2026-12-29T05:05:14Z",
           "language": "ja",
           "category": "overseas",
           "link_provider": "google_news_rss"
         },
         {
-          "id": "acbac0ad63cc9c70",
-          "title": "米のキューバ攻撃に「国際法違反」相次ぐ 評価避けた高市首相（毎日新聞）",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9JRVNwSjAzQS1IeUlvUTJHWDd2RV9SQm4tZTRsWG42SlFUNVZLOGdjc1R2MEhOWm1rZ2dtNzdyc0EwM2xZOUhnUEU0bTBySTRabFphbGRoTkstUjRVYlZTNDFHQUZ6My1TWUNRN1kyZ1RHUFJqa2FKV2tiYjk0NEk?oc=5",
+          "id": "28ac4c3b7a391afb",
+          "title": "アメリカの対キューバ攻撃、「国際法違反」と国際社会 トランプ氏は「非常に好評」だったと反論",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5TTDA5TzI3dl9jSXZid1hzRG5TQVFlNXZBUzJ6RXJETDduejlNOVJlQ3VaeHdGV3JneWJRMnJFd25HZzBzcEx4N0NSNU5PeGw2NS0zQmxFQW1RR042TW1YOdIBZkFVX3lxTE5GcGhXSXMyQkNYSGRkV2VFOHE0OUxpaUlhR2VkX3BfNWNTUEZhT3MteklrRktoM1NxY09IRFFWQzRTZFl4d1VuSERhazlzUWN0RE9YYkNZVjQzNFFYSFZ6bEpXamRwZw?oc=5",
+          "source": "BBC",
+          "published_at": "2026-12-29T04:30:14Z",
+          "language": "ja",
+          "category": "overseas",
+          "link_provider": "google_news_rss"
+        },
+        {
+          "id": "dcd0bb0c6588636d",
+          "title": "日本のセクシー女優が「世界で最も美しい顔100人」選出 ネット騒然「まじかよ」「世界に知られてしまった」（ENCOUNT）",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE51VHhyWXRVMHRPRm10bVRZcVFpTWNKUG9zU3Z0MXVyRXlFOTNvLU15dGVfZXJEQ1hjRzUwYk1OMVdyTndBeWl5YXByTjI1TGRZUXRMa3VueVRrbmRjTHpqZXJxblEtcVM5NEhhXzl3dEg3eGhaaTdQYTU2QTZNbms?oc=5",
           "source": "Yahoo!ニュース",
-          "published_at": "2026-12-28T14:02:20Z",
+          "published_at": "2026-12-29T04:22:43Z",
           "language": "ja",
           "category": "overseas",
           "link_provider": "google_news_rss"
         },
         {
-          "id": "c03386ff50f467dd",
-          "title": "イラン・中国・ロシア、米国によるキューバ攻撃を非難 国際法と主権の侵害",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE14d2dubGR4ZTVPRGRkRGM3M3RKenVISk5yWnFqcmxtSFQ3T3dXeGVWMGdqNkZpRVlvQXJXOE9yRm93enNJNkh6M1ZQNHlqeEQtTnI4?oc=5",
-          "source": "CNN.co.jp",
-          "published_at": "2026-12-28T10:43:00Z",
-          "language": "ja",
-          "category": "overseas",
-          "link_provider": "google_news_rss"
-        },
-        {
-          "id": "937fc6ec4c6d5a8b",
-          "title": "テラドローングループのユニフライ、NATO本部で開催された国際安全保障の旗艦会議に日系企業として唯一招待登壇～ NATO加盟31カ国・28のパートナー、欧州大手防衛企業が参加。日本とNATOの防衛装備品の共同調達に向けた動きが進む中、グローバル防衛市場での存",
-          "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBWRVZhSzhoeERUeXd6SVA2Qnh3cjRUaVB2SmN0Wmh4TUZPd0M3dXI5TEc2UmJPWlV3ejJvRzNQUXRGTnc?oc=5",
-          "source": "Terra Drone株式会社",
-          "published_at": "2026-12-28T07:38:49Z",
+          "id": "06d5f98746eedabe",
+          "title": "Number_i「レコ大」特別国際音楽賞！ 3人一致の思い出はツアー、岸優太のご褒美は？（TVガイドWeb）",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1aODdxVFREblRFXy1zWFUwUDRiWWR5cVN0WDZjbmZDa1ZlRm80RGFPaThvZERvcW5NMDJBRVlMc2F6bWx2OHh5bDdubVkwZ2ZnR19qNjZsNnNwWXh6YVpERjh2X0dWdDVla1JIWkVsMW9XQTFBT2trdU9UWnNrRmM?oc=5",
+          "source": "Yahoo!ニュース",
+          "published_at": "2026-12-29T03:30:00Z",
           "language": "ja",
           "category": "overseas",
           "link_provider": "google_news_rss"
@@ -114,21 +114,21 @@
           "link_provider": "google_news_rss"
         },
         {
-          "id": "89cee931dd1d365a",
-          "title": "国内の包装機械大手2社、米国で共同生産 日系企業の進出追い風に",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5GVkpoa0NwMXM0a1FBay1heEFZTnFuc1dOVVAzVE1OelA5TnNxcUZfRW9Eak8yY1ZlWFdtcnJWVHFpY3VxSkVLaDFIbTZOYlRpb3RUU2JnSUNDUlZDZldDSHN6anJZWEJ5eW81QQ?oc=5",
+          "id": "89a9a1a238efbcdc",
+          "title": "菓子袋のフィルム1割削減 イシダの包装機、原油高で脚光",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBBR1RNMmZhVWNSelFtelhBNllBX1lDMWxvckJQNlhzNzNWNVRjcTl5WGd4bW9SaUhaRVFCaExrdjVrOUZYcm14Y3NqTzctdFpfSi04Z2w2a1NuSkhxNjA2RVRZUkFIZUIyY3FqMg?oc=5",
           "source": "日本経済新聞",
-          "published_at": "2026-10-15T07:00:00Z",
+          "published_at": "2026-11-09T08:00:00Z",
           "language": "ja",
           "category": "food_machinery",
           "link_provider": "google_news_rss"
         },
         {
-          "id": "2d26b68bdd209f67",
-          "title": "AIコーヒー豆選別機 beAns-Eye（ビーンズ・アイ）をSCAJ2026で先行公開",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBBNDVGVFBna0pldTVTZHg5ZTk5Q1c5ck5BZ0hoLTIwWlk5ck9qQVVrbGc5N1RXVWhleTB1OHVuUXdsN2xTUWwwcWJBUTdXVVFvVWc5WWNkWXVMbGRuVE9rbVBoXzRqU1lhVWc?oc=5",
-          "source": "PR TIMES",
-          "published_at": "2026-09-30T07:00:00Z",
+          "id": "89cee931dd1d365a",
+          "title": "国内の包装機械大手2社、米国で共同生産 日系企業の進出追い風に",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5GVkpoa0NwMXM0a1FBay1heEFZTnFuc1dOVVAzVE1OelA5TnNxcUZfRW9Eak8yY1ZlWFdtcnJWVHFpY3VxSkVLaDFIbTZOYlRpb3RUU2JnSUNDUlZDZldDSHN6anJZWEJ5eW81QQ?oc=5",
+          "source": "日本経済新聞",
+          "published_at": "2026-10-15T07:00:00Z",
           "language": "ja",
           "category": "food_machinery",
           "link_provider": "google_news_rss"
@@ -189,16 +189,6 @@
           "link_provider": "google_news_rss"
         },
         {
-          "id": "ac470e6e0246557b",
-          "title": "三井情報、スターゼンの食品工場DX支援に回転機器故障予兆検知ソリューション「AssetWatch」を導入",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE94YWQ3eFJXbDRXNlQ2YVRiMnE3ZU5tclZ5NUZ3Y3pHbVNTcDdzSXhEQjdlSmhZOXB1Uk9XaXdjYjU2a256VUNlNTZIUFZBTDhwVjV1d3pVeEZuYlE?oc=5",
-          "source": "共同通信PRワイヤー",
-          "published_at": "2026-09-30T07:00:00Z",
-          "language": "ja",
-          "category": "food_factory",
-          "link_provider": "google_news_rss"
-        },
-        {
           "id": "c4f28d390382c422",
           "title": "金正恩氏、地方振興に注力 温室農場や食品工場視察",
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBpYks0bU94eFN3SmlTZUpEcktqYm53Z2R0MUEyUmVMZkhEMDV6YnBoWjhzdjhiUjBtXzNPSXYwM3BRMUszaTdlSV84Q19xSndlUmpaRWc0U0xFVVla?oc=5",
@@ -234,6 +224,16 @@
           "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5QX2J0Wk04SjIzdXFySm5vUnVEUWh6T0dPcXUzaG15UTBOVDRNdEo1ZjIwZ09GMzRFQzlObGdhbm1vSl9DRWRsWmF6TENxTFZ6cHo0aGdRUUxvTHdJX3BUVl92b1BGaDdhLWVWcGNIQk5jRVk?oc=5",
           "source": "www.event-marketing.co.jp",
           "published_at": "2026-11-18T08:00:00Z",
+          "language": "ja",
+          "category": "food_factory",
+          "link_provider": "google_news_rss"
+        },
+        {
+          "id": "7cf99bf211754396",
+          "title": "元トヨタ生技が見た食品工場のなぜ：電子ブックレット（FA）",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE90SkhVYkdtN2JwV1BpRXpmVkx6dTRwNS1SX1VzZTJyQmwzNU9YVUh4LXFnbDFlWGtKWmpZVk94WlFMZENhWFZxRDBQbGQxbHUzLUNHeXRvSS1MNTB5TExCSFlWM3o0STVpSzFianJtbw?oc=5",
+          "source": "MONOist",
+          "published_at": "2026-11-16T08:00:00Z",
           "language": "ja",
           "category": "food_factory",
           "link_provider": "google_news_rss"
@@ -274,21 +274,11 @@
           "link_provider": "google_news_rss"
         },
         {
-          "id": "d0f9d1ef8a1bb2b2",
-          "title": "【新店舗】高価買取おたからやが愛知県豊川市の「フィール豊川店」に進出！｜「高価買取おたからやフィール豊川店」2026年12月7日（月）オープン！",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9GTzExM1ptU0JDNTlkN2VjSG8tLXplNzhaUnlULV9wVDlybUx4UUxlMlJqU2YyMGI0WDlRZE4zQ3hCcElKUmstTkk5WHRuTHJ2My16R1Q3dlo0ODZ4RXdhRmJXTG9uV09xZ2tv?oc=5",
+          "id": "4d9422d809712b4f",
+          "title": "【新店舗】高価買取おたからやが宮城県仙台市の「ゼライスタウン若林」に進出！｜「高価買取おたからやゼライスタウン若林店」2026年12月14日（月）オープン！",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1VY1VyYmU1MWptb28xQjhMd1djbVhjTFpuaThQa1p1bXBaTUR1aEJ4cUpWY082VURFeXAwMzZiVjBsN1VVcEI1WUxFZmpLeEtHOEM1LVUyQ0xrZHh6S3lLVENuWmNhTmJCVGlN?oc=5",
           "source": "PR TIMES",
-          "published_at": "2026-12-12T08:00:00Z",
-          "language": "ja",
-          "category": "retail",
-          "link_provider": "google_news_rss"
-        },
-        {
-          "id": "c77817858ac2f780",
-          "title": "松源／大阪府寝屋川市に「寝屋川店（店舗面積2044m2）」27年6月17日新設",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1laWZEZldMWVRabGNCNXJVbm9kcHlIS1RmeU5URHMyTlU0d0t6dkdNSXZpdjk5blFZcF8yZGtCcEtfUG9ZUWYzUVJwbkN3YXVQcGxjc2pn?oc=5",
-          "source": "流通ニュース",
-          "published_at": "2026-12-11T08:00:00Z",
+          "published_at": "2026-12-19T00:10:01Z",
           "language": "ja",
           "category": "retail",
           "link_provider": "google_news_rss"
@@ -299,6 +289,16 @@
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8yUGswS2tsZVJyMGVOU3FvbzdEV1hTdnZHaW5QclloTUw5T1pvdjUwM1hvbzNGOU51OFN4OGh0NFBPMDdOS1o3aE0tM0JWTkhVUHRIWURB?oc=5",
           "source": "流通ニュース",
           "published_at": "2026-12-10T08:00:00Z",
+          "language": "ja",
+          "category": "retail",
+          "link_provider": "google_news_rss"
+        },
+        {
+          "id": "dd85c931c1790532",
+          "title": "PPIH／首都圏2店舗目「ロビン・フッド亀戸店」オープン、売上は転換前比1.5倍目標",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBvaGk3cjcxNEJfenVlQlVJSzc4cjN2OVdpTmVHZDBHQ1lub252dGVJUXd5Sk9TY2hoajdhanNlUlNVSFcwM3EtTmxvQUgtYURVYjR3bS13?oc=5",
+          "source": "流通ニュース",
+          "published_at": "2026-12-08T08:00:00Z",
           "language": "ja",
           "category": "retail",
           "link_provider": "google_news_rss"
@@ -391,7 +391,7 @@
       ]
     }
   },
-  "last_attempt_at": "2026-12-28T22:43:29Z",
-  "last_success_at": "2026-12-28T22:43:29Z",
+  "last_attempt_at": "2026-12-29T07:24:58Z",
+  "last_success_at": "2026-12-29T07:24:58Z",
   "consecutive_failure_count": 0
 }
