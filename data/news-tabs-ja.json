@@ -2,7 +2,7 @@
   "schema_version": 2,
   "status": "partial",
   "language": "ja",
-  "generated_at": "2026-12-30T06:50:29Z",
+  "generated_at": "2026-12-30T23:45:05Z",
   "successful_categories": [
     "regulations",
     "food_machinery",
@@ -19,6 +19,26 @@
       "label": "海外ニュース",
       "articles": [
         {
+          "id": "c42c0b4af1a8790a",
+          "title": "三洋貿易[3176]：（訂正）「代表取締役の異動および役員人事等に関するお知らせ」の一部訂正について 2026年12月28日(適時開示) ：日経会社情報DIGITAL",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE81RFZNTUYtTUZUUHhTeTRvTnoxNW9QUWRWWkhPUS16cVpZTnRtUWlodUtXUW5wN3lWR3A3Wm0zSlJvQTZfamlCRzZZZjNpaDE0cXBRS29QMTFPcDJVWUZlQjJTSDNXSjJPb0E?oc=5",
+          "source": "日本経済新聞",
+          "published_at": "2026-12-28T07:00:00Z",
+          "language": "ja",
+          "category": "overseas",
+          "link_provider": "google_news_rss"
+        },
+        {
+          "id": "e6d03e6886f9d41c",
+          "title": "三洋貿易[3176]：臨時報告書 代表取締役の異動 (有価証券報告書) ：日経会社情報DIGITAL",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1WM1BJSGxBV1Y4SUNocGk0VjNVdGNCWTZyN3dVN1VNUFBncnBqYXJuem9wSy14ak1qNXp0VktieHhhN2p4bnZwSlFMS25KRkY2d3Ezdlg5X0l5SjRiTkZ2QkI2S29vSGJQM3Z1eQ?oc=5",
+          "source": "日本経済新聞",
+          "published_at": "2026-12-28T04:47:01Z",
+          "language": "ja",
+          "category": "overseas",
+          "link_provider": "google_news_rss"
+        },
+        {
           "id": "71db07185b185d78",
           "title": "広東省仏山市で「国際水素・燃料電池技術および製品展覧会」が開催(中国) | ビジネス短信",
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBvMHdzX2hBbmotckQ0ZXZRWUZGNFM5TU9Kd1lfZllrY2J6UGJCQlh3MG5mcmZ1cU8wREZpR3dNNTJrYUxfdXUzVm8xbHpoTlFkcENWR3UyTWdleUl4dENKTnJmWDhpVUFlRVVZemZR?oc=5",
@@ -29,61 +49,41 @@
           "link_provider": "google_news_rss"
         },
         {
-          "id": "21b671aa4aba1881",
-          "title": "紛争下でも守るべきルールとは？中高生が「国際人道法」を学びました",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9heTNRQWhPWGNUWkxIUmpGWC0zMk92QWNObGZCT0FQVHN3SEM4dXFKR2xacDNpNkNrTllMd0g3cHRCQnB4NG4tRmg4dExSN0tfRVJ4ei1VZmE2WVphbjMxNGt3UWljcy15YWlHMTUxVGFYeWc?oc=5",
-          "source": "日本赤十字社",
-          "published_at": "2026-12-30T02:01:34Z",
+          "id": "b7744f3203d17be1",
+          "title": "ゴイゴイ THE ワール怒大賞 2026～世界で聞いた！今年一番怒った話～",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA5Vm9GNEdIaDNzUWppR29vRTVyV1NOZWhiTy1ZX1ZmLU1CbDY1bUhMNGhEby1KclViUC1BQUNzMExnTEtoVl94cjREOHpGbVk?oc=5",
+          "source": "CBCテレビ",
+          "published_at": "2026-12-30T20:48:36Z",
           "language": "ja",
           "category": "overseas",
           "link_provider": "google_news_rss"
         },
         {
-          "id": "8877ac02d155b95b",
-          "title": "宮崎県知事返り咲きの東国原氏、県議会の海外視察は費用や行程を「フルオープンにすべきだ」（読売新聞オンライン）",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5kYjJ4U0VNRGJXcW9WY1hGMUJSZW1iRjM5UWFfaC1hbmR1VExiSjlqbW9DdENKV2hIRVQzT3hydDZfOFEwX1JrVEJ0TjJQSnRVZG9YWGEwcWRDaTFNYVNsc2FuZlpfOXh1X2Jod2lhcFpHQ1lJaWhtWUp5TVBSeTQ?oc=5",
+          "id": "c1b822fe07bd09ab",
+          "title": "蔵内勇夫氏が会長名義で海外視察も、福岡県議らの任意団体が解散へ…議会棟に事務局（読売新聞オンライン）",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9aTkxfWXlDUWhaQlRUVkRXSW9HZUJ2NUo0YUNwQm1xbEdZYW52RnpxVk9CZG82dlV0eVlQdW9DT1hGcGVfY0FCZDl0RjRZZzNPbGE4bGZVaVZfLTYyZGUwbTQycFcwVV8walVFTkx1cVpENG9tdEU2ckpNdUJPZDQ?oc=5",
           "source": "Yahoo!ニュース",
-          "published_at": "2026-12-29T21:30:32Z",
+          "published_at": "2026-12-30T13:05:00Z",
           "language": "ja",
           "category": "overseas",
           "link_provider": "google_news_rss"
         },
         {
-          "id": "fcce23c094db2fc3",
-          "title": "【録画映像配信中】「古墳サミット－世界の古代都市と王権のかたち－」を開催しました",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVEJpSVZrcDNGeVhQVkZNNjRrZTF5UzVXclBWaDBSMTlKQ2ZNSWJXRE9TeXZBMEVsdVZsSFdxODFDSmpRUHlrNUI5MFY3WGNaVWU2aEptLXFHT0FnVVRPUWd2eHZmVzdTYnNRYkF4X2lzQXVEMEoyVnFwRXdTZkJOVUtET2Jwa1RsaUhnUFRIUWlWUQ?oc=5",
-          "source": "堺市",
-          "published_at": "2026-12-29T08:03:15Z",
-          "language": "ja",
-          "category": "overseas",
-          "link_provider": "google_news_rss"
-        },
-        {
-          "id": "7ee8abea4d477e3c",
-          "title": "開志国際高校が圧倒的強さで全国制覇 4年ぶり2度目の頂点 高校バスケ・ウインターカップ男子決勝 新潟（ＢＳＮ新潟放送）",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5xWHNvVkpNYS1vMV8zeFlSRDNkUmxPeFZtX0V0eldabWk2NHVNRHN4cGt2WnVqcE5UaDZrQUpORDNqckYyNVNZajZkUWNhM2FoOWlla3NfOHFaQl9rbVZyUWJvRnRnWkNRVEgtRzE0cEEtbG1HZWdULXdrOFVKWW8?oc=5",
+          "id": "a38c92c4ab3b4fcb",
+          "title": "一風堂、海外事業が赤字転落で純利益8割減...中国人客減でダメージ 国内一筋のラーメン山岡家は過去最高益",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5VUkRjTFFPQ0VJRjNsQ1hOejVLM1dJN29IbnNZckxzbkNZYTF6cHRWX0gzZU9yOTlRLS1BQ2h0QXZMbnZCMGE5eVNucWg2Z3NyS0liSm05OGVkY3NFU2hWVjRHaTV4MnhtNWZMUVN4dEdvSXJkaEZnQ2hPN0c2R2s?oc=5",
           "source": "Yahoo!ニュース",
-          "published_at": "2026-12-29T07:55:25Z",
+          "published_at": "2026-12-30T12:03:00Z",
           "language": "ja",
           "category": "overseas",
           "link_provider": "google_news_rss"
         },
         {
-          "id": "5ddf9af1d797f3a6",
-          "title": "連合会長 賃金水準は世界に見劣り",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5EN0pQTldEb0JRdXlBamIyUGZjR3ZNVTNEWjR0YW8xSC1BbThZUDRWRjhsYjBWbEM4SXczZEhTejhJUVRsSGFsWEZsQkpONmZF?oc=5",
-          "source": "Yahoo!ニュース",
-          "published_at": "2026-12-29T04:35:09Z",
-          "language": "ja",
-          "category": "overseas",
-          "link_provider": "google_news_rss"
-        },
-        {
-          "id": "28ac4c3b7a391afb",
-          "title": "アメリカの対キューバ攻撃、「国際法違反」と国際社会 トランプ氏は「非常に好評」だったと反論",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5TTDA5TzI3dl9jSXZid1hzRG5TQVFlNXZBUzJ6RXJETDduejlNOVJlQ3VaeHdGV3JneWJRMnJFd25HZzBzcEx4N0NSNU5PeGw2NS0zQmxFQW1RR042TW1YOdIBZkFVX3lxTE5GcGhXSXMyQkNYSGRkV2VFOHE0OUxpaUlhR2VkX3BfNWNTUEZhT3MteklrRktoM1NxY09IRFFWQzRTZFl4d1VuSERhazlzUWN0RE9YYkNZVjQzNFFYSFZ6bEpXamRwZw?oc=5",
-          "source": "BBC",
-          "published_at": "2026-12-29T04:30:14Z",
+          "id": "e721b341bc4fcb44",
+          "title": "「法の支配」を世界へ／ＩＣＣは人権守る礎／岡本代表、竹谷代行らが赤根所長と面会 #公明新聞電子版 2026年11月25日付",
+          "url": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxPdW4zMG1KMTNrVWhWeEZhamwtbmtlT0luNFEzVGZnOEtUMlZILU1sSVFsUDV6ZW16NVMtTHJoZE94eE5xRHhYQ2xpS3FHNHloc1ZCdUFjLWtxLXM5eENfNUZVaWFuOHNZd05HVEc1dU5vZHhxQmRMdnVrRWhVb0FuQVZyZ290YmRlLW1mc0owejFyVHI4czRQVEVqVzFnbE5tVXZ1SE5abVpZSDBDN2lSUkZ4cm53eDZ6OTNiRHJzNWNXUEI2TE5QeERRNGNCT3hyakZmSm9sTXg2NXY4eWFIMXo3cEVmZmVES1RpNk00TFAtQTZZbjBGZDZJT2M5N3BpZjRIN2pGaDUyWkFxTkQtMzRCRFJ3a2NwY09wcU4zaFhkZFMyS2hxY0JPYkNGRF90bVZHby1IaGptM2pieVBSNDk5UFhtRGNxRVpveEV0V25TLUR6YkVDWEJNZzE2akI5dW8yU0xEV284eU0?oc=5",
+          "source": "公明党",
+          "published_at": "2026-12-30T09:13:53Z",
           "language": "ja",
           "category": "overseas",
           "link_provider": "google_news_rss"
@@ -144,9 +144,9 @@
           "link_provider": "google_news_rss"
         },
         {
-          "id": "5d09d1b426cd1a76",
+          "id": "1dee94127f1ce9fb",
           "title": "X線鉱石選別機の世界市場（2026年～2032年）、市場規模（XRT選別機、XRF選別機、デュアルエネルギーX線選別機）・分析レポートを発表",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5CV29WTG5yN293dHhyYTNfTGhTdFZXQ1J4cW1ER1hyb3dmZm84LWxJWTJSVmlyeFFQanRsUno3WjBEX21jYUIyWjdhM2VxWGs?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFAtZjJDTG0wVDlOdlp5UC1mSTFRSC03N2JLRVRkNVROYVhFdDBmSFlRZm0tTlpfNGxteVpVaTl2SnNoQ3BGcDFv?oc=5",
           "source": "Newscast.jp",
           "published_at": "2026-12-30T03:30:00Z",
           "language": "ja",
@@ -154,10 +154,10 @@
           "link_provider": "google_news_rss"
         },
         {
-          "id": "cc4bd406dd42b199",
+          "id": "e91719eaeda7395f",
           "title": "液体包装機械の世界市場（2026年～2032年）、市場規模（全自動、半自動）・分析レポートを発表",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA5V2JHcnV5V2FjeGNlRWVqYlBmZ3VtS0VDRGdnd3N0ZTg2QjBBX3ZEd0ttR0M3M3FrNnhzUUFBdUxYZEszcGFFR0g3NFh1RVU?oc=5",
-          "source": "アットプレス",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBWV1JOZUtqZUpraE1ZVGFEZHQyUjE0Q2p3Q0RTdkR5QnVFTEVubjd2VkczNGtUS01RZWtqb2lIcHFwT0UtRWZFWmk4V1JHYWc?oc=5",
+          "source": "Newscast.jp",
           "published_at": "2026-12-28T02:00:00Z",
           "language": "ja",
           "category": "food_machinery",
@@ -222,7 +222,7 @@
           "id": "da08e62b375963e9",
           "title": "第7回 食品工場Week【11/18〜11/20・東京ビッグサイト】｜RX Japan合同会社",
           "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5QX2J0Wk04SjIzdXFySm5vUnVEUWh6T0dPcXUzaG15UTBOVDRNdEo1ZjIwZ09GMzRFQzlObGdhbm1vSl9DRWRsWmF6TENxTFZ6cHo0aGdRUUxvTHdJX3BUVl92b1BGaDdhLWVWcGNIQk5jRVk?oc=5",
-          "source": "www.event-marketing.co.jp",
+          "source": "event-marketing.co.jp",
           "published_at": "2026-11-18T08:00:00Z",
           "language": "ja",
           "category": "food_factory",
@@ -258,7 +258,7 @@
           "title": "スーパーマーケット2026年店舗レポートまとめ／生鮮・総菜強化、M＆Aで既存店改革",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9DTk1neTJHZGpOTWU1a1d2TFAxVDMyelZBNTU4a0ZlblRoUV9tLXhqb1FUUXJpX2hDZFFEQ3pKUFJ0VjVOeGZUT01ISlVqQzR0QnBMd2VmbEU?oc=5",
           "source": "流通ニュース",
-          "published_at": "2026-12-22T07:23:00Z",
+          "published_at": "2026-12-22T08:00:00Z",
           "language": "ja",
           "category": "retail",
           "link_provider": "google_news_rss"
@@ -304,11 +304,11 @@
           "link_provider": "google_news_rss"
         },
         {
-          "id": "38d39dccbd901c1c",
-          "title": "「フードスタイル日本橋浜町店」がオープン！ | ユナイテッド・スーパーマーケット・ホールディングス株式会社のプレスリリース",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1lUVRJcmtNdTFMdUxJU0dFcDZZUTA2NjhTYUZsSjNfOTViTzhEcHZyMVo0QTVQTjliVjhHNkZmdTR6cmNTU1VuQjU2U3Nlc09pMFBtcXY1T2hPRTBjRUdtTnpXeWdmUDBnM0xn?oc=5",
+          "id": "d6b395af478dd290",
+          "title": "千葉県千葉市に新店舗オープン！「ワッツウィズ みつわ台わくわく広場店」でお得な生活を。 | 株式会社ワッツのプレスリリース",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4tWVo0Qmh5emI1YnJDLUxRTlBkVVZnd1RieXF1OGRzbmtzNFB0OWczQnh6T2dNb0FkNFU2NFdpM0hjTHAxXzRsaXN2ZERfb1M2eF9jZzVMR0M1NGdrZURaZ2RubXVSR1hIN0ZN?oc=5",
           "source": "PR TIMES",
-          "published_at": "2026-12-04T08:00:00Z",
+          "published_at": "2026-12-05T08:00:00Z",
           "language": "ja",
           "category": "retail",
           "link_provider": "google_news_rss"
@@ -339,16 +339,6 @@
           "link_provider": "google_news_rss"
         },
         {
-          "id": "335dcbbf99287a67",
-          "title": "ドイツの法案、民間検査機関の食品安全問題の報告義務を廃止へ",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPb0RFdlZHTC1RZ2Q1eWtndHFnMTBNVW0xdWhNRGlEWXhNcnJuQ0NXMG5rNjN1NlI5dnFjN190dmJuVC1qNWRSb1ZDT3paSU9QbzZGdDFGbWNHVEFHXzJIbHR5eDJOdDRsVkxQdVFJbEpLbTBNOUN6Rzl6bVBfMXFrTlN5eFVINjRYay1JcVVUa3NFbjh4SFdOaFJuTzQyNWlxbkVlem02RzNpd2V2NG9iTE00SzJFVnRsTG5uM3hiY2Q2MHNyaUd5b2diX3VBUdIB0wFBVV95cUxNX1RwQks0V05lY08tbnJyV0NQQmhLV3lnVUFZOGFkX2pzR1pwR05kTXZTU09qWW5Ib00weVlHcmxYTWc3clVBR3FUejB2OXVDWGJCekFMMWRwam9IaDFKMnZkNk54bnZDMTNMU3huSWtKamdfLUJHVy1YSUUtNG9UTTk2UnIxcEUyQTFoRTM0dVhxRWtrRzFPMmtPZVFMR055a19SN0NEbHdTRjVMM0dLaUZGMlU3OWptZ290WUlZczctSVFvcHY4azd1ck9zYjQ3TVMw?oc=5",
-          "source": "Vinetur",
-          "published_at": "2026-12-10T08:00:00Z",
-          "language": "ja",
-          "category": "regulations",
-          "link_provider": "google_news_rss"
-        },
-        {
           "id": "113b147b8c4c6a67",
           "title": "マカオ市政署が「食品中の重金属汚染物質最大許容濃度」新基準周知へ説明会開催…指標は165項目へ拡大（マカオ新聞）",
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBvNHZtOGF4SUJCXzhiWGxXdmRMOEQ2M1hzT1BzLXdiNnB1WGIyalJaYlJ4STFieHdBSjlHaDg3RXF3bWpwSWVhRDRjcFBtUGhseUxKVnJGNUEtSkhfcnc5S1U0MnFfLU5EUTNqRWlGMF84LUt2ME8wYW5jdnBhRmc?oc=5",
@@ -369,6 +359,26 @@
           "link_provider": "google_news_rss"
         },
         {
+          "id": "f9aad91c93250214",
+          "title": "寄稿／中国が化学品管理法規体系を再構築",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE42VVMycmQwUTNQdlF3bFd4LVJNS0dzeVlSRHdkQUxNU1g0WkVRWDFYdmNLUExBQ2VWWWRxWF9xb2d2OWlaRTE5ZDJjVlV2VU9oTE9B?oc=5",
+          "source": "化学工業日報 電子版",
+          "published_at": "2026-10-08T07:00:00Z",
+          "language": "ja",
+          "category": "regulations",
+          "link_provider": "google_news_rss"
+        },
+        {
+          "id": "335dcbbf99287a67",
+          "title": "ドイツの法案、民間検査機関の食品安全問題の報告義務を廃止へ",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPb0RFdlZHTC1RZ2Q1eWtndHFnMTBNVW0xdWhNRGlEWXhNcnJuQ0NXMG5rNjN1NlI5dnFjN190dmJuVC1qNWRSb1ZDT3paSU9QbzZGdDFGbWNHVEFHXzJIbHR5eDJOdDRsVkxQdVFJbEpLbTBNOUN6Rzl6bVBfMXFrTlN5eFVINjRYay1JcVVUa3NFbjh4SFdOaFJuTzQyNWlxbkVlem02RzNpd2V2NG9iTE00SzJFVnRsTG5uM3hiY2Q2MHNyaUd5b2diX3VBUdIB0wFBVV95cUxNX1RwQks0V05lY08tbnJyV0NQQmhLV3lnVUFZOGFkX2pzR1pwR05kTXZTU09qWW5Ib00weVlHcmxYTWc3clVBR3FUejB2OXVDWGJCekFMMWRwam9IaDFKMnZkNk54bnZDMTNMU3huSWtKamdfLUJHVy1YSUUtNG9UTTk2UnIxcEUyQTFoRTM0dVhxRWtrRzFPMmtPZVFMR055a19SN0NEbHdTRjVMM0dLaUZGMlU3OWptZ290WUlZczctSVFvcHY4azd1ck9zYjQ3TVMw?oc=5",
+          "source": "Vinetur",
+          "published_at": "2026-12-10T08:00:00Z",
+          "language": "ja",
+          "category": "regulations",
+          "link_provider": "google_news_rss"
+        },
+        {
           "id": "59c95028078f4135",
           "title": "マカオ市政署が「食品中の重金属汚染物質最大許容濃度」新基準周知へ説明会開催…指標は165項目へ拡大",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB5aE16a29heHMySUZyU3N5MTZsVU1ILTY4Z1B0WEg5cGI1LUlmbGVrd1AzY251QUF4VlhfR2U4NVcyeHRFYkUzbTVuM0daVHZpaHRyWERR?oc=5",
@@ -377,21 +387,11 @@
           "language": "ja",
           "category": "regulations",
           "link_provider": "google_news_rss"
-        },
-        {
-          "id": "829f0988823d7e07",
-          "title": "環境省、不適正スクラップヤード・輸出入対策に7.18億円 許可制度と水際監視を整備",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5jXzA1V3JDQnE5dmtBMUdJc0ZqSzduczFpNGJ0bXBjR09wT3Y4M09ZTWdPcmJxS2ttU3JkQkFqU2VjMVB3V0kwMHEzRlRjUDFX?oc=5",
-          "source": "株式会社電力シェアリング",
-          "published_at": "2026-08-28T07:00:00Z",
-          "language": "ja",
-          "category": "regulations",
-          "link_provider": "google_news_rss"
         }
       ]
     }
   },
-  "last_attempt_at": "2026-12-30T06:50:29Z",
-  "last_success_at": "2026-12-30T06:50:29Z",
+  "last_attempt_at": "2026-12-30T23:45:05Z",
+  "last_success_at": "2026-12-30T23:45:05Z",
   "consecutive_failure_count": 0
 }
