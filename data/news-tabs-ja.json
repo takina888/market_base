@@ -2,7 +2,7 @@
   "schema_version": 2,
   "status": "partial",
   "language": "ja",
-  "generated_at": "2026-12-29T20:09:53Z",
+  "generated_at": "2026-12-30T06:50:29Z",
   "successful_categories": [
     "regulations",
     "food_machinery",
@@ -29,11 +29,21 @@
           "link_provider": "google_news_rss"
         },
         {
-          "id": "9370b16cb0eb29a4",
-          "title": "ジェトロ、海外バイヤーとの商談会を実施、奈良・滋賀の酒蔵の販路開拓を支援",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5uSm95MXkyMDV4Z2k2LUhORktnbEpIY0cyOFl4cnNpOC0zeFpHRmhCaWJLT3JRS19JMkN0WDF0bDVLcE1WN0ZxcFdhNUdMb0NRYkZvNTBoTUVxM2RoUDJ6d3JRcGR4SGVjUWdmUFVB?oc=5",
-          "source": "ジェトロ（日本貿易振興機構）",
-          "published_at": "2026-12-27T15:36:29Z",
+          "id": "21b671aa4aba1881",
+          "title": "紛争下でも守るべきルールとは？中高生が「国際人道法」を学びました",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9heTNRQWhPWGNUWkxIUmpGWC0zMk92QWNObGZCT0FQVHN3SEM4dXFKR2xacDNpNkNrTllMd0g3cHRCQnB4NG4tRmg4dExSN0tfRVJ4ei1VZmE2WVphbjMxNGt3UWljcy15YWlHMTUxVGFYeWc?oc=5",
+          "source": "日本赤十字社",
+          "published_at": "2026-12-30T02:01:34Z",
+          "language": "ja",
+          "category": "overseas",
+          "link_provider": "google_news_rss"
+        },
+        {
+          "id": "8877ac02d155b95b",
+          "title": "宮崎県知事返り咲きの東国原氏、県議会の海外視察は費用や行程を「フルオープンにすべきだ」（読売新聞オンライン）",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5kYjJ4U0VNRGJXcW9WY1hGMUJSZW1iRjM5UWFfaC1hbmR1VExiSjlqbW9DdENKV2hIRVQzT3hydDZfOFEwX1JrVEJ0TjJQSnRVZG9YWGEwcWRDaTFNYVNsc2FuZlpfOXh1X2Jod2lhcFpHQ1lJaWhtWUp5TVBSeTQ?oc=5",
+          "source": "Yahoo!ニュース",
+          "published_at": "2026-12-29T21:30:32Z",
           "language": "ja",
           "category": "overseas",
           "link_provider": "google_news_rss"
@@ -49,11 +59,21 @@
           "link_provider": "google_news_rss"
         },
         {
-          "id": "c4e8c1e693cb0424",
-          "title": "アメリカのキューバ攻撃、国際法に違反か？",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB1YjBIN0MyZWRITWpKcW9FU2w0bTNtamplS3N0d1RaVVZOMWdna0J1TGhmS3FQUDhwTkozSmJhTUhCcjkxdU5PeF9NZ0dUaFFONGdvUHNSRlBhNGlxb19Ca9IBZkFVX3lxTE1yMnRxd1RienU5bmFUNHRtLWtTOUdGY3JwVkdHVTRfTnZzMWt3LVJkR0VOZG1iTTJxekhZSVl3YkJtcW5YbXptN1c2MFNZWXpuaGRzTkR2eU8tM0xLY3QzekliMnczdw?oc=5",
-          "source": "BBC",
-          "published_at": "2026-12-29T05:23:39Z",
+          "id": "7ee8abea4d477e3c",
+          "title": "開志国際高校が圧倒的強さで全国制覇 4年ぶり2度目の頂点 高校バスケ・ウインターカップ男子決勝 新潟（ＢＳＮ新潟放送）",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5xWHNvVkpNYS1vMV8zeFlSRDNkUmxPeFZtX0V0eldabWk2NHVNRHN4cGt2WnVqcE5UaDZrQUpORDNqckYyNVNZajZkUWNhM2FoOWlla3NfOHFaQl9rbVZyUWJvRnRnWkNRVEgtRzE0cEEtbG1HZWdULXdrOFVKWW8?oc=5",
+          "source": "Yahoo!ニュース",
+          "published_at": "2026-12-29T07:55:25Z",
+          "language": "ja",
+          "category": "overseas",
+          "link_provider": "google_news_rss"
+        },
+        {
+          "id": "5ddf9af1d797f3a6",
+          "title": "連合会長 賃金水準は世界に見劣り",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5EN0pQTldEb0JRdXlBamIyUGZjR3ZNVTNEWjR0YW8xSC1BbThZUDRWRjhsYjBWbEM4SXczZEhTejhJUVRsSGFsWEZsQkpONmZF?oc=5",
+          "source": "Yahoo!ニュース",
+          "published_at": "2026-12-29T04:35:09Z",
           "language": "ja",
           "category": "overseas",
           "link_provider": "google_news_rss"
@@ -64,26 +84,6 @@
           "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5TTDA5TzI3dl9jSXZid1hzRG5TQVFlNXZBUzJ6RXJETDduejlNOVJlQ3VaeHdGV3JneWJRMnJFd25HZzBzcEx4N0NSNU5PeGw2NS0zQmxFQW1RR042TW1YOdIBZkFVX3lxTE5GcGhXSXMyQkNYSGRkV2VFOHE0OUxpaUlhR2VkX3BfNWNTUEZhT3MteklrRktoM1NxY09IRFFWQzRTZFl4d1VuSERhazlzUWN0RE9YYkNZVjQzNFFYSFZ6bEpXamRwZw?oc=5",
           "source": "BBC",
           "published_at": "2026-12-29T04:30:14Z",
-          "language": "ja",
-          "category": "overseas",
-          "link_provider": "google_news_rss"
-        },
-        {
-          "id": "dcd0bb0c6588636d",
-          "title": "日本のセクシー女優が「世界で最も美しい顔100人」選出 ネット騒然「まじかよ」「世界に知られてしまった」（ENCOUNT）",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE51VHhyWXRVMHRPRm10bVRZcVFpTWNKUG9zU3Z0MXVyRXlFOTNvLU15dGVfZXJEQ1hjRzUwYk1OMVdyTndBeWl5YXByTjI1TGRZUXRMa3VueVRrbmRjTHpqZXJxblEtcVM5NEhhXzl3dEg3eGhaaTdQYTU2QTZNbms?oc=5",
-          "source": "Yahoo!ニュース",
-          "published_at": "2026-12-29T04:22:43Z",
-          "language": "ja",
-          "category": "overseas",
-          "link_provider": "google_news_rss"
-        },
-        {
-          "id": "06d5f98746eedabe",
-          "title": "Number_i「レコ大」特別国際音楽賞！ 3人一致の思い出はツアー、岸優太のご褒美は？（TVガイドWeb）",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1aODdxVFREblRFXy1zWFUwUDRiWWR5cVN0WDZjbmZDa1ZlRm80RGFPaThvZERvcW5NMDJBRVlMc2F6bWx2OHh5bDdubVkwZ2ZnR19qNjZsNnNwWXh6YVpERjh2X0dWdDVla1JIWkVsMW9XQTFBT2trdU9UWnNrRmM?oc=5",
-          "source": "Yahoo!ニュース",
-          "published_at": "2026-12-29T03:30:00Z",
           "language": "ja",
           "category": "overseas",
           "link_provider": "google_news_rss"
@@ -134,31 +134,31 @@
           "link_provider": "google_news_rss"
         },
         {
-          "id": "e91719eaeda7395f",
-          "title": "液体包装機械の世界市場（2026年～2032年）、市場規模（全自動、半自動）・分析レポートを発表",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBWV1JOZUtqZUpraE1ZVGFEZHQyUjE0Q2p3Q0RTdkR5QnVFTEVubjd2VkczNGtUS01RZWtqb2lIcHFwT0UtRWZFWmk4V1JHYWc?oc=5",
+          "id": "1e7aaf18ae796e89",
+          "title": "Anpha Techの粉末包装機：企業の材料廃棄物を削減し、生産性を向上させるソリューションです。",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObUtYRzlObmFWLTdEd2x2NzROTWVCWDF5T2xGWU9DUVMtNjNPdlEwaGVzZV9Lanp3QXd2UldpRnBVNFZhc3lIU1BwbmNHOFhPTUpRTWp2ZFhvMWMzQUxsSWxXVzJPZmdHMEVVQjNodXQxWjl4aXFQa0xjZVYwdmdnMHdUMlJ2dXVXc2VSaFlTN0FrZlZuS3B0Qk1IdjNNM2hLcWt1bnhzdS1xYVNhVW1vV0JMWlFSaUhROEl3LQ?oc=5",
+          "source": "Vietnam.vn",
+          "published_at": "2026-12-30T03:58:04Z",
+          "language": "ja",
+          "category": "food_machinery",
+          "link_provider": "google_news_rss"
+        },
+        {
+          "id": "5d09d1b426cd1a76",
+          "title": "X線鉱石選別機の世界市場（2026年～2032年）、市場規模（XRT選別機、XRF選別機、デュアルエネルギーX線選別機）・分析レポートを発表",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5CV29WTG5yN293dHhyYTNfTGhTdFZXQ1J4cW1ER1hyb3dmZm84LWxJWTJSVmlyeFFQanRsUno3WjBEX21jYUIyWjdhM2VxWGs?oc=5",
           "source": "Newscast.jp",
+          "published_at": "2026-12-30T03:30:00Z",
+          "language": "ja",
+          "category": "food_machinery",
+          "link_provider": "google_news_rss"
+        },
+        {
+          "id": "cc4bd406dd42b199",
+          "title": "液体包装機械の世界市場（2026年～2032年）、市場規模（全自動、半自動）・分析レポートを発表",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA5V2JHcnV5V2FjeGNlRWVqYlBmZ3VtS0VDRGdnd3N0ZTg2QjBBX3ZEd0ttR0M3M3FrNnhzUUFBdUxYZEszcGFFR0g3NFh1RVU?oc=5",
+          "source": "アットプレス",
           "published_at": "2026-12-28T02:00:00Z",
-          "language": "ja",
-          "category": "food_machinery",
-          "link_provider": "google_news_rss"
-        },
-        {
-          "id": "c733c00078eb778f",
-          "title": "食品包装機械の市場規模、2035年に305億米ドル到達予測",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBIU1pMS2JwMWw2dWhqU1g2OThUR3dZUTVJUXh1aEVybnRzczJQMm9rTkZWN01jNFlFdHJFTndEM25tbzZnanRfc2lOODdhMXlmVUk0?oc=5",
-          "source": "ZDNET Japan",
-          "published_at": "2026-12-28T00:00:00Z",
-          "language": "ja",
-          "category": "food_machinery",
-          "link_provider": "google_news_rss"
-        },
-        {
-          "id": "ce1c65d3bdfd45fc",
-          "title": "【和大工業 FY2026 Q4 決算説明会】1〜11月売上高45.48億台湾ドルで前年比約1割増 沈千慈会長：ロボットと無人車両は2027年下期に量産拡大、半導体選別機は年末受注を目指す",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8xOVU1Qmw5eVdGb2xYTE9aV1lzcXdSamVCWGk2SG5mS0dWLXpmbHMtaG12dkdwQjNxb0FHWHhzUVFTTW9RMVBiYzZEQ01sU1JCbzN2TzhHQWtLS3RQRlhGNg?oc=5",
-          "source": "BigGo ファイナンス",
-          "published_at": "2026-12-21T09:54:00Z",
           "language": "ja",
           "category": "food_machinery",
           "link_provider": "google_news_rss"
@@ -169,9 +169,9 @@
       "label": "食品工場",
       "articles": [
         {
-          "id": "7bc4fbfd9a1acbca",
+          "id": "4a6517fbbf03e8ec",
           "title": "ネッスー、国分グループ本社と「食品工場Week【東京】」に出展・講演｜食品メーカー17社が参画する、未利用食品を、児童扶養手当を受給する子育て家庭へ届ける仕組みを紹介",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1Fc3pnOTlmUWxQaExnUU9RLUk0dm1jd0RhQTVGdXI1N1k1dkp4RG84Tjl0b2h1NWx1RjR0ZG9YYTNybFhaODlxSk4tdHhCS2Y3NmR5d0VERmdacTZXR0FXVl9Fc2JGekVGQjB3?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5WZWlWMUFOdzBLYXBsRUZ6bThxamNaRFlNVFNWdll5OXFjWW9UMlBRZXdjSkxvZC0yNEdOWUdlYV9yQTJFSENZY01GRjB3dElIR1J3T0tEVHpwZ0J0a2FGRllHdHRNeDVYMGc?oc=5",
           "source": "PR TIMES",
           "published_at": "2026-11-12T08:00:00Z",
           "language": "ja",
@@ -189,19 +189,19 @@
           "link_provider": "google_news_rss"
         },
         {
-          "id": "c4f28d390382c422",
-          "title": "金正恩氏、地方振興に注力 温室農場や食品工場視察",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBpYks0bU94eFN3SmlTZUpEcktqYm53Z2R0MUEyUmVMZkhEMDV6YnBoWjhzdjhiUjBtXzNPSXYwM3BRMUszaTdlSV84Q19xSndlUmpaRWc0U0xFVVla?oc=5",
-          "source": "琉球新報デジタル",
-          "published_at": "2026-12-26T23:52:26Z",
+          "id": "41f2711e4c2e470f",
+          "title": "【独自】食品スーパーの首都圏攻略に“新潮流”、熱視線は周辺業種へも？神奈川県の食品メーカー製造拠点を買収したスーパーの「実名」と狙い",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE91dkxxUm5MV056NXg2alZVUHRWUXI2NldmSEh3Z215enhZOVBXVF8tY2k1YTJ0MmF4Zy10SXNZVlRUU1RQbFYyZjFiYVg?oc=5",
+          "source": "ダイヤモンド・オンライン",
+          "published_at": "2026-12-18T08:00:00Z",
           "language": "ja",
           "category": "food_factory",
           "link_provider": "google_news_rss"
         },
         {
-          "id": "41f2711e4c2e470f",
-          "title": "【独自】食品スーパーの首都圏攻略に“新潮流”、熱視線は周辺業種へも？神奈川県の食品メーカー製造拠点を買収したスーパーの「実名」と狙い",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE91dkxxUm5MV056NXg2alZVUHRWUXI2NldmSEh3Z215enhZOVBXVF8tY2k1YTJ0MmF4Zy10SXNZVlRUU1RQbFYyZjFiYVg?oc=5",
+          "id": "a28dd96502b19e23",
+          "title": "みずほFG木原社長が語る「ROE15～16％」への勝算・ゼネコン「技術者数」ランキング【日建連加盟128社】・神奈川県の食品メーカー製造拠点を買収したスーパーの「実名」と狙い",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9jVE1lNzdvQmtQbW8wakRMc3RzZXVpY3FvZVo1YVlXQlJmZkxpRi1WQW1fUHFYYTBWMTdmVjRNTC1zMmJRZFZRV2lWQlE?oc=5",
           "source": "ダイヤモンド・オンライン",
           "published_at": "2026-12-18T08:00:00Z",
           "language": "ja",
@@ -274,11 +274,11 @@
           "link_provider": "google_news_rss"
         },
         {
-          "id": "7432e62321edf933",
-          "title": "【新店舗】いーふらん、大分県宇佐市に「高価買取おたからや宇佐店」を出店！｜2026年12月7日（月）オープン！｜金・腕時計・ブランドバッグなどの査定・買取は「高価買取おたからや」へ！",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5pc1R3eXVMZUtjSVBwX05UbXh1VnZNRll5aFcyajZPQ003dkpiOUZNUmJCckk3ZjhPd2U4U29rd1BIUkpqVWJyVmJkY1BmYkx0N1doY0VjLV92V0FOTk5XV1hYNGNwQUp1Q2Y4?oc=5",
+          "id": "4feebcd8c9bb3486",
+          "title": "【新店舗】いーふらん、大阪府東大阪市に「高価買取おたからや河内小阪駅前店」を出店！｜2026年12月14日（月）オープン！｜金・腕時計・ブランドバッグなどの査定・買取は「高価買取おたからや」へ！",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB1OHRUZ2lpb2ZMcF82SGJmOTNQR29zcWpwTTV1VTNJbnVoUnBGR2JsYTJVTndwSzFRN3lpQWpfc1dTbHVGRGhRZ0I2dGZ2d1JTeWxZem1IYm9kdE1vdXRxMkVscGdnNk5RbHdJ?oc=5",
           "source": "PR TIMES",
-          "published_at": "2026-12-13T08:00:00Z",
+          "published_at": "2026-12-18T08:00:00Z",
           "language": "ja",
           "category": "retail",
           "link_provider": "google_news_rss"
@@ -304,11 +304,11 @@
           "link_provider": "google_news_rss"
         },
         {
-          "id": "d6b395af478dd290",
-          "title": "千葉県千葉市に新店舗オープン！「ワッツウィズ みつわ台わくわく広場店」でお得な生活を。 | 株式会社ワッツのプレスリリース",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4tWVo0Qmh5emI1YnJDLUxRTlBkVVZnd1RieXF1OGRzbmtzNFB0OWczQnh6T2dNb0FkNFU2NFdpM0hjTHAxXzRsaXN2ZERfb1M2eF9jZzVMR0M1NGdrZURaZ2RubXVSR1hIN0ZN?oc=5",
+          "id": "38d39dccbd901c1c",
+          "title": "「フードスタイル日本橋浜町店」がオープン！ | ユナイテッド・スーパーマーケット・ホールディングス株式会社のプレスリリース",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1lUVRJcmtNdTFMdUxJU0dFcDZZUTA2NjhTYUZsSjNfOTViTzhEcHZyMVo0QTVQTjliVjhHNkZmdTR6cmNTU1VuQjU2U3Nlc09pMFBtcXY1T2hPRTBjRUdtTnpXeWdmUDBnM0xn?oc=5",
           "source": "PR TIMES",
-          "published_at": "2026-12-05T08:00:00Z",
+          "published_at": "2026-12-04T08:00:00Z",
           "language": "ja",
           "category": "retail",
           "link_provider": "google_news_rss"
@@ -391,7 +391,7 @@
       ]
     }
   },
-  "last_attempt_at": "2026-12-29T20:09:53Z",
-  "last_success_at": "2026-12-29T20:09:53Z",
+  "last_attempt_at": "2026-12-30T06:50:29Z",
+  "last_success_at": "2026-12-30T06:50:29Z",
   "consecutive_failure_count": 0
 }
