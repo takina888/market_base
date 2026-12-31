@@ -2,7 +2,7 @@
   "schema_version": 2,
   "status": "partial",
   "language": "ja",
-  "generated_at": "2026-12-31T06:51:37Z",
+  "generated_at": "2026-12-31T19:59:01Z",
   "successful_categories": [
     "regulations",
     "food_machinery",
@@ -19,11 +19,11 @@
       "label": "海外ニュース",
       "articles": [
         {
-          "id": "f9c409433dcf9fe0",
-          "title": "特集「インド半導体の本気度」まとめ読み 世界の工場に - 日経テックフォーサイト",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWnpMUzlUcUJmRTVsOVJIb0o4NEhKMnBHZW9kODJfdGFJMjVaS1dJanJfQVpXZjZicFJUSDBORkYxNDYxNHhNdEh4QjhOc0pZekU4X3BYaUwxWUlScncwNEZpTHFDR1VxZERzUnRsV3c1eS1HZTY1OXRaOS1HbWpSUmU4Y01pTlU?oc=5",
+          "id": "10d87eff703e7a6a",
+          "title": "ロイヤル・カリビアン・グループ、コインベース・グローバル 海外市場ビュー&米国株ピックアップ（12月29日）",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1zSmFUZU55N2lfS3QyMlc4aER0dVZZbmpZcFhQT1FueG9oTnRGQ1B5OWNtNDFYNnlDbzk1dVRrY0lKYW1WNC13czBHRV83YTJEUnhncjQ3Q0lYTlZTc0xpSnZUZGw4ZWUySzg2OTEwaWdLUGZjajRORF9IZzVtZw?oc=5",
           "source": "日本経済新聞",
-          "published_at": "2026-12-29T20:00:00Z",
+          "published_at": "2026-12-29T01:11:14Z",
           "language": "ja",
           "category": "overseas",
           "link_provider": "google_news_rss"
@@ -39,11 +39,11 @@
           "link_provider": "google_news_rss"
         },
         {
-          "id": "b7744f3203d17be1",
-          "title": "ゴイゴイ THE ワール怒大賞 2026～世界で聞いた！今年一番怒った話～",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA5Vm9GNEdIaDNzUWppR29vRTVyV1NOZWhiTy1ZX1ZmLU1CbDY1bUhMNGhEby1KclViUC1BQUNzMExnTEtoVl94cjREOHpGbVk?oc=5",
-          "source": "CBCテレビ",
-          "published_at": "2026-12-31T04:22:16Z",
+          "id": "0e3abe33082bbb54",
+          "title": "eMAXIS Slim全世界株式(オール･カントリー)【0331418A】：基準価格・投資信託情報",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1BN1c3YjE1dGRjUzFOcHZ5cHM3U2Q2dkE2Mm1kZ3lVdUJCNi16ZDZ5LUlaaHB3V2NyVlpCTVdaRzBPVnBkT1ZxNDRhdWZrcnhvak9nQw?oc=5",
+          "source": "Yahoo!ファイナンス",
+          "published_at": "2026-12-31T16:44:08Z",
           "language": "ja",
           "category": "overseas",
           "link_provider": "google_news_rss"
@@ -53,37 +53,37 @@
           "title": "インベスコ 世界厳選株式オープン＜為替ヘッジなし＞(毎月決算型)【18312991】：基準価格・投資信託情報",
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBDTjlOZzdQUEdTdXdtbG1meUpMcWtGZmZhdmhuYkhadW1qbURDdkpYMTB2TWF6cWYwSzdTQVlpZ0pXbzZuVl9QMnlFRlFHRC1wMTZydw?oc=5",
           "source": "Yahoo!ファイナンス",
-          "published_at": "2026-12-31T03:44:15Z",
+          "published_at": "2026-12-31T15:50:02Z",
           "language": "ja",
           "category": "overseas",
           "link_provider": "google_news_rss"
         },
         {
-          "id": "839a755ab5d3b517",
-          "title": "元日の朝は「国際宇宙ステーション(ISS)きぼう」が通過 天気と見られる時刻(気象予報士 吉田 友海)",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4zSlBmNFBDa25FU3hhbnRSai11UWJMUHEwX1ZBemhNSl9zaGlyMHBTOWZuQW12QVotd0dCVHdwbGt3cWV0QUozZUJhVU5aR2tVaUlJU0RlOU5ZdDJGOEFCMFN3VWZBZXRpZFVR?oc=5",
-          "source": "tenki.jp",
-          "published_at": "2026-12-31T02:59:40Z",
+          "id": "fe3a07fb3496a390",
+          "title": "二宮ら歌唱 世界に一つだけの花",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9kaGozRUlsdVJvN3JoZE5FZ0dPMi1ldWY2QVotX1FMVzhhRFBYa0JzcndlSWZUeFdZSUNrTUdTY3VkWjNCelZ2RzFxNG1QVi02?oc=5",
+          "source": "Yahoo!ニュース",
+          "published_at": "2026-12-31T11:09:09Z",
           "language": "ja",
           "category": "overseas",
           "link_provider": "google_news_rss"
         },
         {
-          "id": "0881f096c5fc5bd6",
-          "title": "中国11月の国際収支ベースの物品・サービス貿易総額、5兆6741億元に",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBuWVBwdTBtQ3JwZ0NhYkZfLVJ0VmdmLU5ZQ2lpVldSb09FS3ZUUW9ZdGNvWktsYklYSEpkdkVpM2p4NDdVTDUzNGVzOHBGOWhRZ2VkeDN1WE1UU296dW40Tldxa204dTZq?oc=5",
-          "source": "人民網日本語版",
-          "published_at": "2026-12-31T02:22:00Z",
+          "id": "b7744f3203d17be1",
+          "title": "ゴイゴイ THE ワール怒大賞 2026～世界で聞いた！今年一番怒った話～",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA5Vm9GNEdIaDNzUWppR29vRTVyV1NOZWhiTy1ZX1ZmLU1CbDY1bUhMNGhEby1KclViUC1BQUNzMExnTEtoVl94cjREOHpGbVk?oc=5",
+          "source": "CBCテレビ",
+          "published_at": "2026-12-31T07:24:57Z",
           "language": "ja",
           "category": "overseas",
           "link_provider": "google_news_rss"
         },
         {
-          "id": "0e3abe33082bbb54",
-          "title": "eMAXIS Slim全世界株式(オール･カントリー)【0331418A】：基準価格・投資信託情報",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1BN1c3YjE1dGRjUzFOcHZ5cHM3U2Q2dkE2Mm1kZ3lVdUJCNi16ZDZ5LUlaaHB3V2NyVlpCTVdaRzBPVnBkT1ZxNDRhdWZrcnhvak9nQw?oc=5",
-          "source": "Yahoo!ファイナンス",
-          "published_at": "2026-12-31T01:39:50Z",
+          "id": "a38c92c4ab3b4fcb",
+          "title": "一風堂、海外事業が赤字転落で純利益8割減...中国人客減でダメージ 国内一筋のラーメン山岡家は過去最高益",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5VUkRjTFFPQ0VJRjNsQ1hOejVLM1dJN29IbnNZckxzbkNZYTF6cHRWX0gzZU9yOTlRLS1BQ2h0QXZMbnZCMGE5eVNucWg2Z3NyS0liSm05OGVkY3NFU2hWVjRHaTV4MnhtNWZMUVN4dEdvSXJkaEZnQ2hPN0c2R2s?oc=5",
+          "source": "Yahoo!ニュース",
+          "published_at": "2026-12-31T06:54:00Z",
           "language": "ja",
           "category": "overseas",
           "link_provider": "google_news_rss"
@@ -109,6 +109,16 @@
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBRbkdwRHNZQ0x2WU54S2NzS254dUVPejg5SFQyYXRHbGpJa1VfVGxTakhQaGNkdUIwTTI0Um1TdWhnWV9nZkU3ZlBXSTl0djhPOTVQWGRsUjI4SmdfZ2UxWlVoSjNOeUR6bU5JTg?oc=5",
           "source": "日本経済新聞",
           "published_at": "2026-12-03T08:00:00Z",
+          "language": "ja",
+          "category": "food_machinery",
+          "link_provider": "google_news_rss"
+        },
+        {
+          "id": "89a9a1a238efbcdc",
+          "title": "菓子袋のフィルム1割削減 イシダの包装機、原油高で脚光",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBBR1RNMmZhVWNSelFtelhBNllBX1lDMWxvckJQNlhzNzNWNVRjcTl5WGd4bW9SaUhaRVFCaExrdjVrOUZYcm14Y3NqTzctdFpfSi04Z2w2a1NuSkhxNjA2RVRZUkFIZUIyY3FqMg?oc=5",
+          "source": "日本経済新聞",
+          "published_at": "2026-11-09T08:00:00Z",
           "language": "ja",
           "category": "food_machinery",
           "link_provider": "google_news_rss"
@@ -152,22 +162,22 @@
           "language": "ja",
           "category": "food_machinery",
           "link_provider": "google_news_rss"
-        },
-        {
-          "id": "e91719eaeda7395f",
-          "title": "液体包装機械の世界市場（2026年～2032年）、市場規模（全自動、半自動）・分析レポートを発表",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBWV1JOZUtqZUpraE1ZVGFEZHQyUjE0Q2p3Q0RTdkR5QnVFTEVubjd2VkczNGtUS01RZWtqb2lIcHFwT0UtRWZFWmk4V1JHYWc?oc=5",
-          "source": "Newscast.jp",
-          "published_at": "2026-12-28T02:00:00Z",
-          "language": "ja",
-          "category": "food_machinery",
-          "link_provider": "google_news_rss"
         }
       ]
     },
     "food_factory": {
       "label": "食品工場",
       "articles": [
+        {
+          "id": "e3b8acee6f292c23",
+          "title": "特集・外国人材が活躍する食品工場：企業事例＝ヤマヲ・本社工場",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5iWFdSZWRhcGdNV24tMnY0djBUdW5zWHgwRzNEaUwwbm9OWUNaVVNRLXpadGpnSUE0NHhIY1VkOTNJX3ItdEE1a2pIV2pJQjdlcU1tRGpGVGZwbFgyRnlDdnJ1cGNBTUFNSEx4bQ?oc=5",
+          "source": "日本食糧新聞・電子版",
+          "published_at": "2026-12-31T18:01:22Z",
+          "language": "ja",
+          "category": "food_factory",
+          "link_provider": "google_news_rss"
+        },
         {
           "id": "7bc4fbfd9a1acbca",
           "title": "ネッスー、国分グループ本社と「食品工場Week【東京】」に出展・講演｜食品メーカー17社が参画する、未利用食品を、児童扶養手当を受給する子育て家庭へ届ける仕組みを紹介",
@@ -227,16 +237,6 @@
           "language": "ja",
           "category": "food_factory",
           "link_provider": "google_news_rss"
-        },
-        {
-          "id": "7cf99bf211754396",
-          "title": "元トヨタ生技が見た食品工場のなぜ：電子ブックレット（FA）",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE90SkhVYkdtN2JwV1BpRXpmVkx6dTRwNS1SX1VzZTJyQmwzNU9YVUh4LXFnbDFlWGtKWmpZVk94WlFMZENhWFZxRDBQbGQxbHUzLUNHeXRvSS1MNTB5TExCSFlWM3o0STVpSzFianJtbw?oc=5",
-          "source": "MONOist",
-          "published_at": "2026-11-16T08:00:00Z",
-          "language": "ja",
-          "category": "food_factory",
-          "link_provider": "google_news_rss"
         }
       ]
     },
@@ -274,11 +274,11 @@
           "link_provider": "google_news_rss"
         },
         {
-          "id": "4feebcd8c9bb3486",
-          "title": "【新店舗】いーふらん、大阪府東大阪市に「高価買取おたからや河内小阪駅前店」を出店！｜2026年12月14日（月）オープン！｜金・腕時計・ブランドバッグなどの査定・買取は「高価買取おたからや」へ！",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB1OHRUZ2lpb2ZMcF82SGJmOTNQR29zcWpwTTV1VTNJbnVoUnBGR2JsYTJVTndwSzFRN3lpQWpfc1dTbHVGRGhRZ0I2dGZ2d1JTeWxZem1IYm9kdE1vdXRxMkVscGdnNk5RbHdJ?oc=5",
+          "id": "7432e62321edf933",
+          "title": "【新店舗】いーふらん、大分県宇佐市に「高価買取おたからや宇佐店」を出店！｜2026年12月7日（月）オープン！｜金・腕時計・ブランドバッグなどの査定・買取は「高価買取おたからや」へ！",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5pc1R3eXVMZUtjSVBwX05UbXh1VnZNRll5aFcyajZPQ003dkpiOUZNUmJCckk3ZjhPd2U4U29rd1BIUkpqVWJyVmJkY1BmYkx0N1doY0VjLV92V0FOTk5XV1hYNGNwQUp1Q2Y4?oc=5",
           "source": "PR TIMES",
-          "published_at": "2026-12-18T08:00:00Z",
+          "published_at": "2026-12-13T08:00:00Z",
           "language": "ja",
           "category": "retail",
           "link_provider": "google_news_rss"
@@ -324,6 +324,16 @@
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1mQnBFSTZIOGhTbjYwQnZZMWpxczdtLTdtWnNJLXo3TUd5WUxFa0oxa1lYZ0IzcWY3RG5YWFd3SEFDbzFMNDFxTG1FLXNxeEJGZEtZOFJaVW5FeVYwaU9MVXdMYnl4SEZ0Z3FJ?oc=5",
           "source": "PR TIMES",
           "published_at": "2026-11-25T08:00:00Z",
+          "language": "ja",
+          "category": "regulations",
+          "link_provider": "google_news_rss"
+        },
+        {
+          "id": "dbf28656c4b640e7",
+          "title": "農業および水産関連企業は、新たな表示基準への対応を急いでいる。",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWXBpYVpnUkhScTJuWXhHdGZ6Uk00azZmVFRHOVFnU3ZKTm5lMkxTcFhTNEh4MWhfaUR2V0FVbGgxZHl5dTRnV3d6R3BMRmZaWHVOSGM2d1JYUDRWRmk5U29jdHVfTkRnWm00LXNxTUVkZWtnaFY5SVNwWFhFMzlzZ0pLcDRIS1pnOU5BZWh6WS04aGUz?oc=5",
+          "source": "Vietnam.vn",
+          "published_at": "2026-12-31T09:13:51Z",
           "language": "ja",
           "category": "regulations",
           "link_provider": "google_news_rss"
@@ -377,21 +387,11 @@
           "language": "ja",
           "category": "regulations",
           "link_provider": "google_news_rss"
-        },
-        {
-          "id": "59c95028078f4135",
-          "title": "マカオ市政署が「食品中の重金属汚染物質最大許容濃度」新基準周知へ説明会開催…指標は165項目へ拡大",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB5aE16a29heHMySUZyU3N5MTZsVU1ILTY4Z1B0WEg5cGI1LUlmbGVrd1AzY251QUF4VlhfR2U4NVcyeHRFYkUzbTVuM0daVHZpaHRyWERR?oc=5",
-          "source": "マカオ新聞",
-          "published_at": "2026-12-08T23:50:00Z",
-          "language": "ja",
-          "category": "regulations",
-          "link_provider": "google_news_rss"
         }
       ]
     }
   },
-  "last_attempt_at": "2026-12-31T06:51:37Z",
-  "last_success_at": "2026-12-31T06:51:37Z",
+  "last_attempt_at": "2026-12-31T19:59:01Z",
+  "last_success_at": "2026-12-31T19:59:01Z",
   "consecutive_failure_count": 0
 }
