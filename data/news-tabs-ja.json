@@ -2,7 +2,7 @@
   "schema_version": 2,
   "status": "partial",
   "language": "ja",
-  "generated_at": "2026-12-30T23:45:05Z",
+  "generated_at": "2026-12-31T06:51:37Z",
   "successful_categories": [
     "regulations",
     "food_machinery",
@@ -19,31 +19,21 @@
       "label": "海外ニュース",
       "articles": [
         {
-          "id": "c42c0b4af1a8790a",
-          "title": "三洋貿易[3176]：（訂正）「代表取締役の異動および役員人事等に関するお知らせ」の一部訂正について 2026年12月28日(適時開示) ：日経会社情報DIGITAL",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE81RFZNTUYtTUZUUHhTeTRvTnoxNW9QUWRWWkhPUS16cVpZTnRtUWlodUtXUW5wN3lWR3A3Wm0zSlJvQTZfamlCRzZZZjNpaDE0cXBRS29QMTFPcDJVWUZlQjJTSDNXSjJPb0E?oc=5",
+          "id": "f9c409433dcf9fe0",
+          "title": "特集「インド半導体の本気度」まとめ読み 世界の工場に - 日経テックフォーサイト",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWnpMUzlUcUJmRTVsOVJIb0o4NEhKMnBHZW9kODJfdGFJMjVaS1dJanJfQVpXZjZicFJUSDBORkYxNDYxNHhNdEh4QjhOc0pZekU4X3BYaUwxWUlScncwNEZpTHFDR1VxZERzUnRsV3c1eS1HZTY1OXRaOS1HbWpSUmU4Y01pTlU?oc=5",
           "source": "日本経済新聞",
-          "published_at": "2026-12-28T07:00:00Z",
+          "published_at": "2026-12-29T20:00:00Z",
           "language": "ja",
           "category": "overseas",
           "link_provider": "google_news_rss"
         },
         {
-          "id": "e6d03e6886f9d41c",
-          "title": "三洋貿易[3176]：臨時報告書 代表取締役の異動 (有価証券報告書) ：日経会社情報DIGITAL",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1WM1BJSGxBV1Y4SUNocGk0VjNVdGNCWTZyN3dVN1VNUFBncnBqYXJuem9wSy14ak1qNXp0VktieHhhN2p4bnZwSlFMS25KRkY2d3Ezdlg5X0l5SjRiTkZ2QkI2S29vSGJQM3Z1eQ?oc=5",
-          "source": "日本経済新聞",
-          "published_at": "2026-12-28T04:47:01Z",
-          "language": "ja",
-          "category": "overseas",
-          "link_provider": "google_news_rss"
-        },
-        {
-          "id": "71db07185b185d78",
-          "title": "広東省仏山市で「国際水素・燃料電池技術および製品展覧会」が開催(中国) | ビジネス短信",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBvMHdzX2hBbmotckQ0ZXZRWUZGNFM5TU9Kd1lfZllrY2J6UGJCQlh3MG5mcmZ1cU8wREZpR3dNNTJrYUxfdXUzVm8xbHpoTlFkcENWR3UyTWdleUl4dENKTnJmWDhpVUFlRVVZemZR?oc=5",
+          "id": "9370b16cb0eb29a4",
+          "title": "ジェトロ、海外バイヤーとの商談会を実施、奈良・滋賀の酒蔵の販路開拓を支援",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5uSm95MXkyMDV4Z2k2LUhORktnbEpIY0cyOFl4cnNpOC0zeFpHRmhCaWJLT3JRS19JMkN0WDF0bDVLcE1WN0ZxcFdhNUdMb0NRYkZvNTBoTUVxM2RoUDJ6d3JRcGR4SGVjUWdmUFVB?oc=5",
           "source": "ジェトロ（日本貿易振興機構）",
-          "published_at": "2026-12-28T02:33:20Z",
+          "published_at": "2026-12-27T15:36:29Z",
           "language": "ja",
           "category": "overseas",
           "link_provider": "google_news_rss"
@@ -53,37 +43,47 @@
           "title": "ゴイゴイ THE ワール怒大賞 2026～世界で聞いた！今年一番怒った話～",
           "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA5Vm9GNEdIaDNzUWppR29vRTVyV1NOZWhiTy1ZX1ZmLU1CbDY1bUhMNGhEby1KclViUC1BQUNzMExnTEtoVl94cjREOHpGbVk?oc=5",
           "source": "CBCテレビ",
-          "published_at": "2026-12-30T20:48:36Z",
+          "published_at": "2026-12-31T04:22:16Z",
           "language": "ja",
           "category": "overseas",
           "link_provider": "google_news_rss"
         },
         {
-          "id": "c1b822fe07bd09ab",
-          "title": "蔵内勇夫氏が会長名義で海外視察も、福岡県議らの任意団体が解散へ…議会棟に事務局（読売新聞オンライン）",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9aTkxfWXlDUWhaQlRUVkRXSW9HZUJ2NUo0YUNwQm1xbEdZYW52RnpxVk9CZG82dlV0eVlQdW9DT1hGcGVfY0FCZDl0RjRZZzNPbGE4bGZVaVZfLTYyZGUwbTQycFcwVV8walVFTkx1cVpENG9tdEU2ckpNdUJPZDQ?oc=5",
-          "source": "Yahoo!ニュース",
-          "published_at": "2026-12-30T13:05:00Z",
+          "id": "47ca560e1ad8af49",
+          "title": "インベスコ 世界厳選株式オープン＜為替ヘッジなし＞(毎月決算型)【18312991】：基準価格・投資信託情報",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBDTjlOZzdQUEdTdXdtbG1meUpMcWtGZmZhdmhuYkhadW1qbURDdkpYMTB2TWF6cWYwSzdTQVlpZ0pXbzZuVl9QMnlFRlFHRC1wMTZydw?oc=5",
+          "source": "Yahoo!ファイナンス",
+          "published_at": "2026-12-31T03:44:15Z",
           "language": "ja",
           "category": "overseas",
           "link_provider": "google_news_rss"
         },
         {
-          "id": "a38c92c4ab3b4fcb",
-          "title": "一風堂、海外事業が赤字転落で純利益8割減...中国人客減でダメージ 国内一筋のラーメン山岡家は過去最高益",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5VUkRjTFFPQ0VJRjNsQ1hOejVLM1dJN29IbnNZckxzbkNZYTF6cHRWX0gzZU9yOTlRLS1BQ2h0QXZMbnZCMGE5eVNucWg2Z3NyS0liSm05OGVkY3NFU2hWVjRHaTV4MnhtNWZMUVN4dEdvSXJkaEZnQ2hPN0c2R2s?oc=5",
-          "source": "Yahoo!ニュース",
-          "published_at": "2026-12-30T12:03:00Z",
+          "id": "839a755ab5d3b517",
+          "title": "元日の朝は「国際宇宙ステーション(ISS)きぼう」が通過 天気と見られる時刻(気象予報士 吉田 友海)",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4zSlBmNFBDa25FU3hhbnRSai11UWJMUHEwX1ZBemhNSl9zaGlyMHBTOWZuQW12QVotd0dCVHdwbGt3cWV0QUozZUJhVU5aR2tVaUlJU0RlOU5ZdDJGOEFCMFN3VWZBZXRpZFVR?oc=5",
+          "source": "tenki.jp",
+          "published_at": "2026-12-31T02:59:40Z",
           "language": "ja",
           "category": "overseas",
           "link_provider": "google_news_rss"
         },
         {
-          "id": "e721b341bc4fcb44",
-          "title": "「法の支配」を世界へ／ＩＣＣは人権守る礎／岡本代表、竹谷代行らが赤根所長と面会 #公明新聞電子版 2026年11月25日付",
-          "url": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxPdW4zMG1KMTNrVWhWeEZhamwtbmtlT0luNFEzVGZnOEtUMlZILU1sSVFsUDV6ZW16NVMtTHJoZE94eE5xRHhYQ2xpS3FHNHloc1ZCdUFjLWtxLXM5eENfNUZVaWFuOHNZd05HVEc1dU5vZHhxQmRMdnVrRWhVb0FuQVZyZ290YmRlLW1mc0owejFyVHI4czRQVEVqVzFnbE5tVXZ1SE5abVpZSDBDN2lSUkZ4cm53eDZ6OTNiRHJzNWNXUEI2TE5QeERRNGNCT3hyakZmSm9sTXg2NXY4eWFIMXo3cEVmZmVES1RpNk00TFAtQTZZbjBGZDZJT2M5N3BpZjRIN2pGaDUyWkFxTkQtMzRCRFJ3a2NwY09wcU4zaFhkZFMyS2hxY0JPYkNGRF90bVZHby1IaGptM2pieVBSNDk5UFhtRGNxRVpveEV0V25TLUR6YkVDWEJNZzE2akI5dW8yU0xEV284eU0?oc=5",
-          "source": "公明党",
-          "published_at": "2026-12-30T09:13:53Z",
+          "id": "0881f096c5fc5bd6",
+          "title": "中国11月の国際収支ベースの物品・サービス貿易総額、5兆6741億元に",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBuWVBwdTBtQ3JwZ0NhYkZfLVJ0VmdmLU5ZQ2lpVldSb09FS3ZUUW9ZdGNvWktsYklYSEpkdkVpM2p4NDdVTDUzNGVzOHBGOWhRZ2VkeDN1WE1UU296dW40Tldxa204dTZq?oc=5",
+          "source": "人民網日本語版",
+          "published_at": "2026-12-31T02:22:00Z",
+          "language": "ja",
+          "category": "overseas",
+          "link_provider": "google_news_rss"
+        },
+        {
+          "id": "0e3abe33082bbb54",
+          "title": "eMAXIS Slim全世界株式(オール･カントリー)【0331418A】：基準価格・投資信託情報",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1BN1c3YjE1dGRjUzFOcHZ5cHM3U2Q2dkE2Mm1kZ3lVdUJCNi16ZDZ5LUlaaHB3V2NyVlpCTVdaRzBPVnBkT1ZxNDRhdWZrcnhvak9nQw?oc=5",
+          "source": "Yahoo!ファイナンス",
+          "published_at": "2026-12-31T01:39:50Z",
           "language": "ja",
           "category": "overseas",
           "link_provider": "google_news_rss"
@@ -114,11 +114,11 @@
           "link_provider": "google_news_rss"
         },
         {
-          "id": "89a9a1a238efbcdc",
-          "title": "菓子袋のフィルム1割削減 イシダの包装機、原油高で脚光",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBBR1RNMmZhVWNSelFtelhBNllBX1lDMWxvckJQNlhzNzNWNVRjcTl5WGd4bW9SaUhaRVFCaExrdjVrOUZYcm14Y3NqTzctdFpfSi04Z2w2a1NuSkhxNjA2RVRZUkFIZUIyY3FqMg?oc=5",
-          "source": "日本経済新聞",
-          "published_at": "2026-11-09T08:00:00Z",
+          "id": "66d5707471f1e39d",
+          "title": "ソディック、加賀事業所に食品機械展示エリアオープン",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1jUkZlVDBYdFc3dzhEN05VVGxjaU1sdDZrTjQyTmUtOEppOHBudlJDWGZiay1UNXR1MlN4NG1LSElIQUR4LVdkN1lfR3B3YjJlel9ydnhVYmFzSHVKUTJPQ1dycW5aYjhLWVlF?oc=5",
+          "source": "PR TIMES",
+          "published_at": "2026-10-22T07:00:00Z",
           "language": "ja",
           "category": "food_machinery",
           "link_provider": "google_news_rss"
@@ -169,9 +169,9 @@
       "label": "食品工場",
       "articles": [
         {
-          "id": "4a6517fbbf03e8ec",
+          "id": "7bc4fbfd9a1acbca",
           "title": "ネッスー、国分グループ本社と「食品工場Week【東京】」に出展・講演｜食品メーカー17社が参画する、未利用食品を、児童扶養手当を受給する子育て家庭へ届ける仕組みを紹介",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5WZWlWMUFOdzBLYXBsRUZ6bThxamNaRFlNVFNWdll5OXFjWW9UMlBRZXdjSkxvZC0yNEdOWUdlYV9yQTJFSENZY01GRjB3dElIR1J3T0tEVHpwZ0J0a2FGRllHdHRNeDVYMGc?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1Fc3pnOTlmUWxQaExnUU9RLUk0dm1jd0RhQTVGdXI1N1k1dkp4RG84Tjl0b2h1NWx1RjR0ZG9YYTNybFhaODlxSk4tdHhCS2Y3NmR5d0VERmdacTZXR0FXVl9Fc2JGekVGQjB3?oc=5",
           "source": "PR TIMES",
           "published_at": "2026-11-12T08:00:00Z",
           "language": "ja",
@@ -391,7 +391,7 @@
       ]
     }
   },
-  "last_attempt_at": "2026-12-30T23:45:05Z",
-  "last_success_at": "2026-12-30T23:45:05Z",
+  "last_attempt_at": "2026-12-31T06:51:37Z",
+  "last_success_at": "2026-12-31T06:51:37Z",
   "consecutive_failure_count": 0
 }
